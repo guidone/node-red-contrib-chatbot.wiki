@@ -1,1 +1,5 @@
-Welcome to the node-red-contrib-chatbot wiki!
+# Index
+
+1. [[Changelog|internal-ref]]
+
+
