@@ -1,5 +1,5 @@
 # Index
 
-1. [[Changelog|internal-ref]]
+1. [[Changelog|Changelog]]
 
 
