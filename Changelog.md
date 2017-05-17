@@ -1,3 +1,4 @@
+* **0.6.23** - Added document node for Telegram and Facebook, minor bug fix 
 * **0.6.22** - Added node for Facebook external account linking
 * **0.6.21** - Added node for Facebook Messenger persistent menu
 * **0.6.20** - Fixed breaking error in Messenger, improved docs, parse node now parses numbers written in plain english
