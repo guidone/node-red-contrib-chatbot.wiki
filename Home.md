@@ -2,7 +2,8 @@
 
 1. [[RedBot nodes|RedBot-nodes]]
 2. [[Examples|Examples]]
-3. [[Chat context|Chat-Context]]
-4. [[Changelog|Changelog]]
+3. [[Advanced examples|Advanced-Examples]]
+4. [[Chat context|Chat-Context]]
+5. [[Changelog|Changelog]]
 
 
