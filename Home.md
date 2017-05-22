@@ -1,9 +1,8 @@
 # Index
 
 1. [[RedBot nodes|RedBot-nodes]]
-2. Examples
-3. Chat context
-4. Advanced examples
-5. [[Changelog|Changelog]]
+2. [[Examples|Examples]]
+3. [[Chat context|Chat-Context]]
+4. [[Changelog|Changelog]]
 
 
