@@ -175,17 +175,3 @@ When the sentence is complete the Intent changes the context/topic, for example 
 
 The `Api.ai node` works like a kind of loop: the first output is always connected to a message node, this allows the `Api.ai node`  to keep asking question to the user until all the intent requirements are met.
 When the sentence is complete and **Api.ai** has moved  to a new topic (context in **Api.ai** ) the message is forwarded to the proper output based on the matched topic (just like the `Topic node` ).
-
-## Chat Context
-**Node Red** has two variable context *global* and *flow*, the first is available everywhere in the app, the second just in the executed flow.
-
- **Node-red-contrib-chatbot** adds the *chat* context where is possible to store information related to the specific user. The Receiver store here some default information like *chatId*, *username*, *authorized*, *firstName*, *lastName*, etc.
-
-To get the chat context in a function node:
-
-```
-var chat = msg.chat();
-console.log(chat.get('authorized')); // is the user authorized
-console.log(chat.get('username')); // guidone72
-chat.set('my_stuff', 'remember that');
-```
