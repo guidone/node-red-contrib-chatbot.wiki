@@ -8,7 +8,7 @@
 * **0.6.18** - Fix catch all node with Telegram, parse integer number, improved debug node
 * **0.6.17** - Fix bug on node message (multiple content)
 * **0.6.16** - Added multiple content versions for the message node (random pick)
-* **0.6.15** - Fixed incorrect "from" information aswering inline buttons in Telegram
+* **0.6.15** - Fixed incorrect "from" information answering inline buttons in Telegram
 * **0.6.14** - Fixed use of {{payload}} in message template
 * **0.6.13** - **[breaking changes]** The previous "Buttons" node was renamed in "Keyboards", this feature is only available in Telegram. The previous "Inline Buttons" node was renamed "Buttons" and enabled for Telegram, Facebook and Smooch (with some additional options like value, label, urls)
 * **0.6.12** - Fix bug with Slack receive node (node still needs huge refactoring)
