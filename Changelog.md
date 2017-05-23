@@ -1,3 +1,5 @@
+* **0.6.25** - Edit message in Telegram
+* **0.6.24** - Fix document node filename in upstream payload
 * **0.6.23** - Added document node for Telegram and Facebook, minor bug fix 
 * **0.6.22** - Added node for Facebook external account linking
 * **0.6.21** - Added node for Facebook Messenger persistent menu
