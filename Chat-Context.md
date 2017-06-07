@@ -1,8 +1,8 @@
-**Node Red** has two variable context *global* and *flow*, the first is available everywhere in the app, the second just in the executed flow.
+**Node-RED** has two variable context *global* and *flow*, the first is available everywhere in the app, the second just in the executed flow.
 
- **Node-red-contrib-chatbot** adds the *chat* context where is possible to store information related to the specific user. The Receiver store here some default information like *chatId*, *username*, *authorized*, *firstName*, *lastName*, etc.
+ **RedBot** introduces the *chat* context where is possible to store information related to the specific user. The Receiver node store here some default information like *chatId*, *username*, *authorized*, *firstName*, *lastName*, etc. but it's possible to store any kind of information.
 
-To get the chat context in a function node:
+To get the chat context in a `Function node`:
 
 ```
 var chat = msg.chat();
@@ -10,6 +10,8 @@ console.log(chat.get('authorized')); // is the user authorized
 console.log(chat.get('username')); // guidone72
 chat.set('my_stuff', 'remember that');
 ```
+
+The chat context is not persisted, it means that if **Node-RED** is restarted the context is lost. In the future releases there will be support for an external storage.
 
 ### Template Variables
 In the template system some defaults variables are available using the *{{variable}}* syntax
