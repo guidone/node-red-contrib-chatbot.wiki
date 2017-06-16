@@ -1,3 +1,4 @@
+* **0.7.1** - Fixed deprecated params in telegram-bot-api
 * **0.7.0** - Added Analytics node (Dashbot.io)
 * **0.6.25** - Edit message in Telegram
 * **0.6.24** - Fix document node filename in upstream payload
