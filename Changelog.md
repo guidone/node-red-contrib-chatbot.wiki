@@ -1,3 +1,4 @@
+* **0.7.2** - Fix upload video and audio in Telegram
 * **0.7.1** - Fixed deprecated params in telegram-bot-api
 * **0.7.0** - Added Analytics node (Dashbot.io)
 * **0.6.25** - Edit message in Telegram
