@@ -15,5 +15,6 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
 3. [[Advanced examples|Advanced-Examples]]
 4. [[Chat context|Chat-Context]]
 5. [[Changelog|Changelog]]
+6. [[Roadmap|Roadmap]]
 
 
