@@ -1,0 +1,5 @@
+- Facebook Messenger buttons and quick replies
+- Facebook Messenger templates
+- Telegram payments
+- Facebook payments
+- Slack support
