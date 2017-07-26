@@ -14,6 +14,7 @@
 * **Account Linking**: Link current session to an external account
 * [[Document Node|Document-node]]: takes the `msg.payload` binary (or a local file) and sends out as generic file to the chat (with zip on the fly if needed)
 * **Analytics**: use an external platform to track chatbot usage
+* [[Messenger Menu Node|Messenger-Menu-node]]: create a persistent menu next to the editable area in Facebook Messenger
 
 |              | Telegram | Facebook | Smooch | Slack |
 |--------------|----------|----------|--------|-------|
