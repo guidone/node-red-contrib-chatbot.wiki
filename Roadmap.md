@@ -1,5 +1,6 @@
-- Facebook Messenger buttons and quick replies
-- Facebook Messenger templates
+- `IN DEV` Facebook Messenger buttons and quick replies
+- `IN DEV` Facebook Messenger templates
 - Telegram payments
 - Facebook payments
 - Slack support
+- Chat context storage and scalability
