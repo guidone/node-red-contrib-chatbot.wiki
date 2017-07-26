@@ -47,7 +47,7 @@
 
 |              | Telegram | Facebook | Smooch | Slack |
 |--------------|----------|----------|--------|-------|
-| Authorized   |     ✓    |          |        |       |
+| Authorized   |     ✓    |     ✓    |        |       |
 | Command      |     ✓    |     ✓    |    ✓   |   ✓   |
 | Language     |     ✓    |     ✓    |    ✓   |   ✓   |
 | Listen       |     ✓    |     ✓    |    ✓   |   ✓   |
