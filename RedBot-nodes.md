@@ -1,18 +1,18 @@
 ### Object nodes
-* **Audio**: takes the `msg.payload` binary (or a local file) and sends out as audio to the chat, can track response
+* **Audio**: takes the `msg.payload` binary (or a local file) and sends out as audio to the chat
 * **Buttons**: inline buttons for quick replies
 * **Keyboard**: custom keyboard for quick replies
 * **Debug**: debug incoming messages and chat contexts (useful to get the `chatId`)
 * **Image**: takes the `msg.payload` binary (or a local file) and sends out as image to the chat
 * **Log**: convert a chat message (inbound or outbound) to a single line string suitable to be sent to a log file
 * **Location**: send a location type message that will be shown with a map by the chat client
-* **Message**: sends a text message from the chat bot, supports templating (variable like `{{firstName}}`, etc), tracking of response and quoting a previous comment  [All]
+* [[Message Node|Message-node]]: sends a text message from the chat bot, supports templating (variable like `{{firstName}}`, etc), tracking of response and quoting a previous comment  [All]
 * **QRCode**: create a QR code image
 * **Request**: request special information from the chat client like the current location or the phone numbers
 * **Waiting**: sets the waiting status on the chat client (something like _your_chatbot is typing_)
 * **Voice**: create an audio mp3 from text
 * **Account Linking**: Link current session to an external account
-* **Document**: takes the `msg.payload` binary (or a local file) and sends out as generic file to the chat (with zip on the fly if needed)
+* [[Document Node|Document-node]]: takes the `msg.payload` binary (or a local file) and sends out as generic file to the chat (with zip on the fly if needed)
 * **Analytics**: use an external platform to track chatbot usage
 
 |              | Telegram | Facebook | Smooch | Slack |
