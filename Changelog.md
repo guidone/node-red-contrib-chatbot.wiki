@@ -1,3 +1,4 @@
+* **0.7.5** - Fix inbound audio files in Facebook Messenger
 * **0.7.4** - Rivescript node and Listen node no longer tries to parse command-like messages, Rivescript editor now resizes correctly, debug flag in Rivescript node
 * **0.7.3** - Video node for Telegram and Facebook
 * **0.7.2** - Fix upload image and audio in Telegram
