@@ -58,6 +58,9 @@ Available fields
 
 | Name | Default |Description |
 | --- | --- | --- |
-| type | | Type of button: url, postback, quick-reply, location, call, share, login, logout, newline |
-| label | | Label of the button |
-
+| type | string | Type of button: url, postback, quick-reply, location, call, share, login, logout, newline |
+| label | string | Label of the button |
+| value | string | Value returned as payload in `postback` buttons |
+| url | string | Url to redirect to for `url` buttons or authentication URL for `login` buttons |
+| number | string | Phone number to call for `call` buttons |
+| messengerExtensions | boolean | Include Messenger Extensions for `url` buttons|
