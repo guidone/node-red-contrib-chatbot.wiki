@@ -1,8 +1,3 @@
-![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
-![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
-![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
-![Smooch](https://img.shields.io/badge/platform-Smooch-orange.svg)
-
 Reply to an incoming message using **RiveScript**.
 
 This node answers with a string to the first output if the script is able to elaborate a reply, otherwise a string error is sent to the second output. This node output is generally connected to a `Message Node`. The node will not try to parse command-like sentences (for example `/my_command`).
@@ -38,3 +33,8 @@ In this case the trigger _"*"_ will be executed only if the topic is _name_ok_
 `{topic=new_topic}`). Note that **RiveScript**'s _topic_ and **RedBot**'s _intent_ are the same thing.
 
 Read a **RiveScript** tutorial [tutorial here](https://www.rivescript.com/docs/tutorial)
+
+![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
+![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
+![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
+![Smooch](https://img.shields.io/badge/platform-Smooch-orange.svg)
