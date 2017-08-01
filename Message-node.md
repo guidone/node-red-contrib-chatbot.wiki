@@ -1,8 +1,3 @@
-![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
-![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
-![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
-![Smooch](https://img.shields.io/badge/platform-Smooch-orange.svg)
-
 Used to send a plain text message to the chatbot's user, a handlebars-like syntax can be used to insert values from the chat context, for example:
 ```
 Hi {{firstName}}, your check is {{total}} euros
@@ -25,3 +20,8 @@ msg.payload = [
 ];
 return msg;
 ```
+
+![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
+![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
+![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
+![Smooch](https://img.shields.io/badge/platform-Smooch-orange.svg)
