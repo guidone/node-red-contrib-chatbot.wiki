@@ -1,3 +1,6 @@
+![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
+![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
+![Smooch](https://img.shields.io/badge/platform-Smooch-orange.svg)
 
 Available buttons:
 - **URL**: Open a URL inside the client. Button feedbacks are available for Telegram and Messenger extensions in Facebook _[Telegram, Facebook]_
