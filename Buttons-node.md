@@ -53,3 +53,11 @@ msg.payload = {
 };
 return msg;
 ```
+
+Available fields
+
+| Name | Default |Description |
+| --- | --- | --- |
+| type | | Type of button: url, postback, quick-reply, location, call, share, login, logout, newline |
+| label | | Label of the button |
+
