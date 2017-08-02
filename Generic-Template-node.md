@@ -4,6 +4,8 @@ Two or more generic templates can be combined together in a carousel by simply c
 
 Each template can have up to 3 buttons, see `Buttons node` for a complete list of available buttons (only `quick-reply` and `location` are not available here). 
 
+Each `Generic Template node` has also a _default action_ which acts like a `url` button. The first button of type `url` in the _buttons_ section will be used as default action of the item.
+
 In order to create a generic template in a upstream `Function node`
 ```
 msg.payload = {
