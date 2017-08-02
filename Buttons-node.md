@@ -69,3 +69,7 @@ Available fields
 | answer | string | The feedback shown on Telegram client for `url` and `postback` buttons|
 | alert | boolean | Show the feedback as alert on Telegram client for `url` and `postback` buttons|
 | webViewHeightRatio | string | Aspect ratio of the webview in Facebook Messenger for `url buttons`. Valid values: _tall_, _compact_, _full_ |
+
+![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
+![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
+![Smooch](https://img.shields.io/badge/platform-Smooch-orange.svg)
