@@ -33,7 +33,6 @@ msg.payload = [
 ];
 return msg;
 ```
-
 Another way is to specify each config option as keys of an object in the message payload:
 ```
 msg.payload = {
@@ -67,3 +66,6 @@ Available fields
 | url | string | Url to redirect to for `url` buttons or authentication URL for `login` buttons |
 | number | string | Phone number to call for `call` buttons |
 | messengerExtensions | boolean | Include Messenger Extensions for `url` buttons|
+| answer | string | The feedback shown on Telegram client for `url` and `postback` buttons|
+| alert | boolean | Show the feedback as alert on Telegram client for `url` and `postback` buttons|
+| webViewHeightRatio | string | Aspect ratio of the webview in Facebook Messenger for `url buttons`. Valid values: _tall_, _compact_, _full_ |
