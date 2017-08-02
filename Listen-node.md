@@ -5,9 +5,10 @@ All the keywords for a row must match the input message in order to have the mes
 If a rule is matched, the following rules are skipped and not evaluated. A rule with just a `*` matches everything and it's generally used as a catch-all at the end if every other rules are not matched. The node will not try to parse command-like sentences (for example `/my_command`)
 
 Given these two set of tokens
+:ke
 ```
-1 - __send__ __curriculum__ __vitae__
-2 - __send__ __cv__
+1 - ⌘send⌘ ⌘curriculum⌘ ⌘vitae⌘
+2 - ⌘send⌘ ⌘cv⌘
 ```
 then the inbound messages:
 ```
