@@ -78,10 +78,10 @@ Available parameters for the `msg.payload`
 | title | string | Title of the list element |
 | subtitle | string| Sub title of the list element |
 | imageUrl | string | Url of the image element |
-| buttons | Array of [button]| Array of buttons, see `Buttons node` for more details |
+| buttons | array of [button]| Array of buttons, see `Buttons node` for more details |
 | sharable | boolean| The list can be shared |
 | topElementStyle | string | Style for the first element. Valid values: _large_, _compact_ |
-| elements | Array of [element] | An array of elements for the list template (here are the elements created by the previous chained `List Template node` |
+| elements | array of [element] | An array of elements for the list template (here are the elements created by the previous chained `List Template node` |
 
 The `[element]` object
 
@@ -90,6 +90,6 @@ The `[element]` object
 | title | string | Title of the list element |
 | subtitle | string| Sub title of the list element |
 | imageUrl | string | Url of the image element |
-| buttons | Array of [button]| Array of buttons, see `Buttons node` for more details |
+| buttons | array of [button]| Array of buttons, see `Buttons node` for more details |
 
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
