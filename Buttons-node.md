@@ -51,10 +51,16 @@ msg.payload = {
 };
 return msg;
 ```
+Available parameters for the `msg.payload`
 
-Available fields
+| Name | Type |Description |
+| --- | --- | --- |
+| message | string | The message text above the buttons |
+| buttons| array of [button] | The list of inline buttons  |
 
-| Name | Default |Description |
+The `[button]` object
+
+| Name | Type |Description |
 | --- | --- | --- |
 | type | string | Type of button: url, postback, quick-reply, location, call, share, login, logout, newline |
 | label | string | Label of the button |
