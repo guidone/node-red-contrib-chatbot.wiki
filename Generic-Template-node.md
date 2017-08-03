@@ -56,6 +56,26 @@ msg.payload = {
   ]      
 }
 ```
+Available parameters for the `msg.payload`
+
+| Name | Type |Description |
+| --- | --- | --- |
+| title | string | Title of the list element |
+| subtitle | string| Sub title of the list element |
+| imageUrl | string | Url of the image element |
+| buttons | array of [button]| Array of buttons, see `Buttons node` for more details |
+| sharable | boolean| The list can be shared |
+| aspectRatio | string | Aspect ratio of the image. Valid values: _horizontal_, _square_ |
+| elements | array of [element] | An array of elements for the carousel (here are the elements created by the previous chained `Generic Template node` |
+
+The `[element]` object
+
+| Name | Type |Description |
+| --- | --- | --- |
+| title | string | Title of the generic template element |
+| subtitle | string| Sub title of the generic template element |
+| imageUrl | string | Url of the generic template image |
+| buttons | array of [button]| Array of buttons, see `Buttons node` for more details |
 
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
 
