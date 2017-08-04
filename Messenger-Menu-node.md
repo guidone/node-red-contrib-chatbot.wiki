@@ -51,13 +51,13 @@ Available parameters for the `msg.payload`
 | --- | --- | --- |
 | composerInputDisabled | boolean | Disable text input, user will interact only with menu |
 | command | string | Set or delete menu. Valid values: _set_, _delete_ |
-| items | array of [items] | Items of the menu |
+| items | array of [item] | Items of the menu |
 
 The `[item]` object
 
 | Name | Type |Description |
 | --- | --- | --- |
-| type | string | Type of button: url, postback, nested |
+| type | string | Type of button: _url_, _postback_, _nested_ |
 | label | string | Label of the button |
 | value | string | Value returned as payload in `postback` buttons |
 | url | string | Url to redirect to for `url` buttons or authentication URL for `login` buttons |
