@@ -12,7 +12,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
 
 1. [[RedBot nodes|RedBot-nodes]]
     * [[Analytics Node|Analytics-node]]
-    * [[API.ai Node|APIAI-node]]
+    * [[API.ai Node|API.ai-node]]
     * [[Audio Node|Audio-node]]
     * [[Authorized Node|Authorized-node]]
     * [[Buttons Node|Buttons-node]]
