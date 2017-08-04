@@ -1,8 +1,6 @@
-- `IN DEV` Facebook Messenger buttons and quick replies
-- `IN DEV` Facebook Messenger templates
-- Telegram stickies
+- `IN DEV` Improve Messenger Menu (delete)
+- `IN DEV` Telegram stickies
 - Telegram payments
 - Facebook payments
-- Improve Messenger Menu (delete)
 - Slack support
 - Chat context storage and scalability
