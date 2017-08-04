@@ -20,7 +20,7 @@ msg.payload = [
   {
     type: 'postback',
     title: 'Help',
-    payload: '/help'
+    value: '/help'
   }
 ];
 return msg;
@@ -40,7 +40,7 @@ msg.payload = {
     {
       type: 'postback',
       title: 'Help',
-      payload: '/help'
+      value: '/help'
     }
   ]
 }
@@ -56,15 +56,15 @@ Available parameters for the `msg.payload`
 The `[item]` object
 || Name | Type |Description |
 | --- | --- | --- |
-| type | string | Type of button: url, postback, quick-reply, location, call, share, login, logout, newline |
+| type | string | Type of button: url, postback, nested |
 | label | string | Label of the button |
 | value | string | Value returned as payload in `postback` buttons |
 | url | string | Url to redirect to for `url` buttons or authentication URL for `login` buttons |
-| number | string | Phone number to call for `call` buttons |
 | messengerExtensions | boolean | Include Messenger Extensions for `url` buttons|
 | answer | string | The feedback shown on Telegram client for `url` and `postback` buttons|
 | alert | boolean | Show the feedback as alert on Telegram client for `url` and `postback` buttons|
 | webViewHeightRatio | string | Aspect ratio of the webview in Facebook Messenger for `url buttons`. Valid values: _tall_, _compact_, _full_ |
+| call_to_actions | array of [item] | Nested menu items |
 
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
 
