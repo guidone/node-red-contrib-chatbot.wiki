@@ -54,7 +54,8 @@ Available parameters for the `msg.payload`
 | items | array of [items] | Items of the menu |
 
 The `[item]` object
-|| Name | Type |Description |
+
+| Name | Type |Description |
 | --- | --- | --- |
 | type | string | Type of button: url, postback, nested |
 | label | string | Label of the button |
