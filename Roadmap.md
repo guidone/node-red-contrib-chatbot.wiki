@@ -1,4 +1,3 @@
-- `IN DEV` Improve Messenger Menu (delete)
 - `IN DEV` Telegram stickies
 - Telegram payments
 - Facebook payments
