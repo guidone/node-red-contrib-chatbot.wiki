@@ -1,4 +1,4 @@
-* **0.8.1** - Added delete and disable input box in `Messegner menu node`
+* **0.8.1** - Added delete and disable input box in `Messenger menu node`
 * **0.8.0** - [[[breaking changes]|Breaking-Changes-0.8.0]] completely redesigned `Button node`, `Messenger Menu node` configuration, support for url, postback, login, logout, call button, added support for Generic Template (with carousel), Inline Template in Facebook and Quick Replies, deprecated `Account Link node`, improved documentation and parameters passed with `msg.payload`
 * **0.7.5** - Fix inbound audio files in Facebook Messenger
 * **0.7.4** - Rivescript node and Listen node no longer tries to parse command-like messages, Rivescript editor now resizes correctly, debug flag in Rivescript node
