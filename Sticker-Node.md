@@ -20,3 +20,5 @@ Available parameters for the `msg.payload`
 | Name | Type |Description |
 | --- | --- | --- |
 | sticker | string or buffer | The sticker string could be the sticker id, the path for a local file or a URL |
+
+![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
