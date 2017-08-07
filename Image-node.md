@@ -1,16 +1,22 @@
-Send image, prepares the payload to send an image to the chat sender using the <code>Buffer</code> as input or loading the file if specified in the node config.
+The `Image node` sends an image to the chatbot from a local file, URL or Buffer.
 
-The image can be passed through the payload by the upstream node:</p>
+To use this node programmatically, just connect the input to the output of a `File node` (select _binary buffer_ in the _return_ drop down) or send the file name or URL from a upstream `Function node`
+```
+msg.payload = '/my_dir/my_image.png'
+```
+or
 ```
 msg.payload = {
   caption: 'I am the caption',
-  image: msg.payload // an instance of Buffer
+  image: 'http://www.my_host.com/my_dir/my_image.png'
 }
-return msg;
 ```
 
-It's also possible to wire directly a file or http node (choosing _binary buffer_ in the _return_ drop down)
-to the `Image node`.
+Available parameters for the `msg.payload`
+
+| Name | Type |Description |
+| --- | --- | --- |
+| image | string or buffer | The image string could be ae path for a local file or a URL |
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
