@@ -1,3 +1,5 @@
+* **0.8.3** - Added `Sticker node` for Telegram
+* **0.8.2** - Fixed API.ai node
 * **0.8.1** - Added delete and disable input box in `Messenger menu node`
 * **0.8.0** - [[[breaking changes]|Breaking-Changes-0.8.0]] completely redesigned `Button node`, `Messenger Menu node` configuration, support for url, postback, login, logout, call button, added support for Generic Template (with carousel), Inline Template in Facebook and Quick Replies, deprecated `Account Link node`, improved documentation and parameters passed with `msg.payload`
 * **0.7.5** - Fix inbound audio files in Facebook Messenger
