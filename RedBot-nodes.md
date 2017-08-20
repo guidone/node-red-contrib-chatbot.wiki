@@ -40,7 +40,7 @@
 
 |              | Telegram | Facebook | Smooch | Slack |
 |--------------|----------|----------|--------|-------|
-| Analytics    |     ✓    |     ✓    |    ✓   |   ✓   |
+|Analytics|✓|✓|✓|✓|
 | Api.ai       |     ✓    |     ✓    |    ✓   |   ✓   |
 | Audio        |     ✓    |     ✓    |    ✓   |   ✓   |
 | Authorized   |     ✓    |     ✓    |        |       |
