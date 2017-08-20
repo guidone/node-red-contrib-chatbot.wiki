@@ -7,8 +7,8 @@ If a rule is matched, the following rules are skipped and not evaluated. A rule 
 Given these two set of tokens
 :ke
 ```
-1 - ⌘send⌘ ⌘curriculum⌘ ⌘vitae⌘
-2 - ⌘send⌘ ⌘cv⌘
+1 - |send| |curriculum| |vitae|
+2 - |send| |cv|
 ```
 then the inbound messages:
 ```
@@ -24,14 +24,14 @@ then the inbound messages:
 
 Listen node is also capable of a basic simple language processing of the sentence (only available for English) and for a more specific match is possible to specify also the type for a keyword
 ```
-1 - __send[verb]__ __curriculum[noun]__ __vitae__
-2 - __send[verb]__ __cv__
+1 - |send[verb]| |curriculum[noun]| |vitae|
+2 - |send[verb]| |cv|
 ```
 Available types are: _word_ (catches everything), _noun_, _verb_, _adjective_, _conjunction_, _adverb_, _symbol_, _date_, _determiner_, _person_, _number_, _email_, _url_, _currency_.
 
 Keyword types are particularly useful to search for patterns in the user's input and store them in the chat context, for example to match a sentence like <em>"send you curriculum vitae to Peter at peter.something@gmail.com"</em>
 ```
-1 - __send[verb]__ _curriculum__ __to__ __[person]->name__ __at__ __[email]->toemail__
+1 - |send[verb]| |curriculum| |to| |[person]->name| |at| |[email]->toemail|
 ```
 then the inbound messages:
 ```
