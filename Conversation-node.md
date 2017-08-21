@@ -19,6 +19,7 @@ msg.payload = {
 };
 return msg;
 ```
+![Conversation](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-conversation.png)
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
