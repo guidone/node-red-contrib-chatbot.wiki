@@ -1,4 +1,4 @@
-- `IN DEV` Telegram stickies
+- `IN DEV` NLP Lexicons
 - Telegram payments
 - Facebook payments
 - Slack support
