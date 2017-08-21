@@ -18,6 +18,8 @@ Available parameters for the `msg.payload`
 | --- | --- | --- |
 | image | string or buffer | The image string could be ae path for a local file or a URL |
 
+An example of fetching an image with a `Http node`
+
 ![Image node](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-image.png)
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
