@@ -8,4 +8,4 @@ When the sentence is complete the Intent changes the context/topic, for example 
  * **Entity:** are sets of objects of the same class. For example in a sentence like *"I want to switch on the lights in the living room"* the entity **Room** can contain: living room, kitchen, lavatory, etc
 
 The `Api.ai node` works like a kind of loop: the first output is always connected to a message node, this allows the `Api.ai node`  to keep asking question to the user until all the intent requirements are met.
-When the sentence is complete and **Api.ai** has moved  to a new topic (context in **Api.ai** ) the message is forwarded to the proper output based on the matched topic (just like the `Topic node` ).
+When the sentence is complete and **Api.ai** has moved  to a new topic (context in **Api.ai** ) the message is forwarded to the proper output based on the matched topic (just like the `Topic node`).
