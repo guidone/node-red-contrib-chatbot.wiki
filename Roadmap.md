@@ -1,5 +1,5 @@
-- `IN DEV` NLP Lexicons
 - Telegram payments
 - Facebook payments
 - Slack support
+- HipChat support
 - Chat context storage and scalability
