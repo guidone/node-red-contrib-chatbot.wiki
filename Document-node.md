@@ -16,3 +16,8 @@ return msg;
 msg.filename = '/my/local/file.pdf';
 return msg;
 ```
+
+![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
+![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
+![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
+![Smooch](https://img.shields.io/badge/platform-Smooch-orange.svg)
