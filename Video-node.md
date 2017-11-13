@@ -17,3 +17,4 @@ return msg;
 
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
+![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
