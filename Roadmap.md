@@ -1,5 +1,7 @@
+- `IN DEV` Slack support
+- `IN DEV` Chat context storage and scalability
 - Telegram payments
 - Facebook payments
-- Slack support
-- HipChat support
-- Chat context storage and scalability
+- Stride support
+- Viber support
+
