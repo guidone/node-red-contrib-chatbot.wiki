@@ -4,7 +4,7 @@ Creating a chatbot in **Telegram** is very easy, since it allows polling in orde
 
 ![Telegram create chatbot](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/telegram-token.png)
 
-Copy and paste the access token. For more information [read here](https://core.telegram.org/bots/botfather).
+Copy and paste the access token. For more information [read here](https://core.telegram.org/bots#6-botfather).
 Then open your Node-RED and add a Telegram Receiver, in the configuration panel, add a new bot and paste the token
 
 ![Paste Telegram token](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/telegram-token-2.png)
