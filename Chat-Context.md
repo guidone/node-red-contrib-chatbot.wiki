@@ -20,6 +20,7 @@ The chat context is not persisted, it means that if **Node-RED** is restarted th
 * **.remove(key)**: Remove a key from the chat context
 * **.clear()**: Clear all the chat context
 * **.dump()**: Dump in console the chat context
+* **.all()**: Get all keys/values
 
 ### Template Variables
 Some most of the nodes like `Message node` evaluates the specified text with a very simple template system (Handlebars-like syntax).
