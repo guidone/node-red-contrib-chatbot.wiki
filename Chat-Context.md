@@ -1,8 +1,12 @@
 **Node-RED** has two variable context *global* and *flow*, the first is available everywhere in the app, the second just in the executed flow.
 
- **RedBot** introduces the *chat* context where is possible to store information related to the specific user. The `Receiver node` store here some default information like *chatId*, *username*, *authorized*, *firstName*, *lastName*, etc. but it's possible to store any kind of information.
+**RedBot** introduces the *chat* context where is possible to store information related to the specific user. The `Receiver node` store here some default information like *chatId*, *username*, *authorized*, *firstName*, *lastName*, etc. but it's possible to store any kind of information.
 
-To get the chat context in a `Function node`:
+Two chat context providers are available
+- **Memory** _(default)_: it's a very fast and volatile storage, means that when the server is restarted all the stored data is lost. It' the default one (good for experimenting) and all the methods are synchronous
+- **Plain file**: it stores data in a plain _json_ file, all the methods are asynchronous. Currently is only available for **Slack** (soon for **Telegram** and **Facebook**)
+
+To get the chat context in a `Function node` (using the **Memory** context provider): 
 
 ```
 var chat = msg.chat();
@@ -11,9 +15,34 @@ console.log(chat.get('username')); // guidone72
 chat.set('my_stuff', 'remember that');
 ```
 
-The chat context is not persisted, it means that if **Node-RED** is restarted the context is lost. In the future releases there will be support for an external storage.
+The same with **Plain file** context provider
+
+```
+var chat = msg.chat();
+chat.get('authorized')
+  .then(function(authorized) {
+    console.log(authorized); // is the user authorized
+    node.send(msg);
+  });
+```
+
+since it's asynchronous all methods return a Promise. It's also possibile to combine multiple calls
+
+```
+var chat = msg.chat();
+chat.get('authorized', 'username')
+  .then(function(variables) {
+    console.log(variables.authorized); // is the user authorized
+    console.log(variables.username); // guidone72
+    return chat.set('my_stuff', 'remember that');
+  })
+  .then(function() {
+    node.send(msg);  // pass thru when the chat.set is over
+  });
+```
 
 ### Chat context methods
+All context providers support these methods:
 
 * **.get(key)**: Get a value for a specific key
 * **.set(key, value)**: Set the value for a specific key
