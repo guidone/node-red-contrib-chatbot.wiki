@@ -41,7 +41,12 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Waiting Node|Waiting-node]]
     * [[Video Node|Video-node]]
     * [[Voice Node|Voice-node]]
-2. [[Examples|Examples]]
+2. Chat Platform Nodes
+    * [[Facebook|Facebook-Receiver-node]]
+    * [[Slack|Slack-Receiver-node]]
+    * [[Smooch|Smooch-Receiver-node]]
+    * [[Telegram|Telegram-Receiver-node]]
+3. [[Examples|Examples]]
     * [[Basic Send Message|Basic-send-message]]
     * [[Collect Email|Collect-email]]
     * [[Authorized Users|Authorized-users]]
@@ -52,9 +57,9 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Send position|Send-position]]
     * [[RiveScript parser|Rivescript-parser]]
     * [[Api.ai|Api.ai]]
-3. [[Advanced examples|Advanced-Examples]]
-4. [[Chat context|Chat-Context]]
-5. [[Changelog|Changelog]]
-6. [[Roadmap|Roadmap]]
+4. [[Advanced examples|Advanced-Examples]]
+5. [[Chat context|Chat-Context]]
+6. [[Changelog|Changelog]]
+7. [[Roadmap|Roadmap]]
 
 
