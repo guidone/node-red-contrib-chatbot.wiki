@@ -46,7 +46,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Slack|Slack-Receiver-node]]
     * [[Smooch|Smooch-Receiver-node]]
     * [[Telegram|Telegram-Receiver-node]]
-3. [[Examples|Examples]]
+3. Examples
     * [[Basic Send Message|Basic-send-message]]
     * [[Collect Email|Collect-email]]
     * [[Authorized Users|Authorized-users]]
