@@ -2,7 +2,7 @@ In order to use all RedBot functionalities with Slack, it's necessary to create 
 
 ![Create App](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-1.png)
 
-Next you have to attach a chat bot to the app
+Next attach a chat bot to the app
 
 ![Attach Bot](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-2.png)
 
@@ -14,6 +14,6 @@ Then install the app in your Slack in your workspace (the "Install App" link on 
 
 ![Install App](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-4.png)
 
-and finally you get the Chat bot **token** to use in the **RedBot** configuration panel
+and finally get the Chat bot **token** to use in the **RedBot** configuration panel
 
 ![Get The Bot Token](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-5.png)
