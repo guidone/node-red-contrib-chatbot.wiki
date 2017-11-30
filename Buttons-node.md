@@ -62,7 +62,7 @@ The `[button]` object
 
 | Name | Type |Description |
 | --- | --- | --- |
-| type | string | Type of button: url, postback, quick-reply, location, call, share, login, logout, newline |
+| type | string | Type of button: _url_, _postback_, _quick-reply_, _location_, _call_, _share_, _login_, _logout_, _newline_ |
 | label | string | Label of the button |
 | value | string | Value returned as payload in `postback` buttons |
 | url | string | Url to redirect to for `url` buttons or authentication URL for `login` buttons |
@@ -70,7 +70,7 @@ The `[button]` object
 | messengerExtensions | boolean | Include Messenger Extensions for `url` buttons|
 | answer | string | The feedback shown on Telegram client for `url` and `postback` buttons|
 | alert | boolean | Show the feedback as alert on Telegram client for `url` and `postback` buttons|
-| style | string | Style of buttons in Slack: default, primary, danger|
+| style | string | Style of buttons in Slack: _default_, _primary_, _danger_|
 | webViewHeightRatio | string | Aspect ratio of the webview in Facebook Messenger for `url buttons`. Valid values: _tall_, _compact_, _full_ |
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
