@@ -40,18 +40,18 @@
 
 |              | Telegram | Facebook | Smooch | Slack |
 |--------------|----------|----------|--------|-------|
-|Analytics|✓|✓|✓|✓|
+|Analytics     |     ✓    |     ✓    |    ✓   |   ✓   |
 | Api.ai       |     ✓    |     ✓    |    ✓   |   ✓   |
 | Audio        |     ✓    |     ✓    |    ✓   |   ✓   |
-| Authorized   |     ✓    |     ✓    |        |       |
+| Authorized   |     ✓    |     ✓    |        |   ✓   |
 | Buttons      |     ✓    |     ✓    |    ✓   |       |
-| Command      |     ✓    |     ✓    |    ✓   |   ✓   |
+| Command      |     ✓    |     ✓    |    ✓   |       |
 | Context      |     ✓    |     ✓    |    ✓   |   ✓   |
 | Conversation |     ✓    |     ✓    |    ✓   |   ✓   |
 | Debug        |     ✓    |     ✓    |    ✓   |   ✓   |
 | Document     |     ✓    |     ✓    |        |       |
 | Generic Template |          |     ✓    |        |       |
-| Image        |     ✓    |     ✓    |    ✓   |       |
+| Image        |     ✓    |     ✓    |    ✓   |   ✓   |
 | Keyboard     |     ✓    |          |        |       |
 | Language     |     ✓    |     ✓    |    ✓   |   ✓   |
 | Listen       |     ✓    |     ✓    |    ✓   |   ✓   |
@@ -65,6 +65,6 @@
 | RiveScript   |     ✓    |     ✓    |    ✓   |   ✓   |
 | Topic        |     ✓    |     ✓    |    ✓   |   ✓   |
 | Transport    |     ✓    |     ✓    |    ✓   |   ✓   |
-| Waiting      |     ✓    |     ✓    |        |       |
+| Waiting      |     ✓    |     ✓    |        |   ✓   |
 | Voice        |     ✓    |     ✓    |        |       |
-| Video        |     ✓    |     ✓    |        |       |
+| Video        |     ✓    |     ✓    |        |   ✓   |
