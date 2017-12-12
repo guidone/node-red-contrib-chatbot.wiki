@@ -1,0 +1,1 @@
+Used to control the flow of the chatbot based on the type message.
