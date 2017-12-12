@@ -15,6 +15,8 @@ The message type is stored in the `payload` of the message
   }
 }
 ```
+This is useful for example when a **Telegram** and inline queries: since the inline query comes out a `Telegram Receiver node` with the type `inline_query`, id could be useful to intercept this kind of messages and redirect to a proper parser.
+
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
