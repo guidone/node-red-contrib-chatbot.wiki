@@ -18,7 +18,7 @@ and can be sent to any other parser nodes like other messages.
 
 At some point of the flow it might be useful to route the incoming message on a different path based on the type, for example in order to handle the inline query differently, here is where the `Switch node` might be useful
 
-![Switch node example](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-simple.png)
+![Switch node example](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-switch.png)
 
 After a inline query is received, use a `Function node` to prepare the payload to send to a `Inline Query Results node` and then to a `Telegram Sender node`
 
