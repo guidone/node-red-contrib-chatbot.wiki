@@ -22,7 +22,7 @@ At some point of the flow it might be useful to route the incoming message on a 
 
 After a inline query is received, use a `Function node` to prepare the payload to send to a `Inline Query Results node` and then to a `Telegram Sender node`
 
-With the `Function node`
+The `Function node`
 
 ```
 msg.payload = [
