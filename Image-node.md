@@ -16,7 +16,7 @@ Available parameters for the `msg.payload`
 
 | Name | Type |Description |
 | --- | --- | --- |
-| image | string or buffer | The image string could be ae path for a local file or a URL |
+| image | string or buffer | The image string could be a path for a local file or a URL |
 
 An example of fetching an image with a `Http node`
 
