@@ -6,6 +6,7 @@
 * [[Document Node|Document-node]]: takes the `msg.payload` binary (or a local file) and sends out as generic file to the chat (with zip on the fly if needed)
 * [[Generic Template Node|Generic-Template-node]]
 * [[Image Node|Image-node]]: takes the `msg.payload` binary (or a local file) and sends out as image to the chat
+* [[Inline Query|Inline-Query-node]]: inline query chatbots for Telegram
 * [[Keyboard Node|Keyboard-node]]: custom keyboard for quick replies
 * [[List Template Node|List-Template-node]]: list templates for *Facebook Messenger*
 * [[Message Node|Message-node]]: sends a text message from the chat bot, supports templating (variable like `{{firstName}}`, etc), tracking of response and quoting a previous comment
@@ -26,6 +27,7 @@
 * [[Listen Node|Listen-node]]: listen for a set of tokens, it's a very simple way to match sentences
 * [[Parse Node|Parse-node]]: parse the incoming message searching for some type of data (string, number, date, location, contact, etc)
 * [[Rivescript Node|Rivescript-node]]: use [RiveScript.com](https://www.rivescript.com/) to elaborate answers
+* [[Switch Node|Switch-node]]: Switch based on type of message
 * [[Transport Node|Transport-node]]: filter by type of transport
 * [[Topic Node|Topic-node]]: Control the flow based on the topic
 
@@ -52,6 +54,7 @@
 | Document     |     ✓    |     ✓    |        |       |
 | Generic Template |          |     ✓    |        |       |
 | Image        |     ✓    |     ✓    |    ✓   |   ✓   |
+| Inline Query     |     ✓    |          |        |       |
 | Keyboard     |     ✓    |          |        |       |
 | Language     |     ✓    |     ✓    |    ✓   |   ✓   |
 | Listen       |     ✓    |     ✓    |    ✓   |   ✓   |
@@ -63,6 +66,7 @@
 | Quick Replies |          |     ✓    |        |       |
 | Request      |     ✓    |          |        |       |
 | RiveScript   |     ✓    |     ✓    |    ✓   |   ✓   |
+| Switch       |     ✓    |     ✓    |    ✓   |   ✓   |
 | Topic        |     ✓    |     ✓    |    ✓   |   ✓   |
 | Transport    |     ✓    |     ✓    |    ✓   |   ✓   |
 | Waiting      |     ✓    |     ✓    |        |   ✓   |
