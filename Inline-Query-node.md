@@ -56,4 +56,5 @@ Available parameters for `msg.payload`:
 | caching | integer | How long results are cached, in seconds |
 | personal | boolean | If the results should be presented privately to the user |
 
+
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
