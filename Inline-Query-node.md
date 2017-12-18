@@ -48,4 +48,12 @@ return msg;
 
 Learn more [here](https://core.telegram.org/bots/api#inline-mode) about what kind of message it's possible to send as inline query answer.
 
+Available parameters for `msg.payload`:
+
+| Name | Type |Description |
+| --- | --- | --- |
+| inlineQueryAnswer | array of obj | The query results to show to the client |
+| caching | integer | How long results are cached, in seconds |
+| personal | boolean | If the results should be presented privately to the user |
+
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
