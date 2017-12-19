@@ -52,7 +52,7 @@
 | Conversation |     ✓    |     ✓    |    ✓   |   ✓   |
 | Debug        |     ✓    |     ✓    |    ✓   |   ✓   |
 | Document     |     ✓    |     ✓    |        |       |
-| Generic Template |          |     ✓    |        |       |
+| Generic Template |          |     ✓    |        |   ✓   |
 | Image        |     ✓    |     ✓    |    ✓   |   ✓   |
 | Inline Query     |     ✓    |          |        |       |
 | Keyboard     |     ✓    |          |        |       |
