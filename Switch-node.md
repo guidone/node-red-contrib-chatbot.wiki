@@ -15,7 +15,7 @@ The message type is stored in the `payload` of the message
   }
 }
 ```
-This is useful for example when a **Telegram** and inline queries: since the inline query comes out a `Telegram Receiver node` with the type `inline_query`, id could be useful to intercept this kind of messages and redirect to a proper parser.
+This is useful for example when a **Telegram** and inline queries: since the inline query comes out a `Telegram Receiver node` with the type `inline-query`, id could be useful to intercept this kind of messages and redirect to a proper parser.
 
 ![Example Switch](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-switch.png)
 
