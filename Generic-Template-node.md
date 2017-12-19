@@ -78,4 +78,5 @@ The `[element]` object
 | buttons | array of [button]| Array of buttons, see `Buttons node` for more details |
 
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
+![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
 
