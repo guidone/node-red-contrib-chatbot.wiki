@@ -1,7 +1,10 @@
-- `IN DEV` Slack support
-- `IN DEV` Chat context storage and scalability
+- Slack attachments
 - Telegram payments
 - Facebook payments
 - Stride support
 - Viber support
-
+- Calendar node
+- Super Script support
+- New chat context engine for Facebook Messenger
+- New chat context engine for Smooch
+- Email connector
