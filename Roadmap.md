@@ -1,4 +1,6 @@
 - Slack attachments
+- `IN DEV` Slack generic templates
+- `IN DEV` Slack dialogs
 - Telegram payments
 - Facebook payments
 - Stride support
