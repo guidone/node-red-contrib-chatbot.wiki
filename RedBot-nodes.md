@@ -72,5 +72,5 @@
 | Topic        |     ✓    |     ✓    |    ✓   |   ✓   |
 | Transport    |     ✓    |     ✓    |    ✓   |   ✓   |
 | Waiting      |     ✓    |     ✓    |        |   ✓   |
-| Voice        |     ✓    |     ✓    |        |       |
+| Voice        |     ✓    |     ✓    |        |   ✓   |
 | Video        |     ✓    |     ✓    |        |   ✓   |
