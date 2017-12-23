@@ -4,6 +4,7 @@
 * [[Buttons Node|Buttons-node]]: inline buttons
 * [[Conversation Node|Conversation-node]]: starts a conversation to a specific user
 * [[Document Node|Document-node]]: takes the `msg.payload` binary (or a local file) and sends out as generic file to the chat (with zip on the fly if needed)
+* [[Dialog Node|Dialog-node]]: open dialog forms on the Slack client
 * [[Generic Template Node|Generic-Template-node]]
 * [[Image Node|Image-node]]: takes the `msg.payload` binary (or a local file) and sends out as image to the chat
 * [[Inline Query|Inline-Query-node]]: inline query chatbots for Telegram
@@ -51,6 +52,7 @@
 | Context      |     ✓    |     ✓    |    ✓   |   ✓   |
 | Conversation |     ✓    |     ✓    |    ✓   |   ✓   |
 | Debug        |     ✓    |     ✓    |    ✓   |   ✓   |
+| Dialog       |          |          |        |   ✓   |
 | Document     |     ✓    |     ✓    |        |       |
 | Generic Template |          |     ✓    |        |   ✓   |
 | Image        |     ✓    |     ✓    |    ✓   |   ✓   |
