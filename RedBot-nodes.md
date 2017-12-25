@@ -66,7 +66,7 @@
 | Parse        |     ✓    |     ✓    |    ✓   |   ✓   |
 | QR Code      |     ✓    |     ✓    |    ✓   |   ✓   |
 | Quick Replies |          |     ✓    |        |       |
-| Request      |     ✓    |          |        |       |
+| Request      |     ✓    |     ✓    |        |       |
 | RiveScript   |     ✓    |     ✓    |    ✓   |   ✓   |
 | Switch       |     ✓    |     ✓    |    ✓   |   ✓   |
 | Topic        |     ✓    |     ✓    |    ✓   |   ✓   |
