@@ -25,7 +25,7 @@ Available parameters for the `msg.payload`
 | --- | --- | --- |
 | rules | array of [rule] | The list of rules |
 
-The `[button]` object
+The `[rule]` object
 
 | Name | Type |Description |
 | --- | --- | --- |
