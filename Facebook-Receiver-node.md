@@ -2,7 +2,7 @@ Setting up a **Facebook Messenger** bot is quite tricky since Facebook API talks
 We'll use **ngrok** to create a https tunnel for our local **Node-RED** instance. Install it, then open a shell window and run
 
 ```
-ngrok http 127.0.0.1:1088
+ngrok http 127.0.0.1:1880
 ```
 You should get something like
 
