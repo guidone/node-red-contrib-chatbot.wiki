@@ -1,3 +1,5 @@
+**This node is deprecated, use the [[rules node|Rules-node]]**.
+
 Control the flow based on the topic. Use the topic to restrict the working area of your bot's parsers based on
 the user intentions.
 
