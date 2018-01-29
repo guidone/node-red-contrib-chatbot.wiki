@@ -29,9 +29,10 @@ The `[rule]` object
 
 | Name | Type |Description |
 | --- | --- | --- |
-| type | string | Type of rule: _inbound_, _outbound_, _isTopicEmpty_, _catchAll_, _isNotTopic_, _isTopic_, _hasNotVariable_, _hasVariable_ |
+| type | string | Type of rule: _inbound_, _outbound_, _isTopicEmpty_, _catchAll_, _isNotTopic_, _isTopic_, _hasNotVariable_, _hasVariable_, _command_ |
 | topic | string | Match the rule if the flow topic matches/doesn't match the specified topic. Required for  _isNotTopic_ and _isTopic_  |
 | variable | string | Match the rule if the context variable is defined/not defined. Required for _hasVariable_ and _hasNotVariable_ |
+| command | string | Match the input command, if any. Required for _command_ |
 
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
