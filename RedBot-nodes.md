@@ -27,6 +27,7 @@
 * [[Language Node|Language-node]]: detect message language
 * [[Listen Node|Listen-node]]: listen for a set of tokens, it's a very simple way to match sentences
 * [[Parse Node|Parse-node]]: parse the incoming message searching for some type of data (string, number, date, location, contact, etc)
+* [[Rules node|Rules-node]]: redirect the incoming message based on rules (topic, variables, etc)
 * [[Rivescript Node|Rivescript-node]]: use [RiveScript.com](https://www.rivescript.com/) to elaborate answers
 * [[Switch Node|Switch-node]]: Switch based on type of message
 * [[Transport Node|Transport-node]]: filter by type of transport
@@ -43,7 +44,7 @@
 
 |              | Telegram | Facebook | Smooch | Slack |
 |--------------|----------|----------|--------|-------|
-|Analytics     |     ✓    |     ✓    |    ✓   |   ✓   |
+| Analytics    |     ✓    |     ✓    |    ✓   |   ✓   |
 | Api.ai       |     ✓    |     ✓    |    ✓   |   ✓   |
 | Audio        |     ✓    |     ✓    |    ✓   |   ✓   |
 | Authorized   |     ✓    |     ✓    |        |   ✓   |
@@ -67,6 +68,7 @@
 | QR Code      |     ✓    |     ✓    |    ✓   |   ✓   |
 | Quick Replies |          |     ✓    |        |       |
 | Request      |     ✓    |     ✓    |        |       |
+| Rules        |     ✓    |     ✓    |    ✓   |   ✓   |
 | RiveScript   |     ✓    |     ✓    |    ✓   |   ✓   |
 | Switch       |     ✓    |     ✓    |    ✓   |   ✓   |
 | Topic        |     ✓    |     ✓    |    ✓   |   ✓   |
