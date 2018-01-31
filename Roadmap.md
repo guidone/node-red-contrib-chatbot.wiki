@@ -1,3 +1,5 @@
+- Attachment node for Slack
+- Combo item for Slack
 - Telegram payments
 - Facebook payments
 - Stride support
