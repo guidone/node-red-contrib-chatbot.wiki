@@ -1,3 +1,4 @@
+- `DEV` support for NodeRED projects
 - Attachment node for Slack
 - Combo item for Slack
 - Telegram payments
