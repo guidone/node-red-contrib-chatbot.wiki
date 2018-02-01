@@ -62,7 +62,10 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[RiveScript parser|Rivescript-parser]]
     * [[Api.ai|Api.ai]]
 4. [[Advanced examples|Advanced-Examples]]
-5. [[Chat context|Chat-Context]]
+5. Advanced topics
+    * [[Chat context|Chat-Context]]
+    * [[Anatomy of a message|Anatomy-of-a-Message]]
+    * [[Best practice|Best-practice]]
 6. [[Changelog|Changelog]]
 7. [[Roadmap|Roadmap]]
 
