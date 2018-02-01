@@ -38,6 +38,6 @@ The `msg` object has also some methods:
 
 | Method    | Return |Description |
 | --------- | -------------------------- | --- |
-| .chat()   | instance of ChatContext()  | Returns the current chat context, a persisted memory space related to the current user, see [[Chat-Context|here]] for more information |
+| .chat()   | instance of ChatContext()  | Returns the current chat context, a persisted memory space related to the current user, see [here](https://github.com/guidone/node-red-contrib-chatbot/wiki/Chat-Context) for more information |
 | .client() | Object / Class             | Returns the underlying class used for a specific platform, depends on the platform: [Telegram](https://github.com/yagop/node-telegram-bot-api), [Slack](https://github.com/slackapi/node-slack-sdk). Use this to get the wrapped class and access features of a specific platform not yet implemented in **RedBot** |
-| .api()    | instance of ChatPlatform() | ChatPlatform is a wrapper for third party platform libraries, it translates incoming messages into a common format suitable for **RedBot**, it's unlikely you'll need this |
+| .api()    | instance of ChatPlatform() | _ChatPlatform_ is a wrapper for third party platform libraries, it translates incoming messages into a common format suitable for **RedBot**, it's unlikely you'll need this |
