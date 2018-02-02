@@ -6,7 +6,7 @@ Shield your senders/receivers nodes with some `Link nodes` in order to minimize 
 ![Link nodes](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/best_practice_shield.png)
 
 ### Message versions
-With [[Message node|Message-node]] it's possible to specify different message versions, they will be chosed randomly. This makes your chatbot less _robotic_ and more human.
+With [[Message node|Message-node]] it's possible to specify different message versions, they will be chosen randomly. This makes your chatbot less _robotic_ and more human.
 
 ### Use sub-flows
 Complex flows can be rearranged in sub-flows, this is useful to unclutter your chatbot and keep the complexity under control while it grows.
