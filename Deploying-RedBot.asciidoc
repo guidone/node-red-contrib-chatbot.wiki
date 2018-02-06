@@ -1,4 +1,4 @@
-`Telegram Receiver` and `Telegram Sender` have a double bot configuration for _development_ and _production_. By default is used the _development_ configuration. To use _production_ configuration, edit **Node-RED** settings file (_settings.js_) and set the _environment_ globoal variable to _"production"_.
+All sender/receiver nodes have a double bot configuration for _development_ and _production_. By default is used the _development_ configuration. To use _production_ configuration, edit **Node-RED** settings file (_settings.js_) and set the _environment_ global variable to _"production"_.
 
 ```
 {
@@ -10,4 +10,8 @@
 }
 ```
 
-In this way the same Node-RED project (the same git repository) will work in two  
+In this way the same **Node-RED** project (the same git repository) will work in two different environments **without changes**. Deploying the chatbot to production will require just a couple of clicks:
+
+1. After all changes to the local chatbot are complete, go to the _History_ > _Local Changes_ panel of **Node-RED** and the commit all changes
+2. Switch to _Commit History_ and push the changes to the remote GIT repository (see GIT documentation for help on adding a remote repository to a local repository)
+3. Open **Node-RED** on the production environment, go to _History_ > _Commit History_ and then pull from remote repository
