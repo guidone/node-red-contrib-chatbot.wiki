@@ -46,4 +46,6 @@ http://youraddress.ngrok.io/redbot/facebook/test
 ```
 
 If you get an _"ok"_ then **Node-RED** is up and running.
-In order test if it works: connect a `Debug Node` to the `Facebook Receiver Node`, then open the Facebook page selected before (when the access token was generated), click on the _"Message"_ button and type something, then check the console. 
+In order test if it works: connect a `Debug Node` to the `Facebook Receiver Node`, then open the Facebook page selected before (when the access token was generated), click on the _"Message"_ button and type something, then check the console.
+
+`Facebook Receiver` and `Facebook Sender` have a double bot configuration for _development_ and _production_. By default is used the _development_ configuration. To use _production_ configuration, edit **Node-RED** settings file (_settings.js_) and set the _environment_ global variable to _"production"_. See [[here|Deploying-RedBot]] for more details. 
