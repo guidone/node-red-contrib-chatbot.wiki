@@ -8,3 +8,17 @@ Copy and paste the access token. For more information [read here](https://core.t
 Then open your Node-RED and add a Telegram Receiver, in the configuration panel, add a new bot and paste the token
 
 ![Paste Telegram token](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/telegram-token-2.png)
+
+`Telegram Receiver` and `Telegram Sender` have a double bot configuration for _development_ and _production_. By default is used the _development_ configuration. To use _production_ configuration, edit **Node-RED** settings file (_settings.js_) and set the _environment_ globoal variable to _"production"_.
+
+```
+{
+  // ...
+  functionGlobalContext: {
+    environment: 'development',
+    // ...
+  }
+}
+```
+
+In this way the same Node-RED project (the same git repository) will work in two  
