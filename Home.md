@@ -66,6 +66,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Chat context|Chat-Context]]
     * [[Anatomy of a message|Anatomy-of-a-Message]]
     * [[Best practice|Best-practice]]
+    * [[Deploying|Deploying-RedBot]]
 6. [[Changelog|Changelog]]
 7. [[Roadmap|Roadmap]]
 
