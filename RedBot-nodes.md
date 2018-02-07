@@ -21,7 +21,6 @@
 
 ### Parsing and flow control nodes
 
-* [[API.ai Node|API.ai-node]]: process messages with *API.ai*
 * [[Authorized Node|Authorized-node]]: detect if the current chat user is authorized
 * [[Command Node|Command-node]]: listen to a command type message (for example `/command1`, `/my-command`, etc)
 * [[Language Node|Language-node]]: detect message language
@@ -45,7 +44,6 @@
 |              | Telegram | Facebook | Smooch | Slack |
 |--------------|----------|----------|--------|-------|
 | Analytics    |     ✓    |     ✓    |    ✓   |   ✓   |
-| Api.ai       |     ✓    |     ✓    |    ✓   |   ✓   |
 | Audio        |     ✓    |     ✓    |    ✓   |   ✓   |
 | Authorized   |     ✓    |     ✓    |        |   ✓   |
 | Buttons      |     ✓    |     ✓    |    ✓   |       |
