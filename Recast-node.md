@@ -31,6 +31,10 @@ If the user says _"I want a martini"_, the topic will be switched to _"want-drin
 ```
 Generally after a `Recast.ai node` it's useful a `Rules node` to test the _topic_ variable and redirect the flow based on user's intent.
 
+Grab the access token at the bottom of the **Recast.ai** page
+
+![Recast token](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-recast-2.png)
+
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
 ![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
