@@ -1,3 +1,4 @@
+- `IN DEV` Recast.ai node
 - Improve documentation for third party devs
 - Advanced example for rules node
 - Attachments node for Slack
