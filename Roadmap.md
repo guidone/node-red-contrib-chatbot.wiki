@@ -1,3 +1,5 @@
+- Improve documentation for third party devs
+- Advanced example for rules node
 - Attachments node for Slack
 - Combo item for Slack
 - Telegram payments
