@@ -23,9 +23,11 @@
 
 * [[Authorized Node|Authorized-node]]: detect if the current chat user is authorized
 * [[Command Node|Command-node]]: listen to a command type message (for example `/command1`, `/my-command`, etc)
+* * [[Dialogflow.ai Node|Dialogflow-node]]: use NLP of [Dialogflow.ai](https://www.dialogflow.ai)
 * [[Language Node|Language-node]]: detect message language
 * [[Listen Node|Listen-node]]: listen for a set of tokens, it's a very simple way to match sentences
 * [[Parse Node|Parse-node]]: parse the incoming message searching for some type of data (string, number, date, location, contact, etc)
+* [[Recast.ai node|Recast-node]]: use NLP of [Recast.ai](https://www.recast.ai)
 * [[Rules node|Rules-node]]: redirect the incoming message based on rules (topic, variables, etc)
 * [[Rivescript Node|Rivescript-node]]: use [RiveScript.com](https://www.rivescript.com/) to elaborate answers
 * [[Switch Node|Switch-node]]: Switch based on type of message
