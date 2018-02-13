@@ -5,18 +5,27 @@ For a complete tutorial about **Dialogflow.ai** give a look [here](https://dialo
 - if no _intent_ is detected, then the incoming message is redirected to the second output
 - if an _intent_ is detected, then it's stored in the context variable `topic` and a key/value hash of all relevant information extracted is sent to the first output along with other informations
 
-**Dialogflow.ai** is able to create a full featured chatbot, nevertheless it can be used just for it's NLP and to detetect/classify user's sentences.
+**Dialogflow.ai** is able to create a full featured chatbot, nevertheless it can be used just for the NLP capabilities and to detetect/classify user's sentences.
 
-For example, create an intent `want-drink` and train with these phrases
+For example, create `Drinks` with these values
 
 ```
-I want a martini
+martini rosso
+mojito
+moscow mule
+old fashion
+```
+
+Then create an intent `want-drink` and train with these phrases
+
+```
+I want a martini rosso
 May I have a martini
 Can I have a moscow mule
 May I have a mojito
 ```
 
-and mark the words _"martini"_, _"moscow mule"_ and _"mojito"_ as a new entity called `drink`, then prepare a flow like this
+and verify that the words _"martini rosso"_, _"martini"_, _"moscow mule"_ and _"mojito"_ are already marked with the entity `Drinks`, then prepare a flow like this
 
 ![Recast flow](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-recast.png)
 
@@ -27,13 +36,11 @@ If the user says _"I want a martini"_, the topic will be switched to _"want-drin
   payload: {
     intent: 'want-drink',
     variables: { 
-      pronoun: 'I', 
-      number: 1, 
-      drink: 'martini' 
+      Drinks: 'martini rosso'
     }
 }
 ```
-Generally after a `Recast.ai node` it's useful a `Rules node` to test the _topic_ variable and redirect the flow based on user's intent.
+Generally after a `Dialogflow.ai node` it's useful a `Rules node` to test the _topic_ variable and redirect the flow based on user's intent.
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
