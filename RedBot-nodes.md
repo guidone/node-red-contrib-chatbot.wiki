@@ -23,7 +23,7 @@
 
 * [[Authorized Node|Authorized-node]]: detect if the current chat user is authorized
 * [[Command Node|Command-node]]: listen to a command type message (for example `/command1`, `/my-command`, etc)
-* * [[Dialogflow.ai Node|Dialogflow-node]]: use NLP of [Dialogflow.ai](https://www.dialogflow.ai)
+* [[Dialogflow.com Node|Dialogflow-node]]: use NLP of [Dialogflow.com](https://www.dialogflow.com)
 * [[Language Node|Language-node]]: detect message language
 * [[Listen Node|Listen-node]]: listen for a set of tokens, it's a very simple way to match sentences
 * [[Parse Node|Parse-node]]: parse the incoming message searching for some type of data (string, number, date, location, contact, etc)
