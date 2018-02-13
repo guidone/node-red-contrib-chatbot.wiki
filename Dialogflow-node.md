@@ -3,9 +3,9 @@
 For a complete tutorial about **Dialogflow.ai** give a look [here](https://dialogflow.com/docs/getting-started/building-your-first-agent). The `Dialogflow node` sends the text of the incoming message to the **Dialogflow.ai** servers, then:
 
 - if no _intent_ is detected, then the incoming message is redirected to the second output
-- if an _intent_ is detected, then it's stored in the context variable `topic` and a key/value hash of all relevant information extracted is sent to the first output
+- if an _intent_ is detected, then it's stored in the context variable `topic` and a key/value hash of all relevant information extracted is sent to the first output along with other informations
 
-**Dialogflow.ai** is able to create a
+**Dialogflow.ai** is able to create a full featured chatbot, nevertheless it can be used just for it's NLP and to detetect/classify user's sentences.
 
 For example, create an intent `want-drink` and train with these phrases
 
@@ -16,7 +16,7 @@ Can I have a moscow mule
 May I have a mojito
 ```
 
-and mark the words "martini", "moscow mule" and "mojito" as a new entity called `drink`, then prepare a flow like this
+and mark the words _"martini"_, _"moscow mule"_ and _"mojito"_ as a new entity called `drink`, then prepare a flow like this
 
 ![Recast flow](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-recast.png)
 
