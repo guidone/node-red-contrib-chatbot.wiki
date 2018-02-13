@@ -22,11 +22,13 @@ If the user says _"I want a martini"_, the topic will be switched to _"want-drin
 
 ```
 {
-  payload: { 
-    pronoun: 'I', 
-    number: 1, 
-    drink: 'martini' 
-  }
+  payload: {
+    intent: 'want-drink',
+    variables: { 
+      pronoun: 'I', 
+      number: 1, 
+      drink: 'martini' 
+    }
 }
 ```
 Generally after a `Recast.ai node` it's useful a `Rules node` to test the _topic_ variable and redirect the flow based on user's intent.
