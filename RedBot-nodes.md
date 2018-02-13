@@ -43,36 +43,38 @@
 
 ### Platform Availability
 
-|              | Telegram | Facebook | Smooch | Slack |
-|--------------|----------|----------|--------|-------|
-| Analytics    |     ✓    |     ✓    |    ✓   |   ✓   |
-| Audio        |     ✓    |     ✓    |    ✓   |   ✓   |
-| Authorized   |     ✓    |     ✓    |        |   ✓   |
-| Buttons      |     ✓    |     ✓    |    ✓   |       |
-| Command      |     ✓    |     ✓    |    ✓   |       |
-| Context      |     ✓    |     ✓    |    ✓   |   ✓   |
-| Conversation |     ✓    |     ✓    |    ✓   |   ✓   |
-| Debug        |     ✓    |     ✓    |    ✓   |   ✓   |
-| Dialog       |          |          |        |   ✓   |
-| Document     |     ✓    |     ✓    |        |       |
+|                  | Telegram | Facebook | Smooch | Slack |
+|------------------|----------|----------|--------|-------|
+| Analytics        |     ✓    |     ✓    |    ✓   |   ✓   |
+| Audio            |     ✓    |     ✓    |    ✓   |   ✓   |
+| Authorized       |     ✓    |     ✓    |        |   ✓   |
+| Buttons          |     ✓    |     ✓    |    ✓   |       |
+| Command          |     ✓    |     ✓    |    ✓   |       |
+| Context          |     ✓    |     ✓    |    ✓   |   ✓   |
+| Conversation     |     ✓    |     ✓    |    ✓   |   ✓   |
+| Debug            |     ✓    |     ✓    |    ✓   |   ✓   |
+| Dialog           |          |          |        |   ✓   |
+| Dialogflow.com   |    ✓     |     ✓    |   ✓    |   ✓   |
+| Document         |     ✓    |     ✓    |        |       |
 | Generic Template |          |     ✓    |        |   ✓   |
-| Image        |     ✓    |     ✓    |    ✓   |   ✓   |
+| Image            |     ✓    |     ✓    |    ✓   |   ✓   |
 | Inline Query     |     ✓    |          |        |       |
-| Keyboard     |     ✓    |          |        |       |
-| Language     |     ✓    |     ✓    |    ✓   |   ✓   |
-| Listen       |     ✓    |     ✓    |    ✓   |   ✓   |
-| Log          |     ✓    |     ✓    |    ✓   |   ✓   |
-| Message      |     ✓    |     ✓    |    ✓   |   ✓   |
-| Messenger Menu |          |     ✓    |        |       |
-| Parse        |     ✓    |     ✓    |    ✓   |   ✓   |
-| QR Code      |     ✓    |     ✓    |    ✓   |   ✓   |
-| Quick Replies |          |     ✓    |        |       |
-| Request      |     ✓    |     ✓    |        |       |
-| Rules        |     ✓    |     ✓    |    ✓   |   ✓   |
-| RiveScript   |     ✓    |     ✓    |    ✓   |   ✓   |
-| Switch       |     ✓    |     ✓    |    ✓   |   ✓   |
-| Topic        |     ✓    |     ✓    |    ✓   |   ✓   |
-| Transport    |     ✓    |     ✓    |    ✓   |   ✓   |
-| Waiting      |     ✓    |     ✓    |        |   ✓   |
-| Voice        |     ✓    |     ✓    |        |   ✓   |
-| Video        |     ✓    |     ✓    |        |   ✓   |
+| Keyboard         |     ✓    |          |        |       |
+| Language         |     ✓    |     ✓    |    ✓   |   ✓   |
+| Listen           |     ✓    |     ✓    |    ✓   |   ✓   |
+| Log              |     ✓    |     ✓    |    ✓   |   ✓   |
+| Message          |     ✓    |     ✓    |    ✓   |   ✓   |
+| Messenger Menu   |          |     ✓    |        |       |
+| Parse            |     ✓    |     ✓    |    ✓   |   ✓   |
+| QR Code          |     ✓    |     ✓    |    ✓   |   ✓   |
+| Quick Replies    |          |     ✓    |        |       |
+| Recast.ai        |     ✓    |     ✓    |    ✓   |   ✓   |
+| Request          |     ✓    |     ✓    |        |       |
+| Rules            |     ✓    |     ✓    |    ✓   |   ✓   |
+| RiveScript       |     ✓    |     ✓    |    ✓   |   ✓   |
+| Switch           |     ✓    |     ✓    |    ✓   |   ✓   |
+| Topic            |     ✓    |     ✓    |    ✓   |   ✓   |
+| Transport        |     ✓    |     ✓    |    ✓   |   ✓   |
+| Waiting          |     ✓    |     ✓    |        |   ✓   |
+| Voice            |     ✓    |     ✓    |        |   ✓   |
+| Video            |     ✓    |     ✓    |        |   ✓   |
