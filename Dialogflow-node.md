@@ -7,7 +7,7 @@ For a complete tutorial about **Dialogflow.ai** give a look [here](https://dialo
 
 **Dialogflow.ai** is able to create a full featured chatbot, nevertheless it can be used just for the NLP capabilities and to detetect/classify user's sentences.
 
-For example, create `Drinks` with these values
+For example, create a `Drinks` entity with these values
 
 ```
 martini rosso
@@ -25,7 +25,7 @@ Can I have a moscow mule
 May I have a mojito
 ```
 
-and verify that the words _"martini rosso"_, _"martini"_, _"moscow mule"_ and _"mojito"_ are already marked with the entity `Drinks`, then prepare a flow like this
+and verify that the words _"martini rosso"_, _"martini"_, _"moscow mule"_ and _"mojito"_ are already marked with the entity `Drinks`, if not, it's possible to mark portions of the sentences with the appropriate entity. Then prepare a flow like this
 
 ![Recast flow](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-recast.png)
 
@@ -35,12 +35,16 @@ If the user says _"I want a martini"_, the topic will be switched to _"want-drin
 {
   payload: {
     intent: 'want-drink',
+    answer: 'I am the answer',
     variables: { 
       Drinks: 'martini rosso'
     }
 }
 ```
+
 Generally after a `Dialogflow.ai node` it's useful a `Rules node` to test the _topic_ variable and redirect the flow based on user's intent.
+
+With **Dialogflow.ai** it's possible to define some answers for intents, if one of these is available it will be included in the `payload`.
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
