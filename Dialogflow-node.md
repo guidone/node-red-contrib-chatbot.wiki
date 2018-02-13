@@ -27,7 +27,7 @@ May I have a mojito
 
 and verify that the words _"martini rosso"_, _"martini"_, _"moscow mule"_ and _"mojito"_ are already marked with the entity `Drinks`, if not, it's possible to mark portions of the sentences with the appropriate entity. Then prepare a flow like this
 
-![Recast flow](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-recast.png)
+![Recast flow](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-dialogflow.png)
 
 If the user says _"I want a martini"_, the topic will be switched to _"want-drink"_ and the output will be
 
