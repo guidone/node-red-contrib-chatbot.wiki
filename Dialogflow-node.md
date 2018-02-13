@@ -1,11 +1,11 @@
-[Dialogflow.ai](http://dialogflow.ai) is a chatbot / AI platform that allows to easily train a bot in order to detect the user intent and extract relevant data.
+[Dialogflow.com](http://dialogflow.com) is a chatbot / AI platform that allows to easily train a bot in order to detect the user intent and extract relevant data.
 
-For a complete tutorial about **Dialogflow.ai** give a look [here](https://dialogflow.com/docs/getting-started/building-your-first-agent). The `Dialogflow node` sends the text of the incoming message to the **Dialogflow.ai** servers, then:
+For a complete tutorial about **Dialogflow.com** give a look [here](https://dialogflow.com/docs/getting-started/building-your-first-agent). The `Dialogflow.com node` sends the text of the incoming message to the **Dialogflow.com** servers, then:
 
 - if no _intent_ is detected, then the incoming message is redirected to the second output
 - if an _intent_ is detected, then it's stored in the context variable `topic` and a key/value hash of all relevant information extracted is sent to the first output along with other informations
 
-**Dialogflow.ai** is able to create a full featured chatbot, nevertheless it can be used just for the NLP capabilities and to detetect/classify user's sentences.
+**Dialogflow.com** is able to create a full featured chatbot, nevertheless it can be used just for the NLP capabilities and to detetect/classify user's sentences.
 
 For example, create a `Drinks` entity with these values
 
@@ -42,9 +42,9 @@ If the user says _"I want a martini"_, the topic will be switched to _"want-drin
 }
 ```
 
-Generally after a `Dialogflow.ai node` it's useful a `Rules node` to test the _topic_ variable and redirect the flow based on user's intent.
+Generally after a `Dialogflow.com node` it's useful a `Rules node` to test the _topic_ variable and redirect the flow based on user's intent.
 
-With **Dialogflow.ai** it's possible to define some answers for intents, if one of these is available it will be included in the `payload`.
+With **Dialogflow.com** it's possible to define some answers for intents, if one of these is available it will be included in the `payload`.
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
