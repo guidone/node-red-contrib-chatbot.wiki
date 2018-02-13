@@ -18,7 +18,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Conversation Node|Conversation-node]]
     * [[Debug Node|Debug-node|]]
     * [[Dialog Node|Dialog-node]]
-    * [[Dialogflow.ai Node|Dialogflow-node]]
+    * [[Dialogflow.com Node|Dialogflow-node]]
     * [[Document Node|Document-node]]
     * [[Generic Template Node|Generic-Template-node]]
     * [[Image Node|Image-node]]
