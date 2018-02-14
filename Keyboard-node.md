@@ -5,8 +5,9 @@ The custom keyboards can also be passed through the payload by an upstream node 
 msg.payload = {
   message: 'The message with the buttons',
   buttons: [
-    {value: 'text 1', label: 'label of the button 1'},
-    {value: 'text 2', label: 'another label'}
+    {type: 'keyboardButton', label: 'label of the button 1'},
+    {type: 'newline'},
+    {type: 'keyboardButton', label: 'another button'}
   ]
 }
 return msg;
@@ -22,7 +23,8 @@ The `[button]` object
 
 | Name | Type |Description |
 | --- | --- | --- |
+| type | string | The type of the element, could be: _newline_ (adds a new line of buttons) or _keyboardButton_ |
 | label | string | Label of the button |
-| value | string | Value returned by the button |
+
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
