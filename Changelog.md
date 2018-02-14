@@ -1,3 +1,4 @@
+* **0.9.21** - Refactored `Node keyboard`
 * **0.9.20** - Fixed `Log node` payload, fixed second pin output of `Rivescript node`
 * **0.9.19** - Added rule 'environment' to `Rules node`
 * **0.9.18** - Added rule 'any command' to `Rules node`
