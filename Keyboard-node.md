@@ -11,5 +11,18 @@ msg.payload = {
 }
 return msg;
 ```
+Available parameters for the `msg.payload`
+
+| Name | Type |Description |
+| --- | --- | --- |
+| message | string | The message text above the buttons |
+| buttons| array of [button] | The list of inline buttons  |
+
+The `[button]` object
+
+| Name | Type |Description |
+| --- | --- | --- |
+| label | string | Label of the button |
+| value | string | Value returned by the button |
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
