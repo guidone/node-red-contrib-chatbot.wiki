@@ -1,4 +1,6 @@
-Show quick alternatives (canned answers) to the users with custom peristent keyboards.
+Show quick alternatives (canned answers) to the users with custom persistent keyboards.
+
+The keyboard automatically closes after the user clicks on a button, the keyboard is still available after use. To completely remove a keyboard use a `Keyboard node` with an empty buttons set. 
 
 The custom keyboards can also be passed through the payload by an upstream node `Function node`:
 ```
