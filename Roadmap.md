@@ -15,3 +15,6 @@
 - Super Script support
 - New chat context engine for Smooch
 - Email connector
+
+Suggest the next **RedBot** feature in the [Slack workspace](https://join.slack.com/t/red-bot/shared_invite/enQtMzEyMjM5NDUwNTAwLWZiMWU2OWIzYzBlOGRlZjcwNjFhODcxMTQzMDY4YzVmNjQ1NTdmOWQwOTNkNzk1OWYxYzRlZDgxMTUyMDZiMGQ)
+
