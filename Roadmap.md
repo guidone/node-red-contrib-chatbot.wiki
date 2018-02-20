@@ -1,10 +1,14 @@
 - `IN DEV` Recast.ai node
+- `IN DEV` Dialogflow.com node
 - Improve documentation for third party devs
+- Facebook Messenger NLP
+- Facebook Messenger media template
+- Message forwarder node
 - Advanced example for rules node
 - Attachments node for Slack
 - Combo item for Slack
 - Telegram payments
-- Facebook payments
+- Facebook Messenger payments
 - Stride support
 - Viber support
 - Calendar node
