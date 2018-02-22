@@ -1,5 +1,3 @@
-- `IN DEV` Recast.ai node
-- `IN DEV` Dialogflow.com node
 - Improve documentation for third party devs
 - Facebook Messenger NLP
 - Facebook Messenger media template
