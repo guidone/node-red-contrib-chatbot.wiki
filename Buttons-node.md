@@ -7,7 +7,7 @@ Available buttons:
 - **New row**: Telegram supports buttons layout with multiple row, this element just starts a new one. _[Telegram]_
 
 **Telegram** supports a visual feedback, visible in the client, when a `Postback` or `URL` buttons is pressed.
-**Facebook** supports some extra parameters in the `URL` button, like the size of the web view and  [messenger extensions](https://developers.facebook.com/docs/messenger-platform/webview).
+**Facebook** supports some extra parameters in the `URL` button, like the size of the web view and  [messenger extensions](https://developers.facebook.com/docs/messenger-platform/webview) and a maximum od three buttons.
 
 Buttons can be created programmatically by an upstream `Function node` passing array of buttons in the message payload:
 
