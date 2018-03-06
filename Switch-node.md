@@ -1,3 +1,5 @@
+**This node is deprecated, use the [[Rule node|Rule-node]].**
+
 Used to control the flow of the chatbot based on the type message.
 
 The first matched topic skips the rest of the matching. To get a else-like behaviour, use the default value <code>Any</code> at the end of the list to capture all messages that don't match any type.
