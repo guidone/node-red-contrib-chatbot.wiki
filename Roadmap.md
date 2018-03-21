@@ -1,3 +1,5 @@
+- `IN DEV` Bot configuration in settings
+- `IN DEV` deprecate transport node and add to `Rules node`
 - Improve documentation for third party devs
 - Facebook Messenger NLP
 - Facebook Messenger media template
