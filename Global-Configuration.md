@@ -19,3 +19,17 @@ Be sure to use the same name **My Bot** used in the configuration panel.
 4. Restart **Node-RED**, the system console should confirm that RedBot is using a global configuration (or dump errors if the configuration is invalid) and the configuration panel in the UI should be disabled.
 
 It's possible to store multiple configurations in the key `telegram: {}` and for all supported platforms using the right key (for example `facebook: {}`)
+
+The **Telegram** configuration:
+
+| Name | Type |Description |
+| --- | --- | --- |
+| token | string | The access token from Telegram, is something like 'xxxxx:yyyyyyyyyyyyyyyyyyyyyy'. Required. |
+| polling | number | Polling interval in milliseconds. Default 1000. |
+| authorizedUsernames | string | Comma separated list of chatIds or username that are considered authorized in the chatbot |
+| logfile | string | Absolute path of the log file for the chatbot |
+| parseMode | string | How messages are parsed, must be one of: none, html, markdown |
+| contextProvider | string | Which context provide to use, must be one of: memory, plain-file |
+| contextParams | object | Params for the context provider |
+
+
