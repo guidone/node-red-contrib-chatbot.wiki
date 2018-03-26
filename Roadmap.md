@@ -1,5 +1,5 @@
-- `IN DEV` Bot configuration in settings
-- `IN DEV` Telegram payments [Pull Request - target version 0.11.0 @ telegrampay](https://github.com/guidone/node-red-contrib-chatbot/pull/195)
+- `IN DEV` Bot configuration in settings [Pull Request](https://github.com/guidone/node-red-contrib-chatbot/pull/193)
+- `IN DEV` Telegram payments [Pull Request](https://github.com/guidone/node-red-contrib-chatbot/pull/195)
 - Improve documentation for third party devs
 - Facebook Messenger NLP
 - Facebook Messenger media template
