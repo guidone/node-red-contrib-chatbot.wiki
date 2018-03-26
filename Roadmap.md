@@ -1,5 +1,5 @@
 - `IN DEV` Bot configuration in settings
-- `IN DEV` deprecate transport node and add to `Rules node`
+- `IN DEV` Telegram payments [Pull Request - target version 0.11.0 @ telegrampay](https://github.com/guidone/node-red-contrib-chatbot/pull/195)
 - Improve documentation for third party devs
 - Facebook Messenger NLP
 - Facebook Messenger media template
@@ -9,7 +9,6 @@
 - Advanced example for rules node
 - Attachments node for Slack
 - Combo item for Slack
-- Telegram payments
 - Facebook Messenger payments
 - Calendar node
 - Super Script support
