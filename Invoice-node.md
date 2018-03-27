@@ -22,6 +22,5 @@ Answer
   },
   telegram_payment_charge_id: '_',
   provider_payment_charge_id: 'ch_xxxyyyyzzzz' 
-  } 
-}
+} 
 ```
