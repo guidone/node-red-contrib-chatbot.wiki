@@ -1,4 +1,6 @@
+This node creates an Invoice to trigger a payment in Telegram. To learn more about Telegram payments [read here](https://core.telegram.org/bots/payments).
 
+In order to start a payment process a **providerToken** is needed: use @BotFather to get a providerToken for a supported payment platform (like Stripe) and set this in the chat bot config [[Telegram Receiver node|Telegram-Receiver-node]].
 
 Answer
 
