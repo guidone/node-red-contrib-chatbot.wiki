@@ -8,6 +8,15 @@ All the elements of the `Invoice node` supports chat context templating, for exa
 
 The _Flexible order_ means that the final prices depends on the shipping method choosen by the user. When this happens the chatbot receives a message with type `invoice-shipping` that should be followed by a response unsing [[Invoice Shipping node|Invoice-Shipping-node]]. If this doesn't happen, then the order will not be finalized.
 
+Available parameters for the `msg.payload`
+
+| Name | Type |Description |
+| --- | --- | --- |
+| title | string | The title of the invoice |
+| description | string | The description of the invoice  |
+| description | string | The description of the invoice  |
+
+
 
 Answer
 
