@@ -33,3 +33,4 @@ Answer
   provider_payment_charge_id: 'ch_xxxyyyyzzzz' 
 } 
 ```
+![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
