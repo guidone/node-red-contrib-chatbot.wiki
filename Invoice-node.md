@@ -8,7 +8,7 @@ All the elements of the `Invoice node` supports chat context templating, for exa
 
 The _Flexible order_ means that the final prices depends on the shipping method choosen by the user. When this happens the chatbot receives a message with type `invoice-shipping` that should be followed by a response unsing [[Invoice Shipping node|Invoice-Shipping-node]]. If this doesn't happen, then the order will not be finalized.
 
-When the payment is complete, a message type `payment` is sent to the chatbot with all the information provided by the user (email, phone number, shipping address). At this point the chatbot generally uses the [[Rule node|Rule-node]] to redirect these type of messages to an appropriate flow that uses the `payload` attribute to lookup in the database and flag the order as _paid_.
+When the payment is complete, a message type `payment` is sent to the chatbot with all the information provided by the user (email, phone number, shipping address). At this point the chatbot generally uses the [[Rules node|Rules-node]] to redirect these type of messages to an appropriate flow that uses the `payload` attribute to lookup in the database and flag the order as _paid_.
 
 The `payment` message payload:
 
@@ -51,6 +51,7 @@ Available parameters for the `msg.payload`
 | prices | array of [price] | Items of the invoice |
 
 The `[price]` object
+
 | Name | Type | Description |
 | --- | --- | --- |
 | label | string | The description of the invoice item |
