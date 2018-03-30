@@ -28,8 +28,61 @@ The **Telegram** configuration:
 | polling | number | Polling interval in milliseconds. Default 1000. |
 | authorizedUsernames | string | Comma separated list of chatIds or username that are considered authorized in the chatbot |
 | logfile | string | Absolute path of the log file for the chatbot |
-| parseMode | string | How messages are parsed, must be one of: none, html, markdown |
-| contextProvider | string | Which context provide to use, must be one of: memory, plain-file |
+| parseMode | string | How messages are parsed, must be one of: _none_, _html_, _markdown_ |
+| contextProvider | string | Which context provide to use, must be one of: _memory_, _plain-file_ |
 | contextParams | object | Params for the context provider |
+
+Example:
+
+```
+functionGlobalContext: {
+  // ...        
+  telegram: {
+    'My Bot': {
+      token: '1234567:my-token',
+      polling: 1000,
+      parseMode: 'none',
+      contextProvider: 'plain-file',
+      contextParams: {
+        path: '/tmp/red-bot-contexts'
+      },
+      logfile: '/var/log/red-bot.logs'
+    }
+  }
+},
+```
+The **Facebook** configuration:
+
+| Name | Type |Description |
+| --- | --- | --- |
+| token | string | The access token from Telegram, is something like 'xxxxx:yyyyyyyyyyyyyyyyyyyyyy'. Required. |
+| polling | number | Polling interval in milliseconds. Default 1000. |
+| authorizedUsernames | string | Comma separated list of chatIds or username that are considered authorized in the chatbot |
+| logfile | string | Absolute path of the log file for the chatbot |
+| parseMode | string | How messages are parsed, must be one of: _none_, _html_, _markdown_ |
+| contextProvider | string | Which context provide to use, must be one of: _memory_, _plain-file_ |
+| contextParams | object | Params for the context provider |
+
+Example:
+
+```
+functionGlobalContext: {
+  // ...        
+  facebook: {
+    'My Bot': {
+      token: '1234567:my-token',
+      polling: 1000,
+      parseMode: 'none',
+      contextProvider: 'plain-file',
+      contextParams: {
+        path: '/tmp/red-bot-contexts'
+      },
+      logfile: '/var/log/red-bot.logs'
+    }
+  }
+},
+```
+
+
 
 
