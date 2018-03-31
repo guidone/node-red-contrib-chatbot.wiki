@@ -49,17 +49,17 @@ functionGlobalContext: {
       logfile: '/var/log/red-bot.logs'
     }
   }
-},
+}
 ```
 The **Facebook** configuration:
 
 | Name | Type |Description |
 | --- | --- | --- |
-| token | string | The access token from Telegram, is something like 'xxxxx:yyyyyyyyyyyyyyyyyyyyyy'. Required. |
-| polling | number | Polling interval in milliseconds. Default 1000. |
+| token | string | The access token, from the Facebok app page. Required. |
+| appSecret | string | The app secret, from the Facebok app page. Required. |
+| verifyToken | string | The verify token to verify the web hook. |
 | authorizedUsernames | string | Comma separated list of chatIds or username that are considered authorized in the chatbot |
 | logfile | string | Absolute path of the log file for the chatbot |
-| parseMode | string | How messages are parsed, must be one of: _none_, _html_, _markdown_ |
 | contextProvider | string | Which context provide to use, must be one of: _memory_, _plain-file_ |
 | contextParams | object | Params for the context provider |
 
@@ -71,8 +71,8 @@ functionGlobalContext: {
   facebook: {
     'My Bot': {
       token: '1234567:my-token',
-      polling: 1000,
-      parseMode: 'none',
+      appSecret: '0987654321',
+      verifyToken: 'a-string',
       contextProvider: 'plain-file',
       contextParams: {
         path: '/tmp/red-bot-contexts'
@@ -80,7 +80,7 @@ functionGlobalContext: {
       logfile: '/var/log/red-bot.logs'
     }
   }
-},
+}
 ```
 
 
