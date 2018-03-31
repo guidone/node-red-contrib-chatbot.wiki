@@ -19,3 +19,9 @@ In this way you can chain complex sub-flows together and handle a final "I didn'
 ### Use _topic_
 Use the _topic_ variable of the [[chat context|Chat-context]] to redirect the incoming messages to specific branches of your flow that can handle the specific requests based on the intention of the user.
 For example when the user types _"what's up"_, it can lead to some generic answers in case it's the first message, but - for example - if the user is booking an hotel room, it could mean _"what is the status of the booking/what do you need to complete it"_. In this case the [[Rules node|Rules-node]] is your best friend.
+
+### Log missed sentences
+
+A good chatbot requires constant tweaking and traing, for this reason is important to log all sentences from the users that are not well interpreted by the parser nodes, use the [[Log node|Log-node]] to dump the inbound message to a file in a format suitable for a log.
+
+![Chain sub-flows](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/best_practise_logs.png)
