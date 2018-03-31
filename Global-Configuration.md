@@ -82,6 +82,36 @@ functionGlobalContext: {
   }
 }
 ```
+The **Slack** configuration:
+
+| Name | Type |Description |
+| --- | --- | --- |
+| token | string | The access token. Required. |
+| botname | string | The botname, see [[Slack node|Slack-Receiver-node]] for more info. Required. |
+| authorizedUsernames | string | Comma separated list of chatIds or username that are considered authorized in the chatbot |
+| logfile | string | Absolute path of the log file for the chatbot |
+| contextProvider | string | Which context provide to use, must be one of: _memory_, _plain-file_ |
+| contextParams | object | Params for the context provider |
+
+Example:
+
+```
+functionGlobalContext: {
+  // ...        
+  facebook: {
+    'My Bot': {
+      token: '1234567:my-token',
+      botname: 'guidone_bot',
+      contextProvider: 'plain-file',
+      contextParams: {
+        path: '/tmp/red-bot-contexts'
+      },
+      logfile: '/var/log/red-bot.logs'
+    }
+  }
+}
+```
+
 
 
 
