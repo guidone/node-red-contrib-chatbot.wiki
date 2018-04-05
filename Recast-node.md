@@ -3,7 +3,7 @@
 For a complete tutorial about **Recast.ai** give a look [here](https://recast.ai/blog/build-your-first-bot-with-recast-ai/). The `Recast node` sends the text of the incoming message to the **Recast.ai** servers, then:
 
 - if no _intent_ is detected, then the incoming message is redirected to the second output
-- if an _intent_ is detected, then it's stored in the context variable `topic` and a key/value hash of all relevant information extracted is sent to the first output
+- if an _intent_ is detected, then it's stored in the context variable `topic` (or a different variable) and a key/value hash of all relevant information extracted is sent to the first output
 
 For example, create an intent `want-drink` and train with these phrases
 
