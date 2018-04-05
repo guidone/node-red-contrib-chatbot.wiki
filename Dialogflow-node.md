@@ -3,7 +3,7 @@
 For a complete tutorial about **Dialogflow.com** give a look [here](https://dialogflow.com/docs/getting-started/building-your-first-agent). The `Dialogflow.com node` sends the text of the incoming message to the **Dialogflow.com** servers, then:
 
 - if no _intent_ is detected, then the incoming message is redirected to the second output
-- if an _intent_ is detected, then it's stored in the context variable `topic` and a key/value hash of all relevant information extracted is sent to the first output along with other informations
+- if an _intent_ is detected, then it's stored in the context variable `topic` (or a different variable) and a key/value hash of all relevant information extracted is sent to the first output along with other informations.
 
 **Dialogflow.com** is able to create a full featured chatbot, nevertheless it can be used just for the NLP capabilities and to detetect/classify user's sentences.
 
