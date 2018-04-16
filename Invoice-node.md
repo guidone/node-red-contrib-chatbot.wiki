@@ -49,6 +49,9 @@ Available parameters for the `msg.payload`
 | needShippingAddress | boolean | The user's shipping address is required to complete the payment |
 | isFlexible | boolean | The total amount depends on the shipping method, a message type `invoice-shipping` will be sent to the chatbot that requires a [[Invoice Shipping node|Invoice-Shipping-node]] |
 | prices | array of [price] | Items of the invoice |
+| photoUrl | string | Url of the picture for the invoice |
+| photoHeight | integer | Width of the invoice picture. Required with _photoUrl_ |
+| photoWidth | integer | Height of the invoice picture. Required with _photoUrl_ |
 
 The `[price]` object
 
