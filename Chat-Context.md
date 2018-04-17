@@ -44,12 +44,19 @@ chat.get('authorized', 'username')
 ### Chat context methods
 All context providers support these methods:
 
-* **.get(key)**: Get a value for a specific key
-* **.set(key, value)**: Set the value for a specific key
-* **.remove(key)**: Remove a key from the chat context
-* **.clear()**: Clear all the chat context
-* **.dump()**: Dump in console the chat context
-* **.all()**: Get all keys/values
+| Method | Type | Description |
+| --- | --- | --- |
+| .get(key) | any | Return the value of the key |
+| .get(key1, key2, ...keyN) | object | Return an hash with the values of the requested keys { key1: ..., key2: ... } |
+| .set(key, value) | context | Set the value of the key |
+| .set({key1: ..., key2: ...}) | context | Set multiple key values |
+| .remove(key) | context | Remove value for the key |
+| .remove(key1, key2, ...keyN) | context | Remove multiple keys |
+| .clear() | context | Clear all the chat context |
+| .dump() | context | Dump in console the chat context |
+| .all() | context | Get all keys/values |
+
+**Plain file** context always returns a Promise.
 
 ### Template Variables
 Some most of the nodes like `Message node` evaluates the specified text with a very simple template system (Handlebars-like syntax).
@@ -61,11 +68,14 @@ Hi, {{firstName}}!
 
 There are some predefined variables in each chat context
 
-* **chatId** - The chat id (same for a specific user)
-* **messageId** - The message id of the last sent message
-* **userId** - The user id
-* **firstName** - First name, when available (for example in Telegram must me specified in preferences)
-* **lastName** - Last name, when available (for example in Telegram must me specified in preferences)
-* **authorized** - boolean, whether the user is authorized or not
-* **transport** - the current transport, could be *telegram*, *facebook*, *slack*
-* **message** - the current message from the user in string format
+| Method | Type | Description |
+| --- |  --- |  --- | 
+| chatId | string |The chat id (same for a specific user) |
+| messageId | string | The message id of the last sent message |
+| userId | string | The user id |
+| firstName | string | First name, when available (in Telegram must be specified in preferences) |
+| lastName | string | Last name, when available (in Telegram must be specified in preferences) |
+| authorized | boolean | Whether the user is authorized or not |
+| transport | string | the current transport, could be *telegram*, *facebook*, *slack* |
+| message | string | the current message from the user in string format |
+| language | string | The language of the chat client|
