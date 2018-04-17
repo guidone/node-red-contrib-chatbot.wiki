@@ -5,11 +5,19 @@ The total amount charged to the user's credit card will depend on the selected s
 
 Use a `Rules node` to redirect the incoming messages with type _invoice-shipping_ to the subflow that handles the aswer. It's also a common use case to calculate dinamically the shipping options in a `Function node`
 
-[example]
+![Shipping Options](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-shipping-options.png)
 
+And in the upstream `Function node`
 
+```
+msg.payload.shippingOptions = [
+  { id: 'FEDEX', label: 'FedEx', amount: 9.99 },
+  { id: 'DHL', label: 'DHL', amount: 11.99 },
+];
+return msg;
+``` 
 
-Available paramenters for payload
+Available paramenters for payload in the upstream node
 
 | Name | Type | Description |
 | --- | --- | --- |
