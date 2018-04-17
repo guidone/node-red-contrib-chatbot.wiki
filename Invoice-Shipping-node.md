@@ -9,10 +9,19 @@ Use a `Rules node` to redirect the incoming messages with type _invoice-shipping
 
 
 
+Available paramenters for payload
 
 | Name | Type | Description |
 | --- | --- | --- |
-| label | string | The description of the invoice item |
-| amount | number | The total amount for this invoice item |
+| shippingOptions | array of [shippingOption] | The shipping options available for the payment |
+
+The shipping option
+
+| Name | Type | Description |
+| --- | --- | --- |
+| id | string | A unique identifier for the shipping option |
+| label | string | The name of the shipping option |
+| amount | number | The additional price for the shipping |
+
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
