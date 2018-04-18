@@ -23,6 +23,8 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Generic Template Node|Generic-Template-node]]
     * [[Image Node|Image-node]]
     * [[Inline Query|Inline-Query-node]]
+    * [[Invoice Node|Invoice-node]]
+    * [[Invoice Shipping Node|Invoice-Shipping-node]]
     * [[Keyboard Node|Keyboard-node]]
     * [[Language Node|Language-node]]
     * [[Listen Node|Listen-node]]
