@@ -4,7 +4,7 @@
 
 Two chat context providers are available
 - **Memory** _(default)_: it's a very fast and volatile storage, means that when the server is restarted all the stored data is lost. It' the default one (good for experimenting) and all the methods are synchronous
-- **Plain file**: it stores data in a plain _json_ file, all the methods are asynchronous. Currently is only available for **Slack** (soon for **Telegram** and **Facebook**)
+- **Plain file**: it stores data in a plain _json_ file, all the methods are asynchronous.
 
 To get the chat context in a `Function node` (using the **Memory** context provider): 
 
