@@ -31,6 +31,7 @@ The **Telegram** configuration:
 | parseMode | string | How messages are parsed, must be one of: _none_, _html_, _markdown_ |
 | contextProvider | string | Which context provide to use, must be one of: _memory_, _plain-file_ |
 | contextParams | object | Params for the context provider |
+| debug | boolean | Show message debug in console |
 
 Example:
 
@@ -62,6 +63,7 @@ The **Facebook** configuration:
 | logfile | string | Absolute path of the log file for the chatbot |
 | contextProvider | string | Which context provide to use, must be one of: _memory_, _plain-file_ |
 | contextParams | object | Params for the context provider |
+| debug | boolean | Show message debug in console |
 
 Example:
 
@@ -92,6 +94,7 @@ The **Slack** configuration:
 | logfile | string | Absolute path of the log file for the chatbot |
 | contextProvider | string | Which context provide to use, must be one of: _memory_, _plain-file_ |
 | contextParams | object | Params for the context provider |
+| debug | boolean | Show message debug in console |
 
 Example:
 
