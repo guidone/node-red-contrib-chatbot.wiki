@@ -44,6 +44,8 @@ If the user says _"I want a martini"_, the topic will be switched to _"want-drin
 
 Generally after a `Dialogflow.com node` it's useful a `Rules node` to test the _topic_ variable and redirect the flow based on user's intent.
 
+If Dialogflow is configured to provide an answer (`payload.answer') then is possible to connect a `Message node` directly to the first output to send the message back to the user.
+
 With **Dialogflow.com** it's possible to define some answers for intents, if one of these is available it will be included in the `payload`.
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
