@@ -61,7 +61,6 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Tracking answer|Tracking-answer]]
     * [[Send position|Send-position]]
     * [[RiveScript parser|Rivescript-parser]]
-    * [[Api.ai|Api.ai]]
 4. [[Advanced examples|Advanced-Examples]]
 5. Advanced topics
     * [[Events|Events]]
