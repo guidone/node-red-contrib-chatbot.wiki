@@ -20,3 +20,4 @@ return msg;
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
 ![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
+![Viber](https://img.shields.io/badge/platform-Viber-8079d0.svg)
