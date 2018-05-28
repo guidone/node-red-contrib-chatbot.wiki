@@ -1,3 +1,4 @@
+* **0.12.6** - Fix incorrect payload for `Message node`
 * **0.12.5** - Added events **new-user**, **referral**, filter by event in `Rules node`, now `Dialogflow node` and `Recast node` can be connected directly to a `Message node` if they provide and `answer`
 * **0.12.4** - Fix docs for `Keyboard Buttons node`
 * **0.12.3** - Added support for Facebook _messaging_referrals_
