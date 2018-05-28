@@ -1,10 +1,10 @@
 Available buttons:
-- **URL**: Open a URL inside the client. Button feedbacks are available for Telegram and Messenger extensions in Facebook _[Telegram, Facebook]_
-- **Postback**: Allow the user to send a predefined message, the message will no be shown in the chat history. Button feedbacks are available for Telegram and Messenger extensions in Facebook _[Telegram, Facebook, Smooch]_
+- **URL**: Open a URL inside the client. Button feedbacks are available for Telegram and Messenger extensions in Facebook _[Telegram, Facebook, Viber]_
+- **Postback**: Allow the user to send a predefined message, the message will no be shown in the chat history. Button feedbacks are available for Telegram and Messenger extensions in Facebook _[Telegram, Facebook, Smooch, Viber]_
 - **Phone call**: Starts a phone call on mobile. _[Facebook]_
 - **Log In**: Starts the account linking flow. _[Facebook]_
 - **Log Out**: Starts the account unlinking flow. _[Facebook]_
-- **New row**: Telegram supports buttons layout with multiple row, this element just starts a new one. _[Telegram]_
+- **New row**: Telegram supports buttons layout with multiple row, this element just starts a new one. _[Telegram, Viber]_
 
 **Telegram** supports a visual feedback, visible in the client, when a `Postback` or `URL` buttons is pressed.
 **Facebook** supports some extra parameters in the `URL` button, like the size of the web view and  [messenger extensions](https://developers.facebook.com/docs/messenger-platform/webview) and a maximum od three buttons.
