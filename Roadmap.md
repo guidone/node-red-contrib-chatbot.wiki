@@ -1,5 +1,4 @@
-- `IN DEV` Bot configuration in settings [Pull Request](https://github.com/guidone/node-red-contrib-chatbot/pull/193)
-- `IN DEV` Telegram payments [Pull Request](https://github.com/guidone/node-red-contrib-chatbot/pull/195)
+- `IN DEV` Viber support
 - Improve documentation for third party devs
 - Facebook Messenger NLP
 - Facebook Messenger media template
@@ -15,7 +14,6 @@
 - New chat context engine for Smooch
 - WebHook support for Telegram
 - Stride support
-- Viber support
 
 Suggest the next **RedBot** feature in the [Slack workspace](https://join.slack.com/t/red-bot/shared_invite/enQtMzEyMjM5NDUwNTAwLWZiMWU2OWIzYzBlOGRlZjcwNjFhODcxMTQzMDY4YzVmNjQ1NTdmOWQwOTNkNzk1OWYxYzRlZDgxMTUyMDZiMGQ)
 
