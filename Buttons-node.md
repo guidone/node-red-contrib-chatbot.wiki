@@ -77,3 +77,4 @@ The `[button]` object
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
 ![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
 ![Smooch](https://img.shields.io/badge/platform-Smooch-orange.svg)
+![Viber](https://img.shields.io/badge/Platform-Viber-8079d0.svg)
