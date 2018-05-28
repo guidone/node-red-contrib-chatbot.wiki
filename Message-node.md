@@ -25,4 +25,4 @@ return msg;
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
 ![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
 ![Smooch](https://img.shields.io/badge/platform-Smooch-orange.svg)
-![Viber](https://img.shields.io/badge/Platform-viber-8079d0.svg)
+![Viber](https://img.shields.io/badge/platform-Viber-8079d0.svg)
