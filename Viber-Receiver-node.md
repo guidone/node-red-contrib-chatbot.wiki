@@ -6,6 +6,17 @@ Like other platforms, Viber requires a callback URL to send the notifications an
 ```
 ngrok http localhost:1880
 ```
+You should get something like
+
+![ngrok](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/facebook-1.png)
+
+Grab the https address you get, something like https://123123.ngrok.io, this is the base url that points back to your **Node-RED** instance.
+
+The callback is
+
+```
+http://youraddress.ngrok.io/redbot/viber
+```
 
 And grab the forwarding https address
 
