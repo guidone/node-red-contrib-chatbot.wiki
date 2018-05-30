@@ -8,7 +8,7 @@ You should get something like
 
 ![ngrok](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/facebook-1.png)
 
-Grab the https address you get, something like https://123123.ngrok.io, this is the base url that points back to your **Node-RED** instance,
+Grab the https address you get, something like https://123123.ngrok.io, this is the base url that points back to your **Node-RED** instance.
 
 The callback is
 
