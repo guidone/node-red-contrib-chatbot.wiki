@@ -17,10 +17,13 @@ Available parameters for the `msg.payload`
 | Name | Type |Description |
 | --- | --- | --- |
 | image | string or buffer | The image string could be a path for a local file or a URL |
+| caption | string | Caption of the image. Only for Telegram, Slack and Viber |
 
 An example of fetching an image with a `Http node`
 
 ![Image node](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-image.png)
+
+**Viber** only accepts _.jpg_ images less than 1 Mb.
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
