@@ -1,7 +1,7 @@
 In order to create a chatbot in Viber, you have to register at the parters site [here](http://partners.viber.com), then click on _"Create Bot account"_.
 Fill in the form then the copy the **access token**.
 
-Like other platforms, Viber requires a callback URL to send the notifications and must be public visible, in order to test in your local environment, you can use ngrok to createa bridge between a public address and your local instance of RedBot
+Like other platforms, Viber requires a callback URL (web hook) to send the notifications to and must be accessible from internet (not just your local network), in order to test in your local environment, you can use ngrok to createa bridge between a public address and your local instance of **RedBot**:
 
 ```
 ngrok http localhost:1880
@@ -18,7 +18,7 @@ The callback is
 http://youraddress.ngrok.io/redbot/viber
 ```
 
-And grab the forwarding https address
+A Viber bot needs at least the access token and a working web hook in order to work. Note that unless other platform that requires a callback (like Slack or Facebook Messenger), the web hook is required in the configuration of the 
 
 image
 
