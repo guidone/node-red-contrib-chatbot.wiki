@@ -86,4 +86,13 @@ node.chat.out(message => {
 ```
 
 The `.out()` method without a type as argument will be executed for all message types, in this example a timestamp is stored in the chat context for all outgoing messages. It's important to always resolve or reject the promise to pass the control to the next middleware or break the chain with an meaningful error, failing to do this, the message will never the API.
+
+These are the method available to add middlewares
+
+| Method | Description |
+| --- | --- |
+| node.chat.use(func) | The middleware will be execute for inbound and outbound messages, before any middleware registered with `.in()` and `.out()` |
+| node.chat.in(func) | The middleware will be execute for inbound, after all middlewares registered with `.use()` |
+| node.chat.out(func) | The middleware will be execute for all outbounds messages, after all middlewares registered with `.use()` |
+| node.chat.out(myType, func) | The middleware will be execute for outbound messages of type _myType_, after all middlewares registered with `.use()` and `.out()` without a type |
  
