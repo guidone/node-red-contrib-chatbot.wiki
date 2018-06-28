@@ -49,26 +49,41 @@ In case the middleware decides to handle the message, it has to
 2. assign a type to the message, RedBot supports a number of types out of the box (audio, buttons, command, contact, dialog, document, inline-buttons, inline-query, invoice, invoice-shipping, location, message, photo, payment, request, response, video), but new types can be defined in order to expand the platform.
 3. resolve the promise with the new message
 
-In case a middleware has handled a message (it has changed the type with `message.payload.type = 'a-type';`, the rest of the inbound chain of middlewares will be skipped since the incoming message has been _resolved_.
-In case of fatal error, like in this case would be a broken link, a proper error must be raised with `reject(my_error)`: the error will be shown in the system console and the **Node-RED** error panel, so it should be verbose enough to understand want went wrong.
+In case a middleware has handled a message (it has changed the type with `message.payload.type = 'a-type';`), the rest of the inbound chain of middlewares will be skipped since the incoming message has been already _resolved_.
+In case of fatal error, like a broken link, a proper error must be raised with `reject(my_error)`: the error will be shown in the system console and the **Node-RED** debug panel, so it should be verbose enough to understand want went wrong.
 
 In a very similar way works the outbound chain, for example in order to extend the chat platform to support a new message type for example _bitcoin_:
 
 ```javascript
 node.chat.out('bitcoin', message => {
   return new Promise((resolve, reject) => {
-    
-      fetch(message.originalMessage.url)
+    fetch(`http://transfer-bitcoin.ahah/to/${message.payload.chatId}`, { amount: message.payload.content })
         .then(
-          buffer => {
-            message.payload.content = buffer;
-            message.payload.type = 'photo';
-            resolve(message);            
-          },
-          error => reject(`Error downloading ${message.originalMessage.url}`) 
+          () => resolve(message),
+          error => reject(`Not enough funds`) 
         );
-    
   });
 });
 ```
+
+The outbound chain of middleware it's different since it accepts also a `type`: the middleware will be executed only for this kind of messages, in this case the middleware should
+1. execute the specific API call using the `message.payload.chatId` and `message.payload.content`
+2. resolve the message when the operation is completed
+
+The value of `message.payload.chatId` is filled by _chat-platform.js_ and it's a unique identifier of the user in the chat platform (it could be a string or a number, depends on the chat platform implementation), `message.payload.content` is the content of the message (in this example the amount of bitcoin).
+
+The _message_ variable is the Node-RED object that runs through the flow, so for example it's possible to access the chat context in the same way as in `Function node`:
+
+```javascript
+node.chat.out(message => {
+  var chat = message.chat();
+  return new Promise((resolve, reject) => {
+    chat.set('lastMessageSent', (new Date).toString())
+      .then(resolve)
+      .catch(e => reject('Error on storing the timestamp'));
+  });
+});
+```
+
+The `.out()` method without a type as argument will be executed for all message types, in this example a timestamp is stored in the chat context for all outgoing messages.
  
