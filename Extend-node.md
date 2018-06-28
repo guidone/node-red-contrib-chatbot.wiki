@@ -72,7 +72,7 @@ The outbound chain of middleware it's different since it accepts also a `type`: 
 
 The value of `message.payload.chatId` is filled by _chat-platform.js_ and it's a unique identifier of the user in the chat platform (it could be a string or a number, depends on the chat platform implementation), `message.payload.content` is the content of the message (in this example the amount of bitcoin).
 
-The _message_ variable is the Node-RED object that runs through the flow, so for example it's possible to access the chat context in the same way as in `Function node`:
+The _message_ variable is the **Node-RED** object that runs through the flow, so for example it's possible to access the chat context in the same way as in `Function node`:
 
 ```javascript
 node.chat.out(message => {
@@ -85,5 +85,5 @@ node.chat.out(message => {
 });
 ```
 
-The `.out()` method without a type as argument will be executed for all message types, in this example a timestamp is stored in the chat context for all outgoing messages.
+The `.out()` method without a type as argument will be executed for all message types, in this example a timestamp is stored in the chat context for all outgoing messages. It's important to always resolve or reject the promise to pass the control to the next middleware or break the chain with an meaningful error, failing to do this, the message will never the API.
  
