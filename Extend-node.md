@@ -85,9 +85,9 @@ node.chat.out(message => {
 });
 ```
 
-The `.out()` method without a type as argument will be executed for all message types, in this example a timestamp is stored in the chat context for all outgoing messages. It's important to always resolve or reject the promise to pass the control to the next middleware or break the chain with an meaningful error, failing to do this, the message will never the API.
+The `.out()` method without a type as argument will be executed for all message types, in this example a timestamp is stored in the chat context for all outgoing messages. It's important to always resolve or reject the promise to pass the control to the next middleware or break the chain with an meaningful error, failing to do this, the message will never reach the API.
 
-These are the method available to add middlewares
+These are the method available to add middlewares and extend the chat platform:
 
 | Method | Description |
 | --- | --- |
