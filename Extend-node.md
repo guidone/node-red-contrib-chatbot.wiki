@@ -52,6 +52,13 @@ In case the middleware decides to handle the message, it has to
 In case a middleware has handled a message (it has changed the type with `message.payload.type = 'a-type';`), the rest of the inbound chain of middlewares will be skipped since the incoming message has been already _resolved_.
 In case of fatal error, like a broken link, a proper error must be raised with `reject(my_error)`: the error will be shown in the system console and the **Node-RED** debug panel, so it should be verbose enough to understand want went wrong.
 
+In case the `Extend node` is used to add a custom message type (like in the first example), it's reccomended to register the message type with
+
+```javascript
+node.chat.registerMessageType('my-type', 'My Type');
+```
+in this way the new message type will appear in the drop down menu of the `Rules node`.
+
 In a very similar way works the outbound chain, for example in order to extend the chat platform to support a new message type for example _bitcoin_:
 
 ```javascript
