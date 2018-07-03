@@ -20,6 +20,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Dialog Node|Dialog-node]]
     * [[Dialogflow.com Node|Dialogflow-node]]
     * [[Document Node|Document-node]]
+    * [[Extend Node|Extend-node]]
     * [[Generic Template Node|Generic-Template-node]]
     * [[Image Node|Image-node]]
     * [[Inline Query|Inline-Query-node]]
