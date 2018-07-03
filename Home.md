@@ -70,6 +70,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Best practice|Best-practice]]
     * [[Deploying|Deploying-RedBot]]
     * [[Global Configuration|Global-Configuration]]
+    * [[Frequently Asked Questions|Frequently-Asked-Questions]]
 6. [[Changelog|Changelog]]
 7. [[Roadmap|Roadmap]]
 
