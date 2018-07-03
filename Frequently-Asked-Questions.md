@@ -1,3 +1,3 @@
-## Duplicated messages after deploying some changes (all platforms)
+### Duplicated messages after deploying some changes (all platforms)
 
 When deploying always select _"Full deploy"_.
