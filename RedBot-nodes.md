@@ -41,6 +41,7 @@
 *  [[Context Node|Context-node]]: manipulate chat context variables
 * [[Debug Node|Debug-node|]]: debug incoming messages and chat contexts (useful to get the `chatId`)
 * [[Log Node|Log-node]]: convert a chat message (inbound or outbound) to a single line string suitable to be sent to a log file
+* [[Extend Node|Extend-node]]: extend chat platform functionalities with JavaScript
 
 ### Platform Availability
 
@@ -57,6 +58,7 @@
 | Dialog           |          |          |        |   ✓   |       |
 | Dialogflow.com   |    ✓     |     ✓    |   ✓    |   ✓   |   ✓   |
 | Document         |     ✓    |     ✓    |        |       |   ✓   |
+| Extend           |     ✓    |     ✓    |        |   ✓   |   ✓   |
 | Generic Template |          |     ✓    |        |   ✓   |       |
 | Image            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
 | Inline Query     |     ✓    |          |        |       |       |
