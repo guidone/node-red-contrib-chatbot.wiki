@@ -1,5 +1,6 @@
-- `IN DEV` Viber support
-- Improve documentation for third party devs
+- `IN DEV` Extend node 
+- `IN DEV` Improve documentation for third party devs
+- Multi language `Text node`
 - Facebook Messenger NLP
 - Facebook Messenger media template
 - Email connector
