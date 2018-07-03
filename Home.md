@@ -73,7 +73,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Frequently Asked Questions|Frequently-Asked-Questions]]
 6. Third party nodes
     * [Slack nodes](https://github.com/eperry/node-red-contrib-chatbot-slacknodes): List channels and users for **Slack**
-6. [[Changelog|Changelog]]
-7. [[Roadmap|Roadmap]]
+7. [[Changelog|Changelog]]
+8. [[Roadmap|Roadmap]]
 
 
