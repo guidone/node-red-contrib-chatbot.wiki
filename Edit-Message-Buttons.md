@@ -24,4 +24,4 @@ The chat context always contains the current _chatId_ and the id of the the last
 
 The _buttons_ key is the payload for the `Buttons node`: the button "Clicked!" will then replace the two previous buttons.
 
-![Clicked Button](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-edit-buttons-2)
+![Clicked Button](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-edit-buttons-2.png)
