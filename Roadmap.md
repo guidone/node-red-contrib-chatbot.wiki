@@ -1,5 +1,4 @@
-- `IN DEV` Extend node 
-- `IN DEV` Improve documentation for third party devs
+- `IN DEV` Universal connector
 - Multi language `Text node`
 - Facebook Messenger NLP
 - Facebook Messenger media template
