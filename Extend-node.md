@@ -1,7 +1,7 @@
-At the heart of **RedBot** there's _chat-platform.js_, a library to translate messages from different platform (Telegram, Slack, Facebook Messenger, etc) to common payloads in order to be used inside Node-RED.
-In this way a text message containing _"Hello world!"_ from Facebook and Telegram will be translated to the same payload by the receivers node and treated in the same flow, the answer to this message (_"Hello to you!"_) will be then translated and sent back to the platform using the appropriate API call.
+At the heart of **RedBot** there's _chat-platform.js_, a library to translate messages from different platform (**Telegram**, **Slack**, **Facebook Messenger**, etc) to common payloads in order to be used inside **Node-RED**.
+In this way a text message containing _"Hello world!"_ from **Facebook** or **Telegram** will be translated into the same payload by the receiver nodes and injected into the flow, the answer to this message (_"Hello to you!"_) will be then translated and sent back to the platform using the appropriate API call.
 
-_chat-platform.js_ it's a kind of framework to build connectors for different platforms, it provides basic functionalities (like handling the chat context) while the implementation details for the specific platform is delegated to chunck of codes called middlewares. It's very similar to Express.js in it's philosophy, a middleware is something like this
+The _chat-platform.js_ it's a kind of framework to build connectors for different platforms, it provides basic functionalities (like handling the chat context, etc) while the implementation details for the specific platform is delegated to chunck of codes called _middlewares_. It's very similar to **Express.js** in it's philosophy, a middleware is something like this
 
 ```javascript
 node.chat.in(message => {
@@ -14,11 +14,11 @@ node.chat.in(message => {
 });
 ```
 
-A middleware is a function that returns and [promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), it receives a message as argument and - in general - resolves the promise with a message or, if an error occured during the computation, it rejects with an error.
+A _middleware_ is a function that returns a [promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), it receives a message as argument and - in general - resolves the promise with a message or, if an error occured during the computation, it rejects with an error.
 
-The implementation of _chat-platform.js_ consists in two chains of middlewares, one for inbound messages and one for outbound messages, that are executed sequentially when e message in received **from** the chat platform and when a message has to be sent **to** the chat platform.
+The implementation of chat connector with _chat-platform.js_ consists in two chains of middlewares, one for inbound messages and one for outbound messages, that are executed sequentially when a message is received **from** the chat platform and when a message is to be sent **to** the chat platform.
 
-Each middleware generally takes care of one type of message, keeping up with all chat platform's API is hard, for this reason keeping the code small, modular and maintable is vital.
+Each middleware generally takes care of one type of message. Keeping up with all chat platform's API is hard, for this reason keeping the code small, modular and maintable is vital.
 For example a middleware that handles incoming photo message could be something like this:
 
 ```javascript
@@ -41,12 +41,12 @@ node.chat.in(message => {
 });
 ```
 
-The `message` variable contains the **Node-RED** message that will go out of the node receiver, this middleware has to detect if the incoming message is a picture, in that case it has to download the photo file and compose store the retrieved data in the message otherwise let the message flow through the next middleware (the _.resolve()_ in the _else_ block).
+The `message` variable contains the **Node-RED** message that will go out of the node receiver, this middleware has to detect if the incoming message is a picture, in that case it has to download the photo file and store the retrieved data in a message attribute otherwise let the message flow through the next middleware (the _.resolve()_ in the _else_ block).
 
-The received payload is always stored in the `originalMessage` key of the message, that depends on the specific chat platform we're dealing with and it's usually where the middleware would sniff for particular keys to try to understand which kind of message is arrived.
+The received payload is always stored in the `originalMessage` key of the message, the content depends on the specific chat platform we're dealing with and it's usually where the middleware would sniff for particular keys to try to understand which kind of message is arrived.
 In case the middleware decides to handle the message, it has to
 1. store the content of the message (a string, a buffer, etc.) in the key `message.payload.content`
-2. assign a type to the message, RedBot supports a number of types out of the box (audio, buttons, command, contact, dialog, document, inline-buttons, inline-query, invoice, invoice-shipping, location, message, photo, payment, request, response, video), but new types can be defined in order to expand the platform.
+2. assign a type to the message, *RedBot* supports a number of types out of the box (_audio_, _buttons_, _command_, _contact_, _dialog_, _document_, _inline-buttons_, _inline-query_, _invoice_, _invoice-shipping_, _location_, _message_, _photo_, _payment_, _request_, _response_, _video_), but new types can be defined in order to expand the platform.
 3. resolve the promise with the new message
 
 In case a middleware has handled a message (it has changed the type with `message.payload.type = 'a-type';`), the rest of the inbound chain of middlewares will be skipped since the incoming message has been already _resolved_.
@@ -59,7 +59,7 @@ node.chat.registerMessageType('my-type', 'My Type');
 ```
 in this way the new message type will appear in the drop down menu of the `Rules node`.
 
-In a very similar way works the outbound chain, for example in order to extend the chat platform to support a new message type for example _bitcoin_:
+In a very similar way works the outbound chain: in order to extend the chat platform to support a new message type for example _bitcoin_:
 
 ```javascript
 node.chat.out('bitcoin', message => {
