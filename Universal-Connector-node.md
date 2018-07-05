@@ -36,13 +36,18 @@ node.chat.onChatId(payload => payload.message.from);
 node.chat.onMessageId(payload => payload.message.id);
 node.chat.in(message => {
   return new Promise((resolve, reject) => {
-    message.payload.content = message.originalMessage.text;
+    // check that the incoming payload is an actual message
+    if (message.originalMessage.text != '') {
+      message.payload.type = 'message';  
+      message.payload.content = message.originalMessage.text;
+    }
     resolve(message);
   });
 }); 
 ```
-
-The incoming messages are passed through the middlewares chain when the _chatId_ is detected, this is the reason why the chatId is handled in a callback: when a message is passed to the middlewares has already extracted the chatId, messageId, etc. It the callback fails to extract the chatId an exception is raised.
+When a new payload arrives to the input pin and the chatId is extracted from the `.onChatId()` (as well as other information like messageId, timestamp, language, etc), a neutral version of the RedBot message is passed to the middlewares.
+A neutral message is a regular RedBot message (the messages that flow out of a receiver node) except the type and content key are left blank: is up to the developer to fill in this keys using the information contained in _originalMessage_.
+If the callback in `.onChatId()` fails to extract the chatId an exception is raised and the message will never go through the middlewares.
 
 In the example above there is additional information in the payload, it's a good practise use the chat context to store this information, for example
 
@@ -51,8 +56,13 @@ node.chat.onChatId(payload => payload.message.from);
 node.chat.onMessageId(payload => payload.message.id);
 node.chat.in(message => {
   const chat = message.chat();
+  // check that the incoming payload is an actual message, if not return and resolve immediately
+  if (message.originalMessage.text == null) {
+    return Promise.resolve(message);
+  }
   return Promise.resolve(chat.set('name', message.originalMessage.sender_name))
     .then(() => {
+      message.payload.type = 'message';
       message.payload.content = message.originalMessage.text;
       return message; 
     });
@@ -60,3 +70,5 @@ node.chat.in(message => {
 ```
 
 Note that a middleware should always return a promise that resolves in the translated message that will be injected in the flow.
+If none of the middlewares in the inbound chain is able to infer a message type and fill in the type and content of a neutral message, then the message is discarded (enable the debug option in the receiver configuration to log the discarded messages in the system console).
+
