@@ -1,4 +1,4 @@
-> This is an experimental feature still in beta, to insall `npm install node-red-contrib-chatbot@0.14.0-beta-1`
+> This is an experimental feature still in beta, to install `npm install node-red-contrib-chatbot@0.14.0-beta-1`
 
 The `Universal Connector node` allows to connect the the RedBot ecosystem any kind of messaging service (like email, an SMS gateway, a testing stub, etc). It's an advanced component and a good kwowledge of JavaScript and Promises is required in order to use it.
 
