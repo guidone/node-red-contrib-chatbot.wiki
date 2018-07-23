@@ -103,7 +103,8 @@ These are the method available to add middlewares and extend the chat platform:
 | node.chat.out(func) | The middleware will be execute for all outbounds messages, after all middlewares registered with `.use()` |
 | node.chat.out(myType, func) | The middleware will be execute for outbound messages of type _myType_, after all middlewares registered with `.use()` and `.out()` without a type |
 | node.chat.registerMessageType(type[, label]) | Register the a message type in order to be available in the drop-down of the `Rules node` |
-| node.chat.onChatId(func) | Callback to extract the _chatId_ in a `Universal Connector node` |
+| node.chat.onChatId(func) | Callback to extract the _chatId_ in a [[Universal Connector node|Universal-Connector-node]] |
+| node.chat.onTimestamp(func) | Callback to extract the _chatId_ in a `Universal Connector node` |
 
  
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
