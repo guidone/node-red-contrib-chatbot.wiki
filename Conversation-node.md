@@ -1,7 +1,7 @@
 Start a chat bot conversation, for example to initiate a conversation (sending a message) to a user in response of a Node Red event, chain this node to a `Message node` (or `Image`, `Location`, etc)
 
 The `chatId` is needed to initiate the conversation (you can grab the chatId from the logs or a debug node),
-the `chatId` is unique per user across the different platforms (Telegram, Facebook, Slack).
+the `chatId` is unique per user across the different platforms.
 
 The parameters `chatId` and `transport` can be passed through the payload by the upstream node:
 ```
@@ -25,8 +25,8 @@ Available parameters for the `msg.payload`
 
 | Name | Type |Description |
 | --- | --- | --- |
-| chatId | string | The chatId the message will be delivered to |
-| transport | string | Which kind of transport: telegram, facebook, slack, smooch |
+| chatId | string | The _chatId_ the message will be delivered to |
+| transport | string | Which kind of transport: telegram, facebook, slack, smooch, viber, universal |
 | messageId | string | The message id to modify, leave blank for a new message |
 | contextMessageId | boolean | If the message id is to be taken from the chat context (means the last sent message will be modified) |
 
