@@ -1,4 +1,5 @@
 - `IN DEV` Universal connector
+- _Pending_ flag in chat context for long external operations
 - Multi language `Text node`
 - Facebook Messenger NLP
 - Facebook Messenger media template
