@@ -13,13 +13,13 @@ The menu items can be passed through the payload by the upstream node:
 msg.payload = [
   {
     type: 'url',
-    title: 'JavaScript Jedi',
+    label: 'JavaScript Jedi',
     url: 'http://javascript-jedi.com',
     webview_height_ratio: 'full' // tall|full|compact
   },
   {
     type: 'postback',
-    title: 'Help',
+    label: 'Help',
     value: '/help'
   }
 ];
@@ -33,13 +33,13 @@ msg.payload = {
   items: [
     {
       type: 'url',
-      title: 'JavaScript Jedi',
+      label: 'JavaScript Jedi',
       url: 'http://javascript-jedi.com',
       webview_height_ratio: 'full' // tall|full|compact
     },
     {
       type: 'postback',
-      title: 'Help',
+      label: 'Help',
       value: '/help'
     }
   ]
