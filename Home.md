@@ -77,7 +77,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Frequently Asked Questions|Frequently-Asked-Questions]]
 6. Third party nodes & projects
     * [Slack nodes](https://github.com/eperry/node-red-contrib-chatbot-slacknodes): List channels and users for **Slack**
-    * [Chat Mediator Bot](https://github.com/joelpurra/conversation-augmentation-chat-mediator-bot): Reduce anger and improve two-way human-to-human conversations with the help of a mediating/moderating chatbot. This particular bot blocks angry messages which have a bad sentiment score from being delivered to the other chat participant.
+    * [Chat Mediator Bot](https://github.com/joelpurra/conversation-augmentation-chat-mediator-bot): Reduce anger and improve two-way human-to-human conversations with the help of a mediating/moderating chatbot. This particular bot blocks angry messages which have a bad sentiment score from being delivered to the other chat participant
 7. [[Changelog|Changelog]]
 8. [[Roadmap|Roadmap]]
 
