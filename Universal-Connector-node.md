@@ -5,8 +5,8 @@ The `Universal Connector node` allows to connect the the **RedBot** ecosystem an
 Unlike other receiver nodes the `Universal Connector node` has an input pin, this is where the external service will send the payload in order to be translated and injected in the **RedBot** flow.
 The `Universal Connector node` takes care of providing the chat context, the _pass thru_ and _track_ features, the _production_/_development_ configuration, etc; while the implementation detail about **how** the incoming message is implemented is left to the user and must be implemented with an [[Extend node|Extend-node]].
 
-In order to properly _translate_ an incoming message the implementation in the `Extend node` must:
-1. Extract a **chatId **from the payload: it's a unique identifier of the conversation in the connected platform (for example the mobile nunmber for a SMS gateway, the email for an email system, etc)
+In order to properly _translate_ an incoming message the implementation in the `Universal Connector node` must:
+1. Extract a **chatId** from the payload: it's a unique identifier of the conversation in the connected platform (for example the mobile nunmber for a SMS gateway, the email for an email system, etc)
 2. Extract or infer the message type. Some messaging platform support different type of messages (for example Telegrams supports _message_, _audio_, _photo_, etc) while a service like a SMS gateway just support one type of message.
 3. Extract the message content
 it also should (but is not mandatory)
