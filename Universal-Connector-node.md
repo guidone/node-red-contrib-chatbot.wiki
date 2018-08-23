@@ -13,17 +13,18 @@ it also should (but is not mandatory)
 
 Like explained in [[Extend node|Extend-node]] a connector handles inbound messages with a chain of middlewares: chunck of codes executed sequentially in order to accomplish steps 1 to 3. In order to keep the code simple and maintanable is a good practice to let middleware takes care of detecting and translating one kind of message in each middleware, as soon as a message has been _resolved_ (means that a message _type_ is assigned to the incoming message), the rest of middlewares chain is skipped and the message is injected in the **RedBot**'s flow.
 
-For example suppose that a SMS gateway calls the **Node-RED** instance webhook with this payload
+For example suppose that a SMS gateway calls the **Node-RED** instance webhook with this message
 
 ```javascript
 {
-  sms: {
-    from: '+39347123456',
-    to: '+39338654321',
-    id: '_xyz',
-    text: 'Hello there!',
-    sender_name: 'Alan Turing'
-  }
+  payload: {
+    sms: {
+      from: '+39347123456',
+      to: '+39338654321',
+      id: '_xyz',
+      text: 'Hello there!',
+      sender_name: 'Alan Turing'
+    }
 }
 ```
 The _from_ key is a good candidate for the _chatId_ while the content of the message is in the _text_ key.
