@@ -53,7 +53,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Smooch|Smooch-Receiver-node]]
     * [[Universal Connector|Universal-Connector-node]]
     * [[Viber|Viber-Receiver-node]]
-3. Examples
+3. [Examples](#examples)
     * [[Basic Send Message|Basic-send-message]]
     * [[Collect Email|Collect-email]]
     * [[Authorized Users|Authorized-users]]
@@ -63,7 +63,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Tracking answer|Tracking-answer]]
     * [[Send position|Send-position]]
     * [[RiveScript parser|Rivescript-parser]]
-4. Advanced examples
+4. [Advanced examples](#advanced-examples)
     * [[Prepare messages in upstream nodes|Prepare-messages-in-upstream-nodes]]
     * [[Error handling|Error-handling]]
     * [[Edit message buttons|Edit-Message-Buttons]]
