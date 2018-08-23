@@ -19,7 +19,7 @@ For example suppose that a SMS gateway calls the **Node-RED** instance webhook w
 
 ```javascript
 {
-  message: {
+  sms: {
     from: '+39347123456',
     to: '+39338654321',
     id: '_xyz',
@@ -32,14 +32,14 @@ The _from_ key is a good candidate for the _chatId_ while the content of the mes
 the code in the `Extend node` to handle this
 
 ```javascript
-node.chat.onChatId(payload => payload.message.from);
-node.chat.onMessageId(payload => payload.message.id);
+node.chat.onChatId(message => message.originalMessage.sms.from);
+node.chat.onMessageId(message => message.originalMessage.sms.id);
 node.chat.in(message => {
   return new Promise((resolve, reject) => {
     // check that the incoming payload is an actual message
-    if (message.originalMessage.text != '') {
+    if (message.originalMessage.sms != null && message.originalMessage.sms.text != '') {
       message.payload.type = 'message';  
-      message.payload.content = message.originalMessage.text;
+      message.payload.content = message.originalMessage.sms.text;
     }
     resolve(message);
   });
@@ -52,20 +52,20 @@ If the callback in `.onChatId()` fails to extract the _chatId_ then an exception
 In the example above there is additional information in the payload, it's a good practise use the chat context to store this information, for example
 
 ```javascript
-node.chat.onChatId(payload => payload.message.from);
-node.chat.onMessageId(payload => payload.message.id);
+node.chat.onChatId(message => message.originalMessage.sms.from);
+node.chat.onMessageId(message => message.originalMessage.sms.id);
 node.chat.in(message => {
   const chat = message.chat();
   // check that the incoming payload is an actual message, if not return and resolve immediately
   // this will skip to the next middleware
-  if (message.originalMessage.text == null) {
+  if (message.originalMessage.sms == nulll || message.originalMessage.sms.text == null) {
     return Promise.resolve(message);
   }
   // not all context provider return a promise
-  return Promise.resolve(chat.set('name', message.originalMessage.sender_name))
+  return Promise.resolve(chat.set('name', message.originalMessage.sms.sender_name))
     .then(() => {
       message.payload.type = 'message';
-      message.payload.content = message.originalMessage.text;
+      message.payload.content = message.originalMessage.sms.text;
       return message; 
     });
 }); 
