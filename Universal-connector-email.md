@@ -71,6 +71,3 @@ In this example we want to use the **Node-RED** `Email node` to send emails, in 
 ![Pass Through](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-universal-2.png)
 
 With this option when the chain of middlewares is completed, will relay the the _message_ object (in this case modified with the right payload by the middleware) to the output pin, ready to be handled by the `Email node`.
-
-
-TO BE COMPLETED
