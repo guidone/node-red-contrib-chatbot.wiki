@@ -67,6 +67,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Prepare messages in upstream nodes|Prepare-messages-in-upstream-nodes]]
     * [[Error handling|Error-handling]]
     * [[Edit message buttons|Edit-Message-Buttons]]
+    * [[Use Universal Connector with emails|Universal-connector-email]]
 5. Advanced topics
     * [[Events|Events]]
     * [[Chat context|Chat-Context]]
