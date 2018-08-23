@@ -48,7 +48,7 @@ When a new payload arrives to the input pin the _chatId_ value is extracted from
 A _neutral message_ is a regular **RedBot** message (the messages that flow out of a receiver node) except the type and content key are left blank: is up to the developer to fill in this keys using the information contained in _originalMessage_, all values needed to build a _neutral message_ (_chatId_, _messageId_, _timestamp_, _language_) are extracted using callbacks.
 If the callback in `.onChatId()` fails to extract the _chatId_ then an exception is raised and the message will never go through the middlewares.
 
-In the example above there is additional information in the payload, it's a good practise use the chat context to store this information, for example
+In the example above there is additional information in the payload, it's a good practise to use the chat context for storing this information, for example
 
 ```javascript
 node.chat.onChatId(message => message.originalMessage.sms.from);
