@@ -1,12 +1,9 @@
-- `IN DEV` Universal connector
-- _Pending_ flag in chat context for long external operations
+- `IN DEV` _Pending_ flag in chat context for long external operations
+- Support for new persistent storage of Node-RED
 - Multi language `Text node`
 - Facebook Messenger NLP
 - Facebook Messenger media template
-- Email connector
-- SMS connector
 - Message forwarder node
-- Advanced example for rules node
 - Attachments node for Slack
 - Combo item for Slack
 - Facebook Messenger payments
