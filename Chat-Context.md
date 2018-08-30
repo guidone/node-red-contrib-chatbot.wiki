@@ -79,3 +79,4 @@ There are some predefined variables in each chat context
 | transport | string | the current transport, could be *telegram*, *facebook*, *slack* |
 | message | string | the current message from the user in string format |
 | language | string | The language of the chat client|
+| pending | boolean | Tells if the chatbot has some pending requests and cannot answer (for example `Dialogflow node` set this flag while requesting the external API)|
