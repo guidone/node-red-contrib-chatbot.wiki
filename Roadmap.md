@@ -1,4 +1,5 @@
 - `IN DEV` _Pending_ flag in chat context for long external operations
+- Twilio connector
 - Support for new persistent storage of Node-RED
 - Multi language `Text node`
 - Facebook Messenger NLP
