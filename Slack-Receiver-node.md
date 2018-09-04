@@ -1,4 +1,4 @@
-In order to use all RedBot functionalities with Slack, it's necessary to create a Slack App. Go [here](https://api.slack.com/apps) and create a new one
+In order to use all **RedBot** functionalities with **Slack**, it's necessary to create a _Slack App_. Go [here](https://api.slack.com/apps) and create a new one
 
 ![Create App](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-1.png)
 
