@@ -31,7 +31,6 @@
 * [[Recast.ai node|Recast-node]]: use NLP of [Recast.ai](https://www.recast.ai)
 * [[Rules node|Rules-node]]: redirect the incoming message based on rules (topic, variables, etc)
 * [[Rivescript Node|Rivescript-node]]: use [RiveScript.com](https://www.rivescript.com/) to elaborate answers
-* [[Switch Node|Switch-node]]: Switch based on type of message
 * [[Transport Node|Transport-node]]: filter by type of transport
 * [[Topic Node|Topic-node]]: Control the flow based on the topic
 
@@ -77,7 +76,6 @@
 | Request          |     ✓    |     ✓    |        |       |       |
 | Rules            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
 | RiveScript       |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| Switch           |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
 | Topic            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
 | Transport        |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
 | Waiting          |     ✓    |     ✓    |        |   ✓   |       |
