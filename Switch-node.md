@@ -1,4 +1,4 @@
-**This node is deprecated, use the [[Rule node|Rules-node]].**
+> **This node is deprecated and will be removed in version _0.15.0_, use the [[Rule node|Rules-node]].**
 
 Used to control the flow of the chatbot based on the type message.
 
