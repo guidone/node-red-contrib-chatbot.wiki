@@ -1,6 +1,7 @@
 Create an [account on Twilio](https://www.twilio.com/try-twilio) (you'll need to verify a mobile number to proceed).
 In order to create a SMS service you have to buy a **Twilio** phone number (any country is fine).
-**Twilio** sends notification of incoming messages with a callback, use ngrok to expose your development instance of Node-RED to a public address, open a **Terminal** window and
+
+**Twilio** sends notification of incoming messages with a callback, use **ngrok** to expose your development instance of **Node-RED** to a public address, open a **Terminal** window and
 
 ```
 ngrok http localhost:1880
