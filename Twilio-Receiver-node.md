@@ -12,7 +12,8 @@ You should get something like this
 ![Open ngrok in Terminal window](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-twilio-1.png)
 
 The address _https://*.nkrok.io_ is the public URL that points back to your development machine.
-First go to the [Messaging services](https://www.twilio.com/console/sms/services) section and create a new service and pick up _"Chatbot/Interactive 2-way"_ from the drop down menu.
+
+First go to the [Messaging services](https://www.twilio.com/console/sms/services) section, create a new service and pick up _"Chatbot/Interactive 2-way"_ from the drop down menu.
 Associate the **Twilio** number to this new service
 
 ![Associate number](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-twilio-2.png)
