@@ -1,6 +1,6 @@
-- `IN DEV` Twilio connector
+- `IN DEV` Registration of type messages
 - WhatsUp support through Twilio
-- Support for new persistent storage of Node-RED
+- Support for the new persistent storage of Node-RED
 - Multi language `Text node`
 - Facebook Messenger NLP
 - Facebook Messenger media template
@@ -10,7 +10,6 @@
 - Facebook Messenger payments
 - Calendar node
 - Super Script support
-- New chat context engine for Smooch
 - WebHook support for Telegram
 - Stride support
 
