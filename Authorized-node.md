@@ -2,7 +2,7 @@ Check if the current chat is authorized, in that case, the message will be forwa
 
 ![Authorized Node](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-authorized.png)
 
-The authorization scheme is very simple: a flag `authorized` in the chat context is set if the _chatId_ is included in a whitelist defined in the bot configuration. All messages will go out of the receiver node, no matter if the user is authorized or not, it just affects the `authorized` flag.
+The authorization scheme is very simple: a flag `authorized` in the [[chat context|Chat-Context]] is set if the _chatId_ is included in a whitelist defined in the bot configuration. All messages will go out of the receiver node, no matter if the user is authorized or not, it just affects the `authorized` flag.
 
 For example, the same check can be obtained with a [[Rules node|Rules-node]] or a `Function node`
 
@@ -13,14 +13,15 @@ Promise.resolve(chat.get('authorized'))
     node.send(authorized ? [msg, null] : [null, msg]);
   });
 ```
-In order to obtain a custom authorization scheme, use the [[Extend node|Extend-node]]
+In order to obtain a custom authorization scheme, use the [[Extend node|Extend-node]], for example
 
 ```javascript
-
+node.chat.in(function(message) {
+  const chat = message.chat();
+  return Promise.resolve(chat.get('chatId'))
+    .then(chatId => Promise.resolve(chat.set('authorized', myAuthScheme(chatId))));
+});
 ```
-
-
-
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
