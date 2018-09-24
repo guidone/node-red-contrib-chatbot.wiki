@@ -1,7 +1,26 @@
+Check if the current chat is authorized, in that case, the message will be forwarded to the first output, otherwise the second output.
+
+![Authorized Node](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-authorized.png)
+
+The authorization scheme is very simple: a flag `authorized` in the chat context is set if the _chatId_ is included in a whitelist defined in the bot configuration. All messages will go out of the receiver node, no matter if the user is authorized or not, it just affects the `authorized` flag.
+
+For example, the same check can be obtained with a [[Rules node|Rules-node]] or a `Function node`
+
+```javascript
+const chat = msg.chat();
+Promise.resolve(chat.get('authorized'))
+  .then(authorized => {
+    node.send(authorized ? [msg, null] : [null, msg]);
+  });
+```
+In order to obtain a custom authorization scheme, use the [[Extend node|Extend-node]]
+
+```javascript
+
+```
 
 
-Check if the current chat is authorized, in that case, the message will be forwarded to the first output, otherwise
-  the second output.
+
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
