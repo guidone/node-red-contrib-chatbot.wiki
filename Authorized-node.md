@@ -19,7 +19,8 @@ In order to obtain a custom authorization scheme, use the [[Extend node|Extend-n
 // this middleware will be execute before any 'in' middleware
 node.chat.use(function(message) {
   const chat = message.chat();
-  // always return a promise, this ensure it's a promise even if using the sync memory context
+  // always return a promise, this ensure it's a promise even if using the 
+  // sync memory context
   return Promise.resolve(chat.get('chatId'))
     .then(chatId => Promise.resolve(myAuthScheme(chatId)))
     .then(authorized => Promise.resolve(chat.set('authorized', authorized)));
