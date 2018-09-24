@@ -16,12 +16,17 @@ Promise.resolve(chat.get('authorized'))
 In order to obtain a custom authorization scheme, use the [[Extend node|Extend-node]], for example
 
 ```javascript
-node.chat.in(function(message) {
+// this middleware will be execute before any 'in' middleware
+node.chat.use(function(message) {
   const chat = message.chat();
+  // always return a promise, this ensure it's a promise even if using the sync memory context
   return Promise.resolve(chat.get('chatId'))
-    .then(chatId => Promise.resolve(chat.set('authorized', myAuthScheme(chatId))));
+    .then(chatId => Promise.resolve(myAuthScheme(chatId)))
+    .then(authorized => Promise.resolve(chat.set('authorized', authorized)));
 });
 ```
+In that case the custom function `myAuthScheme` can also be an asynchronous call to an external service.
+
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
