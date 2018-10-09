@@ -1,3 +1,4 @@
+* **0.15.3** - Fixed Facebook permission "locale"
 * **0.15.2** - Better support of message types registration
 * **0.15.1** - Support for _optin.ref_ in Facebook Messenger
 * **0.15.0** - Twilio connector 
