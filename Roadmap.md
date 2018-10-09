@@ -1,4 +1,4 @@
-- `IN DEV` Registration of type messages
+- Upgrade Facebook API
 - WhatsUp support through Twilio
 - Support for the new persistent storage of Node-RED
 - Multi language `Text node`
