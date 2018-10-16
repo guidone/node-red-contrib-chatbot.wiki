@@ -1,5 +1,7 @@
 This is a debug node, it dumps in the console a platform compatibility chart for message types.
 
+!(Support table)[https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-dump-table.png]
+
 [[Extend nodes|Extend-node]] can also declares additional platforms and message types with 
 
 ```javascript
