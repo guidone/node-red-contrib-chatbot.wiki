@@ -1,6 +1,6 @@
 This is a tutorial on how to use the [[Universal Connector node|Universal-Connector-node]] to support the [Dialog](https://dlg.im) chat platform.
 
-We'll use the [Dialog Bot SDK](https://github.com/dialogs/dialog-bot-sdk): open a terminal window in the Node-RED home dir (generally $HOME/.node-red) and install it with `npm install @dlghq/dialog-bot-sdk`, then edit the _settings.js_ to make the library available in **Node-RED** in the global context
+We'll use the [Dialog Bot SDK](https://github.com/dialogs/dialog-bot-sdk): open a terminal window in the **Node-RED** home dir (generally _$HOME/.node-red_) and install it with `npm install @dlghq/dialog-bot-sdk`, then edit the _settings.js_ to make the library available in **Node-RED** in the global context
 
 ```javascript
 {
@@ -19,9 +19,12 @@ Download the Dialog client and use the **Dialog Bot** to create a new chatbot
 ```
 /bot new mybotnickname mybotname
 ```
+
+![Support table](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/universal-dialog-1.png)
+
 and grab the access token. Next add a `Universal Connector node` and store the token in the configuration
 
-[universal-dialog-2.png]
+![Support table](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/universal-dialog-2.png)
 
 Then add an [[Extend Node|Extend-node]], this is where the magic happens. 
 The strategy is to make the Dialog Bot up and running in Node-RED and discovery what payload is sent for each message and then implement all necessary middlewares to in the `Extend node`.
@@ -40,8 +43,8 @@ node.chat.onStart(function() {
   return true;    
 });
 ``` 
-The onStart is executed once at the startup and it's the right place to initialize the Dialog Bot library using the access token stored in the connector's configuration (_this.getOptions()).
-When a message is received by the .onMessage() callback in injected in the middlewares chain with the method _chatServer.receive()_, if you're unsure about what a middleware chain is, check [[here|Extend-node]].
+The _onStart_ is executed once at the startup and it's the right place to initialize the **Dialog** Bot library using the access token stored in the connector's configuration (_this.getOptions()).
+When a message is received by the _.onMessage()_ callback is injected in the middlewares chain with the method _chatServer.receive()_, if you're unsure about what a middleware chain is, check [[here|Extend-node]].
 
 Just send a test message from the Dialog client and inspect the received payload, it should look like this
 
