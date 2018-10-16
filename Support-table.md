@@ -10,5 +10,5 @@ node.chat.registerMessageType('message');
 node.chat.registerMessageType('photo');
 node.chat.registerMessageType('inline-buttons');
 ```
-These lines of codes have also the effect to update the transport and message type dropdowns in the [[Rule nodes|Rule-node]]
+These lines of codes have also the effect to update the transport and message type dropdowns in the [[Rules nodes|Rules-node]]
  
