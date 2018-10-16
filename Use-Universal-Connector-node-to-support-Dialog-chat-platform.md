@@ -1,6 +1,6 @@
 This is a tutorial on how to use the [[Universal Connector node|Universal-Connector-node]] to support the [Dialog](https://dlg.im) chat platform.
 
-We'll use the [Dialog Bot SDK](https://github.com/dialogs/dialog-bot-sdk): open a terminal window in the Node-RED home dir (generally $HOME/.node-red) and install it with `npm install @dlghq/dialog-bot-sdk`, then edit the _settings.js_ to make the library available in Node-RED in the global context
+We'll use the [Dialog Bot SDK](https://github.com/dialogs/dialog-bot-sdk): open a terminal window in the Node-RED home dir (generally $HOME/.node-red) and install it with `npm install @dlghq/dialog-bot-sdk`, then edit the _settings.js_ to make the library available in **Node-RED** in the global context
 
 ```javascript
 {
@@ -41,8 +41,8 @@ node.chat.onStart(function() {
   return true;    
 });
 ``` 
-The onStart is execute once at the startup and it's the right place to initialize the Dialog Bot library using the access token stored in the connector's configuration (_this.getOptions()).
-When a message is received by the .onMessage() callback in injected in the middlewares chain with the method _chatServer.receive()_, if you're unsure about what's a middleware chain, refer to [[this|Extend-node]].
+The onStart is executed once at the startup and it's the right place to initialize the Dialog Bot library using the access token stored in the connector's configuration (_this.getOptions()).
+When a message is received by the .onMessage() callback in injected in the middlewares chain with the method _chatServer.receive()_, if you're unsure about what a middleware chain is, check [[here|Extend-node]].
 
 Just send a test message from the Dialog client and inspect the received payload, it should look like this
 
@@ -77,7 +77,7 @@ Just send a test message from the Dialog client and inspect the received payload
   isEdited: false 
 }
 ```
-In order to make the Universal connector to work we have to extract the chatId from the payload, clearly it's the _peer_ key in the _sender_ hash
+In order to make the Universal connector to work we have to extract the chatId from the payload, in the payload aboive a good candidate is the _peer_ key in the _sender_ hash
 
 ```javascript
 node.chat.onChatId(message => message.sender.peer.id);
@@ -94,11 +94,32 @@ node.chat.in(function(message) {
   return message;  
 });
 ```
-The _originalMessage_ key of message contains the original payload injected in the middlewares chain previously with _chatServer.receive()_, the middleware should now extract data from _originalMessage_ and fill in message.payload appropriately: in **RedBot** the content of the message is always stored in `message.payload.content` while the type the message is stored in `message.payload.type`.
+The _originalMessage_ key of message contains the original payload injected in the middlewares chain previously by _chatServer.receive()_, the middleware should now extract data from _originalMessage_ and fill in message.payload appropriately: in **RedBot** the content of the message is always stored in `message.payload.content` while the type the message is stored in `message.payload.type`.
 
 The middleware above takes into account translating textual messages (in RedBot the corresponding type is _"message"_), if the incoming message is not the right type in just returns the _message_ variable as is, continuing the middleware chain.
 The middleware chain continues untile a middleware fill-in the message _type_, resolving in this way the message that will then emerge from the ouput pin of the `Universal connector`.
 Remember that every middleware **must** return the _message_ variable or a promise returning the _message_ variable.
+
+Next step is to enable outgoing text message, that means handling message of type `message` speaking in **RedBot** terms:
+
+```javascript
+node.chat.out('message', function(message) {
+  const bot = this.getConnector();
+  const chat = message.chat();
+  const peer = { type: 'user', id: message.payload.chatId };  
+  return bot.sendTextMessage(peer, message.payload.content)
+    .then(mid => chat.set('messageId', mid))
+    .then(() => message);
+});
+```
+We're going to use the _,sendTextMessage()_ method of the [Dialog Bot SDK](https://github.com/dialogs/dialog-bot-sdk) (it's crucial here to understand what method/convention belongs to **RedBot** and what belongs to the DSK we're trying to interface with).
+We previously stored the Dialog's client instance in the _connector_ key, we can easily get it back with the _.getConnetor()_ method.
+Using the _chatId_ we create a _peer_ object required by Dialog API, this method returns a promise so we can easily fulfil the requirement of the RedBot middleware which is to always return a promise.
+
+A promise is a JavaScript object that holds a value that will be available in the future at some point after the execution. It's a good pattern with the asynchronous nature of NodeJS. One useful feature of promises is that they can be chained
+
+Please refere [here]
+
 
 
 
