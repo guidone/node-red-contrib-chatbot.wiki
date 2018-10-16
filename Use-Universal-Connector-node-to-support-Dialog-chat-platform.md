@@ -219,7 +219,7 @@ node.chat.registerMessageType('photo');
 node.chat.registerMessageType('inline-buttons');
 ```
 This is not strictly necessary, if this step is omitted the transport varable will be defaulted to _universal_. In case of multiple extend node could be useful to register the name of the platform and the type of message these extensions can handle.
-It's always possible to dump in the system console a compatibility chart for each platforms with [[Support table node|Suppor-table]].
+It's always possible to dump in the system console a compatibility chart for each platforms with [[Support table node|Support-table]].
 
 Some tricks related to this example:
 - Always use `function() {}` middlewares and not arrow functions `() => {}`: the arrow functions will tie the scope of the middleware to the script and not to the chat instance, methods like `this.getConnector()` or `this.getOptions()` will not be available.
