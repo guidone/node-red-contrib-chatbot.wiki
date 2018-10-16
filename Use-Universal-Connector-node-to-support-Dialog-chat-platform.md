@@ -34,8 +34,7 @@ node.chat.onStart(function() {
   var chatServer = this;
   var options = chatServer.getOptions();
   options.connector = new DialogBotSDK.Bot(options.token);
-  options.connector.onMessage(function(peer, message) {
-    console.log(message);  
+  options.connector.onMessage(function(peer, message) {  
     chatServer.receive(message);
   });
   return true;    
@@ -116,15 +115,116 @@ We're going to use the _,sendTextMessage()_ method of the [Dialog Bot SDK](https
 We previously stored the Dialog's client instance in the _connector_ key, we can easily get it back with the _.getConnetor()_ method.
 Using the _chatId_ we create a _peer_ object required by Dialog API, this method returns a promise so we can easily fulfil the requirement of the RedBot middleware which is to always return a promise.
 
-A promise is a JavaScript object that holds a value that will be available in the future at some point after the execution. It's a good pattern with the asynchronous nature of NodeJS. One useful feature of promises is that they can be chained
+A promise is a JavaScript object that holds a value that will be available in the future at some point after the execution. It's a good pattern with the asynchronous nature of NodeJS. One useful feature of promises is that they can be chained to get a more complex promise, that's the purpose of the next _.then()_ functions: the first stores the unique message id of Dialogs in the _messageId_ chat context (that's a RedBot convention), the second ensures that the final chanined promise returns the middleware's _message_. For more detail about Javasscript promises please check [here](https://javascript.info/promise-basics).
 
-Please refere [here]
+Next step is to support the [[Buttons node|Buttons-node]], here what we should do: 
+1. first understand how RedBot is storing internally a message with buttons (with a simple Debug node)
+2. read the Dialog's documentation about sending message with buttons (in that case _.sendInteractiveMessage()_)
+3. write the middleware that translated the first into the second
 
+Here is the code
 
+```javascript
+node.chat.out('inline-buttons', function(message) {
+  const bot = this.getConnector();
+  const chat = message.chat();
+  const peer = { type: 'user', id: message.payload.chatId };
+  const buttons = [{
+    actions: message.payload.buttons
+      .filter(button => button.type === 'postback')
+      .map(button => ({
+        id: button.value,
+        widget: {
+          type: 'button',
+          value: button.value,
+          label: button.label
+        }
+      }))
+  }];  
+  return bot.sendInteractiveMessage(peer, message.payload.content, buttons)
+    .then(mid => chat.set('messageId', mid))
+    .then(() => message);  
+});
+```
+This middleware is called only if the outgoing message type is `inline_buttons`. Nothing new compared with the middleware above except the method _.sendInteractiveMessage()_ and .filter/.map sequence that maps an array of buttons in RedBot's format to the Dialog's format.
+In this example only _postback_ are supported.
 
+It's not working yet since Dialog sends the buttons notifications with the _.onInteractiveEvent()_ callback, so we have to fix the initialization of the `Universal connector node`:
 
+```javascript
+node.chat.onStart(function() {
+  var chatServer = this;
+  var options = this.getOptions();
+  options.connector = new DialogBotSDK.Bot(options.token);
+  options.connector.onMessage(function(peer, message) {  
+    chatServer.receive(message);
+  });
+  options.connector.onInteractiveEvent(function(event) {
+    // console.log('Button event', event);
+    chatServer.receive({
+      mid: event.mid,
+      sender: { 
+        peer: { type: 'user', id: event.uid },
+      },
+      isOut: false,
+      content: { 
+        type: 'text', 
+        text: event.value
+      }
+    });
+  });
+  return true;    
+});
+```
+The callback basically takes the event returned by the **Dialog SDK** and translate it into a message payload that the chain of middlewares can understand. It is basically faking a inbound message.
+Again a convenient `console.log` in the callback can reveal how the button event is shaped by Dialog SDK. 
 
-If the message type is _"text"_ then 
+The last middleware of this tutorial will support the incoming photo message: exploring the **Dialog SDK** we discover that the payload contains a _fileURL_ address of the image, we'll use it to fetch the image and place the obtained binary buffer in the _message.payload.content_ along with the type "photo" (as per RedBot convention):
+
+```javascript
+node.chat.in(function(message) {
+  const request = this.request;
+  if (message.originalMessage.content.type === 'photo') {
+    return request({ url: message.originalMessage.content.fileUrl})
+      .then(image => {
+        message.payload.type = 'photo';
+        message.payload.content = image;  
+        return message;
+      });
+  } 
+  return message;    
+});
+```
+**RedBot** exposes the library [Request](https://www.npmjs.com/package/request) as `this.request` in the middlewares.
+
+Middlewares can be used to send and receive messages but also to fix and correct some data before other middlewares kicks in, remember it's a chain of middlewares and are execute sequentially.
+Some testing with the connector reveals that **Dialog SDK** always wants a numeric _chatId_, everything is fine with messages receveide directly from Dialog, but it breaks with [[Conversation node|Conversation-node]]: _chatIds_ inserted here are always string, we'll use another middleware to fix it
+
+```javascript
+node.chat.out(function(message) {
+  if (message.payload.chatId != null && typeof message.payload.chatId === 'string') {
+    message.payload.chatId = parseInt(message.payload.chatId, 10);
+  } 
+  return message;    
+});
+```
+Pay attention to put this middleware at the beginning: middlewares are executed in the same order they are defined.
+
+The last touch to our Dialog's connector is to declare the name of the platform and the supported message types
+
+```javascript
+node.chat.registerPlatform('dialog', 'Dialog');
+node.chat.registerMessageType('message');
+node.chat.registerMessageType('photo');
+node.chat.registerMessageType('inline-buttons');
+```
+This is not strictly necessary, if this step is omitted the transport varable will be defaulted to _universal_. In case of multiple extend node could be useful to register the name of the platform and the type of message these extensions can handle.
+It's always possible to dump in the system console a compatibility chart for each platforms with [[Support table node|Suppor-table]].
+
+Some tricks related to this example:
+- Always use `function() {}` middlewares and not arrow functions `() => {}`: the arrow functions will tie the scope of the middleware to the script and not to the chat instance, methods like `this.getConnector()` or `this.getOptions()` will not be available.
+- Dialog SDK doesn't shut down correctly, so for every changes in the `Extend node` it will be necessary to restart the **Node-RED** server
+
 
 
 
