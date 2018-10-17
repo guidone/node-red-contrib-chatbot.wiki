@@ -17,22 +17,24 @@ For example suppose that a SMS gateway calls the **Node-RED** instance webhook w
 
 ```javascript
 {
-  from: '+39347123456',
-  to: '+39338654321',
-  id: '_xyz',
-  text: 'Hello there!',
-  sender_name: 'Alan Turing'
+  sms: {
+    from: '+39347123456',
+    to: '+39338654321',
+    id: '_xyz',
+    text: 'Hello there!',
+    sender_name: 'Alan Turing'
+  }
 }
 ```
 The _from_ key is a good candidate for the _chatId_ while the content of the message is in the _text_ key.
 the code in the `Extend node` to handle this
 
 ```javascript
-node.chat.onChatId(message => message.originalMessage.sms.from);
-node.chat.onMessageId(message => message.originalMessage.sms.id);
+node.chat.onChatId(payload => payload.sms.from);
+node.chat.onMessageId(payload => payload.sms.id);
 node.chat.in(message => {
   return new Promise((resolve, reject) => {
-    // check that the incoming payload is an actual message
+    // check that the incoming payload is an actual "text" message
     if (message.originalMessage.sms != null && message.originalMessage.sms.text != '') {
       message.payload.type = 'message';  
       message.payload.content = message.originalMessage.sms.text;
@@ -48,8 +50,8 @@ If the callback in `.onChatId()` fails to extract the _chatId_ then an exception
 In the example above there is additional information in the payload, it's a good practise to use the chat context for storing this information, for example
 
 ```javascript
-node.chat.onChatId(message => message.originalMessage.sms.from);
-node.chat.onMessageId(message => message.originalMessage.sms.id);
+node.chat.onChatId(payload => payload.sms.from);
+node.chat.onMessageId(payload => payload.sms.id);
 node.chat.in(message => {
   const chat = message.chat();
   // check that the incoming payload is an actual message, if not return and resolve immediately
