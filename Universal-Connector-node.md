@@ -69,12 +69,8 @@ node.chat.in(message => {
 }); 
 ```
 
-Note that a middleware should always return a _Promise_ that resolves in the translated message which will be injected in the flow (a warning on the console will log any middleware not returning a Promise).
+Note that a middleware should always return a _Promise_ that returns the received message (passed as parameter of the middleware) and that will be injected in the flow (a warning on the console will log any middleware not returning a Promise).
+
 If none of the middlewares in the inbound chain is able to infer a message type and fill in the type and content of the neutral message, then the message is discarded (enable the _debug_ option in the receiver configuration to log the discarded messages in the system console).
 
-| Variable| Default key in payload | Callback in Extend Node |
-| --- | --- | --- |
-| node.chat.onChatId(func) | chatId | Callback to extract the _chatId_. The passed function takes the incoming payload as a paramenter and must return a string (a unique identifier of the conversation) |
-| node.chat.onTimestamp(func) | ts | Callback to extract the _ts_ (timestamp). The passed function takes the incoming payload as a paramenter and must return a moment.js value (the date and time of the message), leave blank to get the current date and time |
-| node.chat.onUserId(func) | userId |Callback to extract the _userId_. The passed function takes the incoming payload as a paramenter and must return a string (a unique identifier of the user) |
-| node.chat.onMessageId(func) | messageId| Callback to extract the _messageId_. The passed function takes the incoming payload as a paramenter and must return a string (a unique identifier of the incoming message) |
+For a list of all methods available in the _msg.chat_ object see the [[Extend node|Extend-node]].
