@@ -108,8 +108,8 @@ These are the method available to add middlewares and extend the chat platform:
 | node.chat.onTimestamp(func) | Callback to extract the _ts_ (timestamp) in a `Universal Connector node`. The passed function takes the incoming payload as a paramenter and should return a moment.js value (the date and time of the message), leave blank to get the current date and time |
 | node.chat.onUserId(func) | Callback to extract the _userId_ in a `Universal Connector node`. The passed function takes the incoming payload as a paramenter and should return a string (a unique identifier of the user) |
 | node.chat.onMessageId(func) | Callback to extract the _messageId_ in a `Universal Connector node`. The passed function takes the incoming payload as a paramenter and should return a string (a unique identifier of the incoming message) |
-| node.chat.onStart(func) | tbd |
-| node.chat.onStop(func) | tbd |
+| node.chat.onStart(func) | Callback when the node is initialized, must return a promise. |
+| node.chat.onStop(func) | Callback when **Node-RED** is shut down, must return a promise |
  
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
