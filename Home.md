@@ -54,6 +54,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Telegram|Telegram-Receiver-node]]
     * [[Twilio|Twilio-Receiver-node]]
     * [[Viber|Viber-Receiver-node]]
+    * [[Support Table|Support-table]]
 3. [Examples](#examples)
     * [[Basic Send Message|Basic-send-message]]
     * [[Collect Email|Collect-email]]
