@@ -12,9 +12,9 @@ We'll use the [Dialog Bot SDK](https://github.com/dialogs/dialog-bot-sdk): open 
   }
 }
 ```
-Node-RED must be restarted now.
+**Node-RED** must be restarted now.
 
-Download the Dialog client and use the **Dialog Bot** to create a new chatbot
+Download the **Dialog** client and use the **Dialog Bot** to create a new chatbot
 
 ```
 /bot new mybotnickname mybotname
