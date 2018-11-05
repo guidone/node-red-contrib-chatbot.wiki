@@ -6,7 +6,7 @@ Next attach a chat bot to the app
 
 ![Attach Bot](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-2.png)
 
-Select the name of the chatbot. Pay attention to the bot name in the **RedBot** configuration, **must be the same bot name here** (otherwise and endless loop may occur while sending a file to the chatbot).
+Select the name of the chatbot:
 
 ![Attach Bot](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-3.png)
  
