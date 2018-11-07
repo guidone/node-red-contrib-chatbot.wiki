@@ -21,6 +21,16 @@ msg.payload = [
 return msg;
 ```
 
+Available parameters for the `msg.payload`
+
+| Name | Type |Description |
+| --- | --- | --- |
+| message | string | array of [string] | String or array of strings to send |
+| silent | boolean | Do not send notification. _Telegram_  |
+| answer | boolean | Send as answer to the previous message. _Telegram_  |
+
+
+
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
 ![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
