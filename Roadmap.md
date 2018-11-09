@@ -1,5 +1,5 @@
 - Upgrade Facebook API
-- [Disabled notification](https://core.telegram.org/bots/api#sendmessage) for Telegram
+- Upgrade Dialog Flow v2
 - WhatsUp support through Twilio
 - Support for the new persistent storage of Node-RED
 - Multi language `Text node`
