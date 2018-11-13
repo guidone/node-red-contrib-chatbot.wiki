@@ -27,7 +27,7 @@ May I have a mojito
 
 and verify that the words _"martini rosso"_, _"martini"_, _"moscow mule"_ and _"mojito"_ are already marked with the entity `Drinks`, if not, it's possible to mark portions of the sentences with the appropriate entity. Then prepare a flow like this
 
-![Recast flow](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-dialogflow.png)
+![Dialogflow](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-dialogflow.png)
 
 If the user says _"I want a martini"_, the topic will be switched to _"want-drink"_ and the output will be
 
@@ -51,16 +51,15 @@ With **Dialogflow.com** it's possible to define some answers for intents, if one
 To configure the connection for **Dialogflow.com** follow this steps:
 
 1. Open the agent configuration (the cog in the left column) and switch to _"V2 API"_ and click _"Save"_
-[image-1] 
+![Step 1](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/dialog-flow-1.png) 
 2. Grab the **Project ID** and add a service account for the _Google Cloud Platform_ (click on the "+"), wait until the **Service Account** appears and grab it
-[image-2]
+![Step 2](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/dialog-flow-2.png)
 3. Click on the **Service Account**, you will be redirected to the _Google Cloud Platform_ service account, click on the three dots of the last _Service Account_ and generate a key
-[image-3]
+![Step 3](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/dialog-flow-3.png)
 4. Copy and paste the downloaded .JSON file in "Private Key" field in the **Dialogflow.com** connection in **Node-RED** 
-[image-4]
+![Step 4](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/dialog-flow-4.png)
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
 ![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
 ![Smooch](https://img.shields.io/badge/platform-Smooch-orange.svg)
-
