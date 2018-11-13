@@ -48,6 +48,12 @@ If Dialogflow is configured to provide an answer (`payload.answer') then is poss
 
 With **Dialogflow.com** it's possible to define some answers for intents, if one of these is available it will be included in the `payload`.
 
+To configure the connection for **Dialogflow.com** follow this steps:
+
+1. Open the agent configuration (the cog in the left column) and switch to _"V2 API"_ and click _"Save"_
+[image-1] 
+2. Grab the **Project ID** and add a service account for the _Google Cloud Platform_ (click on the "+")
+
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
 ![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
