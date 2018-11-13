@@ -52,11 +52,15 @@ To configure the connection for **Dialogflow.com** follow this steps:
 
 1. Open the agent configuration (the cog in the left column) and switch to _"V2 API"_ and click _"Save"_
 [image-1] 
-2. Grab the **Project ID** and add a service account for the _Google Cloud Platform_ (click on the "+")
+2. Grab the **Project ID** and add a service account for the _Google Cloud Platform_ (click on the "+"), wait until the **Service Account** appears and grab it
+[image-2]
+3. Click on the **Service Account**, you will be redirected to the _Google Cloud Platform_ service account, click on the three dots of the last _Service Account_ and generate a key
+[image-3]
+4. Copy and paste the downloaded .JSON file in "Private Key" field in the **Dialogflow.com** connection in **Node-RED** 
+[image-4]
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
 ![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
 ![Smooch](https://img.shields.io/badge/platform-Smooch-orange.svg)
-
 
