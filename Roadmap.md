@@ -1,5 +1,5 @@
 - Upgrade Facebook API
-- Upgrade Dialog Flow v2
+- _app mention_ to [Slack](https://api.slack.com/events/app_mention) 
 - WhatsUp support through Twilio
 - Support for the new persistent storage of Node-RED
 - Multi language `Text node`
@@ -15,4 +15,3 @@
 - Stride support
 
 Suggest the next **RedBot** feature in the [Slack workspace](https://join.slack.com/t/red-bot/shared_invite/enQtMzEyMjM5NDUwNTAwLWZiMWU2OWIzYzBlOGRlZjcwNjFhODcxMTQzMDY4YzVmNjQ1NTdmOWQwOTNkNzk1OWYxYzRlZDgxMTUyMDZiMGQ)
-
