@@ -10,11 +10,11 @@ Select the name of the chatbot
 
 ![Attach Bot](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-3.png)
  
-Then install the app in your Slack in your workspace (the "Install App" link on the left)
+Then install the app in your **Slack** in your workspace (the _"Install App"_ link on the left)
 
 ![Install App](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-4.png)
 
-and finally get the Chat bot **token** to use in the **RedBot** configuration panel
+and finally get the chatbot **token** to use in the **RedBot** configuration panel
 
 ![Get The Bot Token](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-5.png)
 
