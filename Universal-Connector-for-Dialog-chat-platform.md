@@ -235,8 +235,7 @@ Some tricks related to this example:
 - Always use `function() {}` middlewares and not arrow functions `() => {}`: the arrow functions will tie the scope of the middleware to the script and not to the chat instance, methods like `this.getConnector()` or `this.getOptions()` will not be available.
 - **Dialog SDK** doesn't shut down correctly, so for every changes in the `Extend node` it will be necessary to restart the **Node-RED** server
 
-[Here](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/js/extend-node-dialog.js) the complete JavaScript code for the `Extend node`.
-
+[Here](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/js/extend-node-dialog.js) the complete JavaScript code for the `Extend node`. [Here](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/universal-connector-dialog.json) the complete flow for **Node-RED**.
 
 
 
