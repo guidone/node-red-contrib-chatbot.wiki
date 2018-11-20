@@ -1,6 +1,13 @@
 This is a tutorial on how to use the [[Universal Connector node|Universal-Connector-node]] to support the [Dialog](https://dlg.im) chat platform.
 
-We'll use the [Dialog Bot SDK](https://github.com/dialogs/dialog-bot-sdk): open a terminal window in the **Node-RED** home dir (generally _$HOME/.node-red_) and install it with `npm install @dlghq/dialog-bot-sdk`, then edit the _settings.js_ to make the library available in **Node-RED** in the global context
+We'll use the [Dialog Bot SDK](https://github.com/dialogs/dialog-bot-sdk): open a terminal window in the **Node-RED** home dir (generally _$HOME/.node-red_) and install it with 
+
+```
+npm install @dlghq/dialog-bot-sdk@2.0.2
+````
+
+Install the `2.0.2` version, newer version is not compatible with the code below.
+Edit the _settings.js_ to make the library available in **Node-RED** in the global context
 
 ```javascript
 {
