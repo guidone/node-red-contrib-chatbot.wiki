@@ -1,6 +1,7 @@
-- Upgrade Facebook API
+- `IN DEV` Broadcast Facebook API
 - _app mention_ to [Slack](https://api.slack.com/events/app_mention) 
 - WhatsUp support through Twilio
+- Facebook Messenger payments
 - Support for the new persistent storage of Node-RED
 - Multi language `Text node`
 - Facebook Messenger NLP
@@ -8,7 +9,6 @@
 - Message forwarder node
 - Attachments node for Slack
 - Combo item for Slack
-- Facebook Messenger payments
 - Calendar node
 - Super Script support
 - WebHook support for Telegram
