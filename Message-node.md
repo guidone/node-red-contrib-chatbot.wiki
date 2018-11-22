@@ -25,9 +25,10 @@ Available parameters for the `msg.payload`
 
 | Name | Type |Description |
 | --- | --- | --- |
-| message | string | array of [string] | String or array of strings to send |
+| message | string / array of [string] | String or array of strings to send. If array, a random one will be chosen |
 | silent | boolean | Do not send notification. _Telegram_  |
 | answer | boolean | Send as answer to the previous message. _Telegram_  |
+| fallback | string | Fallback message to use in case of a message broadcast containing tokens like {{first_name}} or {{last_name}} and the bot doesn't have privileges to access profile info. _Facebook_  |
 
 
 
