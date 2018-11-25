@@ -15,7 +15,7 @@ return msg;
 In order to edit an already sent message (only _Telegram_), specify the `messageId` or use the context `messageId` which is the id of the last sent message. To set the `messageId` programmatically in the upstream node
 ```
 msg.payload = {
-  messageId: 123456
+  messageId: '123456'
 };
 return msg;
 ```
