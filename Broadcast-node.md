@@ -19,14 +19,22 @@ that will be replaced by the recipient's first name and last name.
 
 If the `Facebook sender` has the the pass-thru option enabled, the resulting message will the _broadcastId_ which can be used to fetch the status and the metrics of the broadcasted message.
 
+```
+{ 
+  // ...
+  payload: {
+    broadcastId: '123456' 
+  }
+};
+```
+
 A `broadcast` message (which is basically a message stored on Facebook Messenger server ready to be sent) can also  be scheduled
 
 ![Broadcast Text Message](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-broadcast-2.png)
 
 Given the _broadcastId_ it's also possible to cancel or get the status of a scheduled message.
 
-
- Available parameters for the `msg.payload`
+Available parameters for the `msg.payload`
 
 | Name | Type |Description |
 | --- | --- | --- |
