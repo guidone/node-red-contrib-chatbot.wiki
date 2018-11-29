@@ -12,6 +12,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Analytics Node|Analytics-node]]
     * [[Audio Node|Audio-node]]
     * [[Authorized Node|Authorized-node]]
+    * [[Broadcast Node|Broadcast-node]]
     * [[Buttons Node|Buttons-node]]
     * [[Command Node|Command-node]]
     * [[Context Node|Context-node]]
@@ -86,4 +87,3 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
 8. [[Test projects|Test-projects]]
     * [Facebook Messenger Sandbox](https://github.com/guidone/redbot-facebook-sandbox)
 9. [[Roadmap|Roadmap]]
-
