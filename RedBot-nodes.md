@@ -41,6 +41,7 @@
 * [[Debug Node|Debug-node|]]: debug incoming messages and chat contexts (useful to get the `chatId`)
 * [[Log Node|Log-node]]: convert a chat message (inbound or outbound) to a single line string suitable to be sent to a log file
 * [[Extend Node|Extend-node]]: extend chat platform functionalities with JavaScript
+* [[Broadcast Node|Broadcast-node]]: send message using Facebook Messenger Broadcast API
 
 ### Platform Availability
 
@@ -49,6 +50,7 @@
 | Analytics        |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
 | Audio            |     ✓    |     ✓    |    ✓   |   ✓   |       |
 | Authorized       |     ✓    |     ✓    |        |   ✓   |   ✓   |
+| Broadcast        |          |     ✓    |        |       |       |
 | Buttons          |     ✓    |     ✓    |    ✓   |       |   ✓   |
 | Command          |     ✓    |     ✓    |    ✓   |       |   ✓   |
 | Context          |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
