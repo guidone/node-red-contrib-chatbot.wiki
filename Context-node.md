@@ -4,7 +4,4 @@ The chat context is a volatile namespace for variables related to the current ch
   
 Tipically this node is used to manually set the _topic_ of the user before or after entering a `RiveScript node`.
 
-![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
-![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
-![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
-![Smooch](https://img.shields.io/badge/platform-Smooch-orange.svg)
+This node is available for all platforms.
