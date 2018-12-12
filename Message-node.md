@@ -31,10 +31,10 @@ Available parameters for the `msg.payload`
 | fallback | string | Fallback message to use in case of a message broadcast containing tokens like {{first_name}} or {{last_name}} and the bot doesn't have privileges to access profile info. _Facebook_  |
 
 
-
-![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
+![Alexa](https://img.shields.io/badge/platform-Alexa-blue.svg?colorB=23cbfd)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
 ![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
 ![Smooch](https://img.shields.io/badge/platform-Smooch-orange.svg)
-![Viber](https://img.shields.io/badge/platform-Viber-8079d0.svg)
+![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Twilio](https://img.shields.io/badge/platform-Twilio-ee324a.svg)
+![Viber](https://img.shields.io/badge/platform-Viber-8079d0.svg)
