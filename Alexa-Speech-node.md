@@ -9,7 +9,7 @@ The `Alexa Speech node` can reproduce normal text or special tags of the [Speech
 
 When sending a request speech to the user, the microphone stay open for 8 seconds, if the user doesn't respond, the _reprompt_ speech is played, if the user doesn't respond in the next 8 seconds, the session is closed. The _reprompt_ speech is optional and need to be chained with the normal speech: 
 
-
+![Example Alexa Card](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-alexa-speech.png)
 
 In order to create a speeck programmatically in a upstream `Function node`:
 
