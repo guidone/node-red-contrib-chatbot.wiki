@@ -7,19 +7,18 @@ Generally after a `Alexa Receiver node` there is a [[Rules node|Rules-node]] in 
 
 The `Alexa Speech node` can reproduce normal text or special tags of the [Speech Synthesis Markup Language](https://developer.amazon.com/it/docs/custom-skills/speech-synthesis-markup-language-ssml-reference.html).
 
+When sending a request speech to the user, the microphone stay open for 8 seconds, if the user doesn't respond, the _reprompt_ speech is played, if the user doesn't respond in the next 8 seconds, the session is closed. The _reprompt_ speech is optional and need to be chained with the normal speech: 
 
 
 
-
-In order to create a card programmatically in a upstream `Function node`:
+In order to create a speeck programmatically in a upstream `Function node`:
 
 ```javascript
 msg.payload = {
-  cardType: 'standard',
-  title: 'Title of the card',
-  text: 'Some descriptive text here',
-  smallImage: 'https://placeimg.com/320/240/any',
-  largeImage: 'https://placeimg.com/640/480/any'
+  speechType: 'plainText',
+  text: 'Anything to say',
+  playBehavior: 'enqueue',
+  reprompt: false
 };
 ```
 
@@ -31,7 +30,7 @@ Available parameters for the `msg.payload`
 | text | string | Text of _plainText_ speech type |
 | ssml | string | Markup of _ssml_ speech type |
 | playBehavior | string | Type of playing: _enqueue_ (add the speech to the queue), _replaceAll_ (replace all messages in queue and plays immediately), _replaceEnqueued_ (replace all messages in queue) |
-| reprompt | boolean | ?? | 
+| reprompt | boolean | Mark this speech as reprompt | 
 
 
 ![Alexa](https://img.shields.io/badge/platform-Alexa-blue.svg?colorB=23cbfd)
