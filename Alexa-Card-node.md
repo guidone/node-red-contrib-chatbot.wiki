@@ -2,8 +2,7 @@ Cards are shown in graphical enabled devices and in the timelines of Alexa app.
 
 In order to add a card to a speech output, just chain the nodes
 
-image
-
+![Example Alexa Card](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-alexa-card-png)
 
 In order to create a card programmatically in a upstream `Function node`:
 
