@@ -27,7 +27,11 @@ Available parameters for the `msg.payload`
 
 | Name | Type |Description |
 | --- | --- | --- |
-
+| speechType | string | Type of speech. One of _plainText_ or _ssml_ |
+| text | string | Text of _plainText_ speech type |
+| ssml | string | Markup of _ssml_ speech type |
+| playBehavior | string | Type of playing: _enqueue_ (add the speech to the queue), _replaceAll_ (replace all messages in queue and plays immediately), _replaceEnqueued_ (replace all messages in queue) |
+| reprompt | boolean | ?? | 
 
 
 ![Alexa](https://img.shields.io/badge/platform-Alexa-blue.svg?colorB=23cbfd)
