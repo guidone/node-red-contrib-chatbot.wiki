@@ -6,7 +6,7 @@ Be sure to select the _custom_ model and _Start from scracth_ in the following s
 
 Then you have to pickup the invocation name, it the name of your chatbot that will answer to sentences like _"Alexa, ask my-chatbot-name to ..."_.
 
-Alexa needs a callback to send the requests to: it must be a https endpoint (a self signed certificate it's not enough). For testing we'll use **ngrok** to create a https tunnel for our local **Node-RED** instance. Install it, then open a shell window and run
+**Alexa** needs a callback to send the requests to: it must be a https endpoint (a self signed certificate it's not enough). For testing we'll use **ngrok** to create a https tunnel for our local **Node-RED** instance. Install it, then open a shell window and run
 
 ```
 ngrok http 127.0.0.1:1880
