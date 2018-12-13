@@ -1,6 +1,6 @@
 Open the [Alexa Developer Console](https://developer.amazon.com/alexa/console/ask) and create a new **skill**:
 
-example-alexa-1
+![Example 1](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/Alexa-Speech-node/example-alexa-1.png)
 
 Be sure to select the _custom_ model and _Start from scracth_ in the following step.
 
@@ -25,11 +25,11 @@ http://youraddress.ngrok.io/redbot/alexa
 
 This callback should fill the field _Default region_ in the _Endpoint_ session
 
-example-alexa-2
+![Example 2](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/Alexa-Speech-node/example-alexa-2)
 
 We're ready to create the first simple flow:
 
-example-alexa-3
+![Example 3](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/Alexa-Speech-node/example-alexa-3)
 
 Note: the Alexa Receiver node configuration doesn't need any particular configuration (no tokens or secret key like other chatbots), for testing the default one is ok.
 
@@ -41,4 +41,4 @@ start my-chatbot-name
 
 you should hear the answer defined in the [[Speech node|Alexa-Speech-node]] and see in the console the [[events|Events]] of type _start_
 
-example-alexa-4
+![Example 4](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/Alexa-Speech-node/example-alexa-4)
