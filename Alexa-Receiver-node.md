@@ -23,4 +23,7 @@ The callback is
 http://youraddress.ngrok.io/redbot/alexa
 ```
 
-At this point
+This callback should fill the field _Default region_ in the _Endpoint_ session
+
+example-alexa-2
+
