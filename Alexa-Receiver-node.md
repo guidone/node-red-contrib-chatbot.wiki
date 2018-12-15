@@ -42,3 +42,6 @@ start my-chatbot-name
 you should hear the answer defined in the [[Speech node|Alexa-Speech-node]] and see in the console the [[events|Events]] of type _start_
 
 ![Example 4](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-alexa-4.png)
+
+**Important:** **Alexa** chatbots works differently compared to other chatbot APIs like **Telegram** or **Facebook**: calls are synchronous, when **Alexa** calls the **RedBot**'s endpoint it expects an immediate response. Internally **RedBot** will store the _response_ object in the **Node-RED** message and will use it in the final `Alexa Sender node`.
+For this reason the flow (nodes between the receiver to the sender nodes) cannot last more than the **Alexa** timeout (**3000 ms**).
