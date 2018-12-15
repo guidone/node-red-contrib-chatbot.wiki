@@ -72,9 +72,11 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Error handling|Error-handling]]
     * [[Edit message buttons|Edit-Message-Buttons]]
     * [[Use Universal Connector with emails|Universal-connector-email]]
-    * [[Universal Connecotr for Dialog chat platform|Universal-Connector-for-Dialog-chat-platform]]
+    * [[Universal Connector for Dialog chat platform|Universal-Connector-for-Dialog-chat-platform]]
+    * [[Multi-turn dialogs with Alexa|Multi-turn-dialogs-with-Alexa]]
 5. Advanced topics
-    * [[Events|Events]]
+    * [[Event message|Events]]
+    * [[Intent message]]
     * [[Chat context|Chat-Context]]
     * [[Anatomy of a message|Anatomy-of-a-Message]]
     * [[Best practice|Best-practice]]
