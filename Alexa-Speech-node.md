@@ -11,7 +11,7 @@ When sending a request speech to the user, the microphone stay open for 8 second
 
 ![Example Alexa Card](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-alexa-speech.png)
 
-In order to create a speeck programmatically in a upstream `Function node`:
+In order to create a speech programmatically in a upstream `Function node`:
 
 ```javascript
 msg.payload = {
