@@ -67,6 +67,14 @@ Alexa: Do you confirm the kitchen?
 User: yes
 Alexa: What color?
 User: Blue
+Alexa: Do yo confirm color blue?
+User: yes
 Alexa: Do you confirm to switch on the lights in the kitchen in color blue?
 User: yes
 ```
+
+Yes, it's overzealous, but it's to give the idea.
+At each turn and after the user answer, Alexa sends through the callback the updated intent (variable, statuses, etc) and it expects an answer: the calls to the callback are synchronous (the **Express** response object is included in the _originalMessage_) and for this reason the response flow of Node-RED cannot exceed 3000ms or the call time out.
+
+At this point the flow could delegate all the moves to **Alexa** or take control over each single step.
+
