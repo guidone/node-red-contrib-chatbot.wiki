@@ -25,7 +25,9 @@ alexa-dialog-1.png
 
 In this way, if not specified in the first sentence, **Alexa** will ask for the slot `room` (make sure to fill in the the _"Alexa speech prompts"_ field under _Slot Filling_) and after that will ask a confirmation (make sure to fill _"Alexa speech prompts"_ field under _Slot Confirmation_ and include the `{room}` slot in the string to have it automatically replaced with the chosen value).
 
-Repeat a similar configuration with the `color` slot.
+Repeat a similar configuration with the `color` slot and also turn on the intent confirmation and provide a prompt for it (that should include include the required slot of the intent)
+
+alexa-dialog-4.png
 
 The **Alexa** chatbot is different compared to other chatbot platforms, the [[Alexa Receiver node|Alexa-Receiver-node]] will only send out message of type [[intent|Intents]] which is the result of the natural language processing of the user's speech, it basically contains:
 
@@ -35,7 +37,7 @@ The **Alexa** chatbot is different compared to other chatbot platforms, the [[Al
 * the confirmation status of the whole intent (could be 'none', 'confirmed', 'denied')
 * the dialog state
 
-So basically when the user says something like "Alexa, switch on the lights", the chatbot will receive a message like
+So basically when the user says something like _"Alexa, switch on the lights"_, the chatbot will receive a message like
 
 ```
 {
@@ -54,8 +56,6 @@ So basically when the user says something like "Alexa, switch on the lights", th
   }
 }
 ```
-
-
 
 **Alexa** will send an updated intent at the end of every turn, so ideally the conversation will Alexa will be:
 
@@ -76,5 +76,17 @@ User: yes
 Yes, it's overzealous, but it's to give the idea.
 At each turn and after the user answer, Alexa sends through the callback the updated intent (variable, statuses, etc) and it expects an answer: the calls to the callback are synchronous (the **Express** response object is included in the _originalMessage_) and for this reason the response flow of Node-RED cannot exceed 3000ms or the call time out.
 
+
 At this point the flow could delegate all the moves to **Alexa** or take control over each single step.
 
+The first strategy is implemented with this flow
+
+alexa-dialog-2
+
+Description of the nodes
+
+* The first [[Rule node|Rule-node]] intercepts the event _"start"_ (which is triggered when the chatbot is launched when the user says _"launch redbot"_) and a message of type _intent_ with the name _"switch_lights"_. In the first case the flow is redirected to a welcome speech (_"Ok, started"_) in the second case goes on
+* The [[Context node|Context-node]] takes the variables of the intent (_room_ and _color_) and stores them in the chat context, they will be available in the next steps (be sure to select _"Store values from intent"_)
+* The second [[Rule node|Rule-node]] filters dialogs that are in _started_ and _progress_ state, it just skips conversation already concluded
+* The third [[Rule node|Rule-node]] checks (first output) that the dialog status is _confirmed_ (that means that also the required slots are confirmed), in this case the dialog is complete and the flow can take proper action (with the `Function node` for example) and send a confirmation speech _"Ok, lights switched on in {{room}} with color {{color}}"_
+* The second pin of third [[Rule node|Rule-node]] handles all the other case (_"If none of above applies"_), that means that the dialog is not confirmed, in this case the [[Alexa Directive node|Alexa-Directive-node]] sends the _"delegate"_ directive: that tells **Alexa** to decide the next move (ask a missing slot, ask a confirmation, etc) until the dialog is completed.
