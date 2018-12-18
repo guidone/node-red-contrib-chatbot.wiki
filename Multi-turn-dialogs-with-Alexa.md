@@ -25,7 +25,7 @@ Then, to make the example more complex will make both slots required and to be c
 
 In this way, if not specified in the first sentence, **Alexa** will ask for the slot `room` (make sure to fill in the the _"Alexa speech prompts"_ field under _Slot Filling_) and after that will ask a confirmation (make sure to fill _"Alexa speech prompts"_ field under _Slot Confirmation_ and include the `{room}` slot in the string to have it automatically replaced with the chosen value).
 
-Repeat a similar configuration with the `color` slot and also turn on the intent confirmation and provide a prompt for it (that should include include the required slot of the intent)
+Repeat a similar configuration with the `color` slot, also turn on the intent confirmation and provide a prompt for it (that should include include the slot placeholders to make the sentence more meaningful)
 
 ![Intent Confirmation](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/alexa-dialog-4.png)
 
@@ -73,23 +73,22 @@ Alexa: Do you confirm to switch on the lights in the kitchen in color blue?
 User: yes
 ```
 
-Yes, it's overzealous, but it's to give the idea.
-At each turn and after the user answer, Alexa sends through the callback the updated intent (variable, statuses, etc) and it expects an answer: the calls to the callback are synchronous (the **Express** response object is included in the _originalMessage_) and for this reason the response flow of Node-RED cannot exceed 3000ms or the call time out.
+Yes, it's overzealous, but it's just to give the idea of all the capabilities.
+At each turn and after the user answer, **Alexa** sends through the callback the updated intent (variable, statuses, etc) and it expects an answer: the calls to the callback are synchronous (the **Express** response object is included in the _originalMessage_) and for this reason the response flow of **Node-RED** cannot exceed 3000ms or the callback will time out.
 
+The **RedBot** flow can be implemented in order to delegate all the moves to **Alexa** or take control over each single step.
 
-At this point the flow could delegate all the moves to **Alexa** or take control over each single step.
-
-The first strategy is implemented with this flow
+The **first strategy** is implemented in this way
 
 ![Delegate strategy](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/alexa-dialog-2.png)
 
 Description of the nodes
 
-* The first [[Rule node|Rule-node]] intercepts the event _"start"_ (which is triggered when the chatbot is launched when the user says _"launch redbot"_) and a message of type _intent_ with the name _"switch_lights"_. In the first case the flow is redirected to a welcome speech (_"Ok, started"_) in the second case goes on
+* The first [[Rules node|Rules-node]] intercepts the event _"start"_ (which is triggered when the chatbot is launched when the user says _"launch redbot"_) and a message of type _intent_ with the name _"switch_lights"_. In the first case the flow is redirected to a welcome speech (_"Ok, started"_) in the second case goes on
 * The [[Context node|Context-node]] takes the variables of the intent (_room_ and _color_) and stores them in the chat context, they will be available in the next steps (be sure to select _"Store values from intent"_)
-* The second [[Rule node|Rule-node]] filters dialogs that are in _started_ and _progress_ state, it just skips conversation already concluded
-* The third [[Rule node|Rule-node]] checks (first output) that the dialog status is _confirmed_ (that means that also the required slots are confirmed), in this case the dialog is complete and the flow can take proper action (with the `Function node` for example) and send a confirmation speech _"Ok, lights switched on in {{room}} with color {{color}}"_
-* The second pin of third [[Rule node|Rule-node]] handles all the other case (_"If none of above applies"_), that means that the dialog is not confirmed, in this case the [[Alexa Directive node|Alexa-Directive-node]] sends the _"delegate"_ directive: that tells **Alexa** to decide the next move (ask a missing slot, ask a confirmation, etc) until the dialog is completed.
+* The second [[Rules node|Rules-node]] filters dialogs that are in _started_ and _progress_ state, it just skips conversation already concluded
+* The third [[Rules node|Rules-node]] checks (first output) that the dialog status is _confirmed_ (that means that also the required slots are confirmed), in this case the dialog is complete and the flow can take proper action (with the `Function node` for example) and send a confirmation speech _"Ok, lights switched on in {{room}} with color {{color}}"_
+* The second pin of third [[Rules node|Rules-node]] handles all the other case (_"If none of above applies"_), that means that the dialog is not confirmed, in this case the [[Alexa Directive node|Alexa-Directive-node]] sends the _"delegate"_ directive: that tells **Alexa** to decide the next move (ask a missing slot, ask a confirmation, etc) until the dialog is completed.
 
 If everything is correct the results in the test console should be
 
