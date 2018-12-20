@@ -107,3 +107,5 @@ The first part of the flow is the same while the final [[Rules node|Rules-node]]
 5. If the intent confirmation status is _confirmed_ the dialog is complete and the flow can take the proper action it was designed for
 
 ![The Rule node](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/alexa-dialog-6.png)
+
+Check the [Alexa Sandbox](https://github.com/guidone/redbot-alexa-sandbox)
