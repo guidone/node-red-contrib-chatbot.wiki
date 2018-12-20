@@ -93,3 +93,15 @@ Description of the nodes
 If everything is correct the results in the test console should be
 
 ![Test Console](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/alexa-dialog-3.gif)
+
+If we need an implementation that takes control of every turn, the flow is a little bit more complex:
+
+![Take over each steps](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/alexa-dialog-5.png)
+
+The first part of the flow is the same while the final [[Rules node|Rules-node]] does a bunch of additional checks
+
+1. If the variable _room_ is not defined, then instruct **Alexa** to ask the user for slot _room_ by sending the directive _Dialog.ElicitSlot_ (note the chained [[Alexa Speech node|Alexa-Speech-node]] with the context of the request
+2. If the variable _room_ is defined but the confirmation status is _denied_ or _none_ then instruct **Alexa** to ask for confirmation by sending the directive _Dialog.ConfirmSlot_ (the chained [[Alexa Speech node|Alexa-Speech-node]] may include some chat context variable in order to make the message more contextual)
+3. Repeat the above steps for the variable _color_
+4. If the intent confirmation status is _none_ then instruct **Alexa** to ask the user to confirm the intent with the directive _Dialog.ConfirmIntent_
+5. If the intent confirmation status is _confirmed_ the dialog is complete and the flow can take the proper action it was designed for
