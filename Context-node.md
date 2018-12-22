@@ -2,8 +2,12 @@ Get, set or delete an element in the chat context.
 
 The chat context is a volatile namespace for variables related to the current chat user, some variables are predefined (like _firstName_, _lastName_, _topic_, _chatId_, etc).
   
-Tipically this node is used to manually set the _topic_ of the user before or after entering a `RiveScript node` or to store the extracted variables of an [[intent message|Intent message]].
+Typically this node is used to manually set the _topic_ of the user before or after entering a `RiveScript node` or to store the extracted variables of an [[intent message|Intent message]].
 
+For example, nodes like [[Dialogflow|Dialogflow-node]] can extract the _intent_ from a sentences along with some variables (numbers, dates, etc). Chaining a `Context node` stores these vars in the chat context
+
+![Store Intent vars](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/context-example-1.png)
+ 
 Available parameters for the `msg.payload`
 
 | Name | Type |Description |
