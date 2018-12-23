@@ -102,6 +102,7 @@ These are the method available to add middlewares and extend the chat platform:
 | node.chat.in(func) | The middleware will be execute for inbound, after all middlewares registered with `.use()` |
 | node.chat.out(func) | The middleware will be execute for all outbounds messages, after all middlewares registered with `.use()` |
 | node.chat.out(myType, func) | The middleware will be execute for outbound messages of type _myType_, after all middlewares registered with `.use()` and `.out()` without a type |
+| node.chat.registerEvent(name[, label]) | Register the an event in order to be available in the drop-down of the `Rules node` |
 | node.chat.registerMessageType(type[, label]) | Register the a message type in order to be available in the drop-down of the `Rules node` |
 | node.chat.registerPlatform(name[, label]) | Register a messaging platform, use the `Support Table node` to show platforms/available message types |
 | node.chat.onChatId(func) | Callback to extract the _chatId_ in a `Universal Connector node`. The passed function takes the incoming payload as a paramenter and should return a string (a unique identifier of the conversation) |
@@ -111,7 +112,4 @@ These are the method available to add middlewares and extend the chat platform:
 | node.chat.onStart(func) | Callback when the node is initialized, must return a promise. |
 | node.chat.onStop(func) | Callback when **Node-RED** is shut down, must return a promise |
  
-![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
-![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
-![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
-![Viber](https://img.shields.io/badge/platform-Viber-8079d0.svg)
+This node is available for all platforms
