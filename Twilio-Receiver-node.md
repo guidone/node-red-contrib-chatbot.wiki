@@ -31,4 +31,10 @@ To verify that everything is working fine, try a simple flow to send out an SMS
 
 ![Associate number](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-twilio-5.png)
 
-In the [Conversation node](https://github.com/guidone/node-red-contrib-chatbot/wiki/Conversation-node) set the _chatId_ with the recipient's phone number (complete with the international prefix). Be sure that the international prefix of recipient phone number is included in the [Geographic Permissions](https://www.twilio.com/console/sms/settings/geo-permissions).
+In the [Conversation node](https://github.com/guidone/node-red-contrib-chatbot/wiki/Conversation-node) set the _chatId_ with the recipient's phone number (complete with the international prefix). 
+
+* Be sure that the international prefix of recipient phone number is included in the [Geographic Permissions](https://www.twilio.com/console/sms/settings/geo-permissions).
+
+* Two way communications with SMS is possible if the bought number is local to the recipient number (i.e. you need to buy an Italian number to be able to answer chat with an Italian number) otherwise the message will have the recipient _"InfoSMS"_
+
+* You will need to upgrade your account to avoid the message _"Sent from your Twilio trial account"_
