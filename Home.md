@@ -93,6 +93,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [Chat Mediator Bot](https://github.com/joelpurra/conversation-augmentation-chat-mediator-bot): Reduce anger and improve two-way human-to-human conversations with the help of a mediating/moderating chatbot. This particular bot blocks angry messages which have a bad sentiment score from being delivered to the other chat participant
 7. [[Changelog|Changelog]]
 8. [[Test projects|Test-projects]]
+    * [Amazon Alexa Sandbox](https://github.com/guidone/redbot-alexa-sandbox)    
+    * [Discord Sandbox](https://github.com/guidone/redbot-discord-sandbox)
     * [Facebook Messenger Sandbox](https://github.com/guidone/redbot-facebook-sandbox)
-    * [Amazon Alexa Sandbox](https://github.com/guidone/redbot-alexa-sandbox)
 9. [[Roadmap|Roadmap]]
