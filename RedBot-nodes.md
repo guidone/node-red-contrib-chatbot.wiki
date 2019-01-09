@@ -45,41 +45,41 @@
 
 ### Platform Availability
 
-|                  | Telegram | Facebook | Smooch | Slack | Viber |
-|------------------|----------|----------|--------|-------|-------|
-| Analytics        |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| Audio            |     ✓    |     ✓    |    ✓   |   ✓   |       |
-| Authorized       |     ✓    |     ✓    |        |   ✓   |   ✓   |
-| Broadcast        |          |     ✓    |        |       |       |
-| Buttons          |     ✓    |     ✓    |    ✓   |       |   ✓   |
-| Command          |     ✓    |     ✓    |    ✓   |       |   ✓   |
-| Context          |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| Conversation     |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| Debug            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| Dialog           |          |          |        |   ✓   |       |
-| Dialogflow.com   |    ✓     |     ✓    |   ✓    |   ✓   |   ✓   |
-| Document         |     ✓    |     ✓    |        |       |   ✓   |
-| Extend           |     ✓    |     ✓    |        |   ✓   |   ✓   |
-| Generic Template |          |     ✓    |        |   ✓   |       |
-| Image            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| Inline Query     |     ✓    |          |        |       |       |
-| Invoice          |     ✓    |          |        |       |       |
-| Invoice Shipping |     ✓    |          |        |       |       |
-| Keyboard         |     ✓    |          |        |       |       |
-| Language         |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| Listen           |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| Log              |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| Message          |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| Messenger Menu   |          |     ✓    |        |       |       |
-| Parse            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| QR Code          |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| Quick Replies    |          |     ✓    |        |       |       |
-| Recast.ai        |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| Request          |     ✓    |     ✓    |        |       |       |
-| Rules            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| RiveScript       |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| Topic            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| Transport        |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |
-| Waiting          |     ✓    |     ✓    |        |   ✓   |       |
-| Voice            |     ✓    |     ✓    |        |   ✓   |       |
-| Video            |     ✓    |     ✓    |        |   ✓   |   ✓   |
+|                  | Telegram | Facebook | Smooch | Slack | Viber | Twilio | Discord | Alexa |
+|------------------|----------|----------|--------|-------|-------|--------|---------|-------|
+| Analytics        |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Audio            |     ✓    |     ✓    |    ✓   |   ✓   |       |        |         |       |
+| Authorized       |     ✓    |     ✓    |        |   ✓   |   ✓   |        |         |       |
+| Broadcast        |          |     ✓    |        |       |       |        |         |       |
+| Buttons          |     ✓    |     ✓    |    ✓   |       |   ✓   |        |         |       |
+| Command          |     ✓    |     ✓    |    ✓   |       |   ✓   |        |         |       |
+| Context          |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Conversation     |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Debug            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Dialog           |          |          |        |   ✓   |       |        |         |       |
+| Dialogflow.com   |    ✓     |     ✓    |   ✓    |   ✓   |   ✓   |        |         |       |
+| Document         |     ✓    |     ✓    |        |       |   ✓   |        |         |       |
+| Extend           |     ✓    |     ✓    |        |   ✓   |   ✓   |        |         |       |
+| Generic Template |          |     ✓    |        |   ✓   |       |        |         |       |
+| Image            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Inline Query     |     ✓    |          |        |       |       |        |         |       |
+| Invoice          |     ✓    |          |        |       |       |        |         |       |
+| Invoice Shipping |     ✓    |          |        |       |       |        |         |       |
+| Keyboard         |     ✓    |          |        |       |       |        |         |       |
+| Language         |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Listen           |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Log              |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Message          |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Messenger Menu   |          |     ✓    |        |       |       |        |         |       |
+| Parse            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| QR Code          |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Quick Replies    |          |     ✓    |        |       |       |        |         |       |
+| Recast.ai        |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Request          |     ✓    |     ✓    |        |       |       |        |         |       |
+| Rules            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| RiveScript       |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Topic            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Transport        |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Waiting          |     ✓    |     ✓    |        |   ✓   |       |        |         |       |
+| Voice            |     ✓    |     ✓    |        |   ✓   |       |        |         |       |
+| Video            |     ✓    |     ✓    |        |   ✓   |   ✓   |        |         |       |
