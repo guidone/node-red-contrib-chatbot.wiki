@@ -10,6 +10,8 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
 
 1. [[RedBot nodes|RedBot-nodes]]
     * [[Alexa Card Node|Alexa-Card-node]]
+    * [[Alexa Directive node|Alexa-Directive-node]]
+    * [[Alexa Speech Node|Alexa-Speech-node]]
     * [[Analytics Node|Analytics-node]]
     * [[Audio Node|Audio-node]]
     * [[Authorized Node|Authorized-node]]
