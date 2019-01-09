@@ -47,39 +47,41 @@
 
 |                  | Telegram | Facebook | Smooch | Slack | Viber | Twilio | Discord | Alexa |
 |------------------|----------|----------|--------|-------|-------|--------|---------|-------|
-| Analytics        |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Alexa Card       |          |          |        |       |       |        |         |   ✓   |
+| Alexa Directive  |          |          |        |       |       |        |         |   ✓   |      
+| Alexa Speech     |          |          |        |       |       |        |         |   ✓   |
+| Analytics        |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |   ✓   |
 | Audio            |     ✓    |     ✓    |    ✓   |   ✓   |       |        |         |       |
-| Authorized       |     ✓    |     ✓    |        |   ✓   |   ✓   |        |         |       |
+| Authorized       |     ✓    |     ✓    |        |   ✓   |   ✓   |        |         |   ✓   |
 | Broadcast        |          |     ✓    |        |       |       |        |         |       |
-| Buttons          |     ✓    |     ✓    |    ✓   |       |   ✓   |        |         |       |
+| Buttons          |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
 | Command          |     ✓    |     ✓    |    ✓   |       |   ✓   |        |         |       |
 | Context          |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
-| Conversation     |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
-| Debug            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Conversation     |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |   ✓    |    ✓    |   ✓   |
+| Debug            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |   ✓    |    ✓    |   ✓   |
 | Dialog           |          |          |        |   ✓   |       |        |         |       |
-| Dialogflow.com   |    ✓     |     ✓    |   ✓    |   ✓   |   ✓   |        |         |       |
+| Dialogflow.com   |    ✓     |     ✓    |    ✓   |   ✓   |   ✓   |   ✓    |    ✓    |       |
 | Document         |     ✓    |     ✓    |        |       |   ✓   |        |         |       |
-| Extend           |     ✓    |     ✓    |        |   ✓   |   ✓   |        |         |       |
+| Extend           |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |   ✓    |    ✓    |   ✓   |
 | Generic Template |          |     ✓    |        |   ✓   |       |        |         |       |
-| Image            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Image            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |    ✓    |       |
 | Inline Query     |     ✓    |          |        |       |       |        |         |       |
 | Invoice          |     ✓    |          |        |       |       |        |         |       |
 | Invoice Shipping |     ✓    |          |        |       |       |        |         |       |
 | Keyboard         |     ✓    |          |        |       |       |        |         |       |
-| Language         |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
-| Listen           |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
-| Log              |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
-| Message          |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Language         |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |   ✓    |    ✓    |       |
+| Listen           |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |   ✓    |    ✓    |       |
+| Log              |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |   ✓    |    ✓    |   ✓   |
+| Message          |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |   ✓    |    ✓    |   ✓   |
 | Messenger Menu   |          |     ✓    |        |       |       |        |         |       |
-| Parse            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
-| QR Code          |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Parse            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |   ✓    |    ✓    |   ✓   |
+| QR Code          |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |   ✓    |    ✓    |       |
 | Quick Replies    |          |     ✓    |        |       |       |        |         |       |
-| Recast.ai        |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Recast.ai        |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |   ✓    |    ✓    |       |
 | Request          |     ✓    |     ✓    |        |       |       |        |         |       |
-| Rules            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
-| RiveScript       |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
-| Topic            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
-| Transport        |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |        |         |       |
+| Rules            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |   ✓    |    ✓    |   ✓   |
+| RiveScript       |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |   ✓    |    ✓    |       |
+| Topic            |     ✓    |     ✓    |    ✓   |   ✓   |   ✓   |   ✓    |    ✓    |       |
 | Waiting          |     ✓    |     ✓    |        |   ✓   |       |        |         |       |
-| Voice            |     ✓    |     ✓    |        |   ✓   |       |        |         |       |
+| Voice            |     ✓    |     ✓    |        |   ✓   |   ✓   |        |         |       |
 | Video            |     ✓    |     ✓    |        |   ✓   |   ✓   |        |         |       |
