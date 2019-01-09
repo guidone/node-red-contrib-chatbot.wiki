@@ -9,6 +9,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
 > Node-RED is a tool for wiring together hardware devices, APIs and online services in new and interesting ways.
 
 1. [[RedBot nodes|RedBot-nodes]]
+    * [[Alexa Card Node|Alexa-Card-node]]
     * [[Analytics Node|Analytics-node]]
     * [[Audio Node|Audio-node]]
     * [[Authorized Node|Authorized-node]]
