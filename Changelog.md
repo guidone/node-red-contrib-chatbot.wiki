@@ -1,4 +1,4 @@
-* **0.16.4** - Support for **Discord**
+* **0.16.5** - Support for **Discord**
 * **0.16.3** - Fixed un-needed token in Alexa 
 * **0.16.2** - Added Slack extensions (username, icon_emoji) 
 * **0.16.1** - Fixed "+" for Twilio numbers
