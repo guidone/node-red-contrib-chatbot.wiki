@@ -1,3 +1,4 @@
+* **0.16.6** - Added OAuth token to Slack config (dowload private files) 
 * **0.16.5** - Fix on **Twilio** connector to support **Whatsapp**
 * **0.16.4** - Support for **Discord**
 * **0.16.3** - Fixed un-needed token in Alexa 
