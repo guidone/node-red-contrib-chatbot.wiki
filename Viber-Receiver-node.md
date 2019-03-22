@@ -15,7 +15,7 @@ Grab the https address you, something like https://123123.ngrok.io, this is the 
 The callback is
 
 ```
-http://youraddress.ngrok.io/redbot/viber
+https://youraddress.ngrok.io/redbot/viber
 ```
 
 A Viber bot needs at least the access token and a working web hook in order to work. Note that unless other platforms that requires a callback (like **Slack** or **Facebook Messenger**), the web hook is required in the **RedBot** configuration (in **Node-RED**) and not in the Viber backend.
