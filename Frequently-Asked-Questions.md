@@ -11,3 +11,9 @@ A very common mistake is, for example, trying to manipulate the chat context in 
 Some nodes (like dialogs and inline buttons) requires a Slack app to work properly, be sure to follow [[this tutorial|Slack-Receiver-node]] to create the Slack bot.
 
 ### Using Debug node or console.log in Discord breaks everything
+**DiscordJS** api is object oriented, everything is a class, when the code receives a message it gets a class and in order to answer to the message must be used a method of this class.
+So this message class has to be carried around inside the node-red messsages (the first node receives and store in the node-red message, the last node sends the reply).
+Problem is that doing a console.log of this class breaks, it's not serializable into string, most likely there are some circular references in this object and it breaks.
+
+### I get a req.body is undefined in system console
+Check if the Express instance running Node-RED has the body parser middleware.
