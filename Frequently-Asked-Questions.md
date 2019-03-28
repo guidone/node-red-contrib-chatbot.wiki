@@ -9,3 +9,5 @@ A very common mistake is, for example, trying to manipulate the chat context in 
 
 ### I got "Darn – that didn’t work. Only Slack Apps can add interactive elements to messages." with Slack
 Some nodes (like dialogs and inline buttons) requires a Slack app to work properly, be sure to follow [[this tutorial|Slack-Receiver-node]] to create the Slack bot.
+
+### Using Debug node or console.log in Discord breaks everything
