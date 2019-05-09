@@ -1,4 +1,4 @@
-* **0.16.7** - Addedd web hook support for **Telegram**
+* **0.16.8** - Addedd web hook support for **Telegram**
 * **0.16.6** - Added OAuth token to Slack config (dowload private files) 
 * **0.16.5** - Fix on **Twilio** connector to support **Whatsapp**
 * **0.16.4** - Support for **Discord**
