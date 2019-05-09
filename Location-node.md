@@ -16,6 +16,9 @@ Available parameters for the `msg.payload`
 | longitude | float | The position longitude  |
 | place | string | The position description  |
 
+Platform exceptions
+- **Telegram** only supports live location when using the *webHook* connection mode and not *polling*
+
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
 ![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
