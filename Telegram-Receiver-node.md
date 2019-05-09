@@ -9,4 +9,11 @@ Then open your Node-RED and add a Telegram Receiver, in the configuration panel,
 
 ![Paste Telegram token](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/telegram-token-2.png)
 
+`Telegram Receiver` also support the connection with web hook, the URL must be secure (https) and should hit the `/redbot/telegram` endpoint of the **Node-RED** instance, for example
+
+```
+https://a.secure.url.com/redbot/telegram
+``` 
+Use **ngrok** to test the webhook locally during development.
+
 `Telegram Receiver` and `Telegram Sender` have a double bot configuration for _development_ and _production_. By default is used the _development_ configuration. To use _production_ configuration, edit **Node-RED** settings file (_settings.js_) and set the _environment_ global variable to _"production"_. See [[here|Deploying-RedBot]] for more details.
