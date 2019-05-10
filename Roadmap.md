@@ -1,7 +1,4 @@
-- `IN DEV` Broadcast Facebook API
-- Alexa support
 - Facebook Handover protocol
-- WhatsUp support through Twilio
 - _app mention_ to [Slack](https://api.slack.com/events/app_mention) 
 - Facebook Messenger payments
 - Support for the new persistent storage of Node-RED
