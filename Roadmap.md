@@ -1,7 +1,9 @@
+- `DEV` Support for multi channel
+- `DEV` Support for the new persistent storage of Node-RED
+- `DEV` Whitelabel
 - Facebook Handover protocol
 - _app mention_ to [Slack](https://api.slack.com/events/app_mention) 
 - Facebook Messenger payments
-- Support for the new persistent storage of Node-RED
 - Multi language `Text node`
 - Facebook Messenger NLP
 - Facebook Messenger media template
