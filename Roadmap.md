@@ -12,7 +12,5 @@
 - Combo item for Slack
 - Calendar node
 - Super Script support
-- WebHook support for Telegram
-- Stride support
 
 Suggest the next **RedBot** feature in the [Slack workspace](https://join.slack.com/t/red-bot/shared_invite/enQtMzEyMjM5NDUwNTAwLWZiMWU2OWIzYzBlOGRlZjcwNjFhODcxMTQzMDY4YzVmNjQ1NTdmOWQwOTNkNzk1OWYxYzRlZDgxMTUyMDZiMGQ)
