@@ -1,3 +1,4 @@
+* **0.16.10** - Improved parsing of plain file context store 
 * **0.16.9** - Improved console log with validation of Telegram invoice and error in file chat context 
 * **0.16.8** - Addedd web hook support for **Telegram**
 * **0.16.6** - Added OAuth token to Slack config (dowload private files) 
