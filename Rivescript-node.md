@@ -34,7 +34,10 @@ In this case the trigger _"*"_ will be executed only if the topic is _name_ok_
 
 Read a **RiveScript** tutorial [tutorial here](https://www.rivescript.com/docs/tutorial)
 
-![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
-![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
-![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
-![Smooch](https://img.shields.io/badge/platform-Smooch-orange.svg)
+Available parameters for the `msg.payload`
+
+| Name | Type |Description |
+| --- | --- | --- |
+| script | string | The Rivescript script |
+| scriptFile | string | Absolute path of Rivescript file  |
+| debug | boolean | Show debug information  |
