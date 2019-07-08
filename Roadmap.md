@@ -1,6 +1,7 @@
 - `DEV` Support for multi channel
 - `DEV` Support for the new persistent storage of Node-RED
 - `DEV` Whitelabel
+- Telegram [animation node](cd /web/gild-sso; bin/webpack-dev-server )
 - Facebook Handover protocol
 - _app mention_ to [Slack](https://api.slack.com/events/app_mention) 
 - Facebook Messenger payments
