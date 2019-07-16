@@ -54,7 +54,6 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Alexa|Alexa-Receiver-node]]
     * [[Facebook|Facebook-Receiver-node]]
     * [[Slack|Slack-Receiver-node]]
-    * [[Smooch|Smooch-Receiver-node]]
     * [[Telegram|Telegram-Receiver-node]]
     * [[Twilio|Twilio-Receiver-node]]
     * [[Universal Connector|Universal-Connector-node]]
