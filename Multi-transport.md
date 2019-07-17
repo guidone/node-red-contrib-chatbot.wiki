@@ -22,4 +22,7 @@ node.chat.onGetChatIdFromUserId(function(userId, transport) {
 ```
 
 The resolver could be anything and it's asynchronous: a call to a MongoDB instance or an HTTP call.
+In the example above it must exist a row in the database with the tuple userId/transport/chatId, if the chatId is null or the resolver returns an error, the Sender throws an error.
+
+
   
