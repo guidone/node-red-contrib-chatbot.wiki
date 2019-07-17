@@ -1,0 +1,1 @@
+Multi transport is the feature of RedBot to handle the communication with the same user using different transports
