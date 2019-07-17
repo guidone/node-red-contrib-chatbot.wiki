@@ -4,7 +4,7 @@ A possible scenario is, for example, an alert service that try send a message to
 
 In **RedBot** the chatId is the universal identifier for a user using a specific trasport. For example the chatId of the Twilio tranport is the user's phone number while in Telegram is a numerical ID assigned by the Telegram's server.
 The userId is the unique identifier of the user in RedBot and it's related to the chatId in a one-to-many relation: a user can have one or more chatId (a different one for each transport).
-´´´
+
 The multi transport featura is optional, it's possible to use **RedBot** without having to deal with the concept of userId. In order to enable this feature a **resolver** must be defined in the [[Extend node|Extend-node]] which is basically a piece of code that answer the question "which is that chatId for a trasport of a defined user?".
 
 Once enabled the multi-transport feature, it will possible
@@ -14,12 +14,12 @@ Once enabled the multi-transport feature, it will possible
 
 The resolver is basically an asynchronous function that takes two parameters (the userId and the tranport) and returns a chatId
 
-´´´javascript
+```javascript
 node.chat.onGetChatIdFromUserId(function(userId, transport) {
   return MyDatabaseConnector.Users.findWhere({ userId, transport })
     .then(result => result.chatId);
 });
-´´´
+```
 
 The resolver could be anything and it's asynchronous: a call to a MongoDB instance or an HTTP call.
   
