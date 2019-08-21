@@ -30,8 +30,10 @@ The _from_ key is a good candidate for the _chatId_ while the content of the mes
 the code in the `Extend node` to handle this
 
 ```javascript
-node.chat.onChatId(payload => payload.sms.from);
-node.chat.onMessageId(payload => payload.sms.id);
+// initial stage of the process, here the message is still not enriched with all the helpers and
+// variables of a RedBot message like .api(), .chat(), chatId, etc
+node.chat.onChatId(message => message.sms.from);
+node.chat.onMessageId(message => message.sms.id);
 node.chat.in(message => {
   return new Promise((resolve, reject) => {
     // check that the incoming payload is an actual "text" message
@@ -71,6 +73,26 @@ node.chat.in(message => {
 
 Note that a middleware should always return a _Promise_ that returns the received message (passed as parameter of the middleware) and that will be injected in the flow (a warning on the console will log any middleware not returning a Promise).
 
-If none of the middlewares in the inbound chain is able to infer a message type and fill in the type and content of the neutral message, then the message is discarded (enable the _debug_ option in the receiver configuration to log the discarded messages in the system console).
+If none of the middlewares in the inbound chain is able to infer a message type and fill in the _type_ and _content_ of the neutral message, then the message is discarded (enable the _debug_ option in the receiver configuration to log the discarded messages in the system console).
+
+The `Universal sender node` has always an output pin used for following up the conversation or to chain multiple messages to be sent in a specific order.
+In the example above the code to send a SMS message to a custom API
+
+```javascript
+// this middleware handles the message of type 'message'
+node.chat.out('message', message => {
+  return request('https://my.api/send', data: { 
+    text: message.payload.content,
+    to: message.payload.chatId
+  }).then(response => {
+    message.status = response.statusCode;
+    // this make the chain of promises returns the message object enriched with the status code
+    // returned by API to be used by a downstream node
+    return message;
+  });
+});
+```
+
+
 
 For a list of all methods available in the _msg.chat_ object see the [[Extend node|Extend-node]].
