@@ -92,7 +92,11 @@ node.chat.out('message', message => {
   });
 });
 ```
+Like all other sender nodes there are two options:
 
-
+- **Track** option: allows to track a conversation from the user: the answer of the user to a message sent with a sender with the track option will appear in the output pin in order to follow up the conversation (basically the message is teleported here).
+_Pay attention to this option while debugging the Universal connector and the Extend node, it will result in a alternate and strange results on the output pin_
+- **Pass through** option: it will forward the **RedBot message** to the output pin. The Red message is the object that passes through the RedBot's nodes, it contains helpers and data like _originalMessage_, _.api()_, _.chat()_. The main purpose of this is to send multiple messages to the user in a specific order.
+If the **Pass through** option is not checked the output pin is still present and it's used to forward the final result of the chain of promises of an output middleware (stripped out of all helpers and data like _originalMessage_, _.api()_, _.chat()_). In the example above it's used to forward to a downstream node the result of the call to an external custom API.
 
 For a list of all methods available in the _msg.chat_ object see the [[Extend node|Extend-node]].
