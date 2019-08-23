@@ -1,3 +1,4 @@
+* **0.16.12** - Improved behaviour of output pin of Universal Connector 
 * **0.16.11** - Upgraded to Rivescript 2.0, script can be an external file 
 * **0.16.10** - Improved parsing of plain file context store 
 * **0.16.9** - Improved console log with validation of Telegram invoice and error in file chat context 
