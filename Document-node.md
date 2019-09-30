@@ -17,7 +17,7 @@ msg.payload.filename = 'my-file-name.pdf';
 return msg;
 ```
 
-In case the upstream node pass thru a `Buffer`, the node tries to extract a proper file name (visible to user in the chat client) using the payload of the upstream `File node` or the name of the node. 
+In case the upstream node pass through a `Buffer`, the node tries to extract a proper file name (visible to user in the chat client) using the payload of the upstream `File node` or the name of the node itself. 
 
 Available parameters for the `msg.payload`
 
