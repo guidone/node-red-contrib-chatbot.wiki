@@ -1,6 +1,7 @@
 The `Audio node` sends an audio to the chatbot from a local file or from a URL or from a Buffer passed by an upstream node (the simplest way to use it to chain with to `File node` or a `Http node`).
 
-To programmatically send an audio, in the upstream <code>Function node</code>
+To programmatically send an audio with a <code>Function node</code>
+
 ```javascript
 msg.payload.document = '/my-file.mp3';
 return msg;
