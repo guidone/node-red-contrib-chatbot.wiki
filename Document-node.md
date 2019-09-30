@@ -1,8 +1,6 @@
-This node sends a document to the chatbot and automatically zip it if the used platform doesn't support the file format.
+The `Document node` sends a document to the chatbot from a local file or from a URL or from a Buffer passed by an upstream node (the simplest way to use it to chain with to `File node` or a `Http node`).
 
-The `Document node` can send a file from the local filesystem or downloading the file from a URL or from a Buffer passed by the upstream node (for example a `File node`).
-
-Some file types are not supported by a specific platform, for example *Telegram* only supports *.zip*, *.pdf*, *.gif*. If a file not supported is automatically zipped.
+Some file types are not supported by a specific platform, for example *Telegram* only supports *.zip*, *.pdf*, *.gif*. If a file not supported is automatically compressed and converted in a ZIP file.
 
 To programmatically send a document, in the upstream <code>Function node</code>
 ```javascript
