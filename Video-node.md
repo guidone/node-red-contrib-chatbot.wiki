@@ -1,4 +1,4 @@
-The `Video node` sends a video to the chatbot from a local file or from a URL or from a Buffer from an upstream node (the simplest way to use it to chain with to `File node` or a `Http node`).
+The `Video node` sends a video to the chatbot from a local file or from a URL or from a Buffer passed by an upstream node (the simplest way to use it to chain with to `File node` or a `Http node`).
 
 Some file types are not supported by a specific platform, for example *Telegram* and *Facebook Messenger* only supports _.mp4_. Different video format che be sent with the `Document node`.
 
