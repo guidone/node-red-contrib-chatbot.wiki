@@ -16,7 +16,7 @@ Available parameters for the `msg.payload`
 
 | Name | Type |Description |
 | --- | --- | --- |
-| image | string or buffer | The image string could be a path for a local file or a URL |
+| image | string or buffer | The image string could be a path for a local file or a URL (context variables can be used) |
 | caption | string | Caption of the image. Only for Telegram, Slack and Viber |
 
 An example of fetching an image with a `Http node`
