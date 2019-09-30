@@ -1,6 +1,7 @@
 The `Image node` sends an image to the chatbot from a local file or from a URL or from a Buffer passed by an upstream node (the simplest way to use it to chain with to `File node` or a `Http node`).
 
-To use this node programmatically, just connect the input to the output of a `File node` (select _binary buffer_ in the _return_ drop down) or send the file name or URL from a upstream `Function node`
+To programmatically send an audio with a <code>Function node</code>
+
 ```
 msg.payload = '/my_dir/my_image.png'
 ```
@@ -22,6 +23,8 @@ Available parameters for the `msg.payload`
 An example of fetching an image with a `Http node`
 
 ![Image node](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-image.png)
+
+Pay attention to select to select _binary buffer_ in the _return_ drop down of the `File node`.
 
 **Viber** only accepts _.jpg_ images less than 1 Mb.
 
