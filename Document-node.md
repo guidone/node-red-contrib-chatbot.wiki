@@ -5,16 +5,26 @@ The `Document node` can send a file from the local filesystem or downloading the
 Some file types are not supported by a specific platform, for example *Telegram* only supports *.zip*, *.pdf*, *.gif*. If a file not supported is automatically zipped.
 
 To programmatically send a document, in the upstream <code>Function node</code>
+```javascript
+msg.payload.document = '/my-file.pdf';
+return msg;
 ```
+Or using a `Buffer`:
+
+```javascript
 msg.payload.document = new Buffer(<my-buffer>);
 msg.payload.filename = 'my-file-name.pdf';
 return msg;
 ```
-`.file` is a `Buffer` type. To pass the path of a local file from the upstream node
-```
-msg.filename = '/my/local/file.pdf';
-return msg;
-```
+
+In case the upstream node pass thru a `Buffer`, the node tries to extract a proper file name (visible to user in the chat client) using the payload of the upstream `File node` or the name of the node. 
+
+Available parameters for the `msg.payload`
+
+| Name | Type |Description |
+| --- | --- | --- |
+| document | string or buffer | The document string could be a path for a local file or a URL (context variables can be used) |
+| caption | string | Caption of the document. Only for Telegram, Slack and Viber |
 
 
 
