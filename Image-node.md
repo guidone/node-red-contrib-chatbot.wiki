@@ -1,4 +1,4 @@
-The `Image node` sends an image to the chatbot from a local file, URL or Buffer.
+The `Image node` sends an image to the chatbot from a local file or from a URL or from a Buffer passed by an upstream node (the simplest way to use it to chain with to `File node` or a `Http node`).
 
 To use this node programmatically, just connect the input to the output of a `File node` (select _binary buffer_ in the _return_ drop down) or send the file name or URL from a upstream `Function node`
 ```
