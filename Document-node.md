@@ -1,13 +1,12 @@
-Send a document, automatically zip it if the used platform doesn't support the file format [Telegram, Facebook].
+This node sends a document to the chatbot and automatically zip it if the used platform doesn't support the file format.
 
-The `Document node` can send a file from the local filesystem or from a Buffer payload from the upstream node or
-from a `File node`.
+The `Document node` can send a file from the local filesystem or downloading the file from a URL or from a Buffer passed by the upstream node (for example a `File node`).
 
-Some file types are not supported by a specific platform, for example *Telegram* only supports *.zip*, *.pdf*, *.gif*. A file not supported is automatically zipped.
+Some file types are not supported by a specific platform, for example *Telegram* only supports *.zip*, *.pdf*, *.gif*. If a file not supported is automatically zipped.
 
 To programmatically send a document, in the upstream <code>Function node</code>
 ```
-msg.payload.file = new Buffer(<my-buffer>);
+msg.payload.document = new Buffer(<my-buffer>);
 msg.payload.filename = 'my-file-name.pdf';
 return msg;
 ```
@@ -16,6 +15,8 @@ return msg;
 msg.filename = '/my/local/file.pdf';
 return msg;
 ```
+
+
 
 ![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
 ![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
