@@ -1,4 +1,4 @@
-* **0.17.0** - **[breaking changes]** Multi transport support
+* **0.17.0** - **[[breaking changes|Breaking-Changes-0.16.0]]** Multi transport support
 * **0.16.12** - Improved behaviour of output pin of Universal Connector 
 * **0.16.11** - Upgraded to Rivescript 2.0, script can be an external file 
 * **0.16.10** - Improved parsing of plain file context store 
