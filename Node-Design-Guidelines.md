@@ -25,11 +25,11 @@ module.exports = function(RED) {
       // send/done compatibility for node-red < 1.0
       send = send || function() { node.send.apply(node, arguments) };
       done = done || function(error) { node.error.apply(node, error, msg) };      
+      // get RedBot values
       const chatId = getChatId(msg);
       const messageId = getMessageId(msg);
       const template = MessageTemplate(msg, node);
-      const transport = getTransport(msg);
-      
+      const transport = getTransport(msg);      
       // check if valid message
       if (!isValidMessage(msg, node)) {
         return;
