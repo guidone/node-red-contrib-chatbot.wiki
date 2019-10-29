@@ -1,4 +1,4 @@
-Generic template for RedBot nodes:
+Generic template for **RedBot** nodes:
 
 ```javascript
 const _ = require('underscore');
