@@ -1,3 +1,4 @@
+* **0.17.1** - Fix global configuration 
 * **0.17.0** - Multi transport support **[[(breaking changes)|Breaking-Changes-0.16.0]]** 
 * **0.16.12** - Improved behaviour of output pin of Universal Connector 
 * **0.16.11** - Upgraded to Rivescript 2.0, script can be an external file 
