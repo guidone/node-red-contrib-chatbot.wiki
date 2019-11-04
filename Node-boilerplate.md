@@ -38,6 +38,7 @@ module.exports = function(RED) {
       const transport = getTransport(msg);      
       // check transport compatibility
       if (!ChatExpress.isSupported(transport, 'chatbot-my-node')) {
+        done(`Node "chatbot-my-node" is not supported by ${transport} transport`);
         return;
       }
       // get vars
