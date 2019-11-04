@@ -3,6 +3,7 @@ Generic template for **RedBot** nodes:
 ```javascript
 const _ = require('underscore');
 const RegisterType = require('../lib/node-installer');
+const { ChatExpress } = require('chat-platform');
 const { 
   enrichFilePayload, 
   isValidMessage, 
@@ -24,16 +25,17 @@ module.exports = function(RED) {
     this.on('input', function(msg, send, done) {
       // send/done compatibility for node-red < 1.0
       send = send || function() { node.send.apply(node, arguments) };
-      done = done || function(error) { node.error.apply(node, error, msg) };      
+      done = done || function(error) { node.error.apply(node, error, msg) };
+      // check if valid message
+      if (!isValidMessage(msg, node)) {
+        done();
+        return;
+      }      
       // get RedBot values
       const chatId = getChatId(msg);
       const messageId = getMessageId(msg);
       const template = MessageTemplate(msg, node);
       const transport = getTransport(msg);      
-      // check if valid message
-      if (!isValidMessage(msg, node)) {
-        return;
-      }
       // check transport compatibility
       if (!ChatExpress.isSupported(transport, 'chatbot-my-node')) {
         return;
