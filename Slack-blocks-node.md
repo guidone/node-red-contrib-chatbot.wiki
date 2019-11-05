@@ -48,6 +48,8 @@ For example clicking the button in the example above will send the following mes
 
 A `response` type message can be chained directly to a [[Context node|Context-node]] to store the results directly in the current user chat context.
 
+![Example Slack Blocks](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-blocks.png)
+
 The JSON can be passed through the payload by the upstream node:
 
 ```javascript
