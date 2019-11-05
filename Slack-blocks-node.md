@@ -1,6 +1,6 @@
-[Block Kit](https://api.slack.com/block-kit) is a Slack framework to create complex interactions with the chatbot (panels, buttons, UI elements), the "Block" can be visually composed using the [Block Kit Builder](https://api.slack.com/tools/block-kit-builder).
+[Block Kit](https://api.slack.com/block-kit) is a **Slack** framework to create complex interactions with the chatbot (panels, buttons, UI elements), the _"Block"_ can be visually composed using the [Block Kit Builder](https://api.slack.com/tools/block-kit-builder).
 
-When the Block is ready, just copy and paste the JSON in the `Slack Blocks node`, for example:
+When the _Block_ is ready, just copy and paste the JSON in the `Slack Blocks node`, for example:
 
 ```javascript
 {
