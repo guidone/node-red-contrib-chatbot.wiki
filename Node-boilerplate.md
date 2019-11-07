@@ -28,7 +28,7 @@ module.exports = function(RED) {
       done = done || function(error) { node.error.call(node, error, msg) };
       // check if valid message
       if (!isValidMessage(msg, node)) {
-        done();
+        done('Invalid input message');
         return;
       }      
       // get RedBot values
