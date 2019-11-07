@@ -1,6 +1,6 @@
 The `Image node` sends an image to the chatbot from a local file or from a URL or from a Buffer passed by an upstream node (the simplest way to use it to chain with to `File node` or a `Http node`).
 
-To programmatically send an audio with a <code>Function node</code>
+To programmatically send an image with a <code>Function node</code>
 
 ```
 msg.payload = '/my_dir/my_image.png'
