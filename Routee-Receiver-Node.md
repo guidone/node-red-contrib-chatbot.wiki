@@ -1,5 +1,7 @@
 Create an [account on Routee](https://www.routee.net) (you'll need to verify a mobile number to proceed).
-Once subscribed go to **Applications** and grab the _application id_ and the _app secret_
+Once subscribed go to **Applications** and grab the _application id_ and the _app secret_:
+
+![Application id and secret](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/routee-1.png)
 
 Puth these two in the configuration panel of the Routee Sender and then click on "Get Access Token" to get a valid authorization token. 
 To be able to receive SMS messages it's necessary to get a number, go in **Numbers** then **Rent a Number** and pick up one.  
@@ -18,9 +20,11 @@ The address _https://*.nkrok.io_ is the public URL that points back to your deve
 
 Open the **My Numbers** and click on edit, then set the callback URL to the ngrok address _https://abcd1234.nkrok.io/redbot/routee_ 
 
+![Edit Number](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/routee-2.png)
+
 Also don't forget to fill the _Sender Number_ (the **Routee** number you bought in the first step) in order to catch the answer messages from the chatbot's users.
 To verify that everything is working fine, try a simple flow to send out an SMS
 
-[simple]
+![Send SMS](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/routee-3.png)
 
 In the [Conversation node](https://github.com/guidone/node-red-contrib-chatbot/wiki/Conversation-node) set the _chatId_ with the recipient's phone number (complete with the international prefix). 
