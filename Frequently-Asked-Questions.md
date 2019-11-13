@@ -17,3 +17,6 @@ Problem is that doing a console.log of this class breaks, it's not serializable 
 
 ### I get a req.body is undefined in system console
 Check if the Express instance running Node-RED has the body parser middleware.
+
+### Is it possible to sort/separate messages by user language?
+Yes, most of the platform automatically set a chat context variable _language_, then you can use the `Rules node` to route the message based on the value of the context variable
