@@ -1,32 +1,6 @@
+To create Microsoft Teams a chatbot first install the App Studio application in the application store, then open the app and switch to the tab "Manifest editor" then "Create a new app".  
 
-
-
-
-
-
------
-In order to use all **RedBot** functionalities with **Slack**, it's necessary to create a _Slack App_. Go [here](https://api.slack.com/apps) and create a new one
-
-![Create App](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-1.png)
-
-Next attach a chat bot to the app
-
-![Attach Bot](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-2.png)
-
-Select the name of the chatbot
-
-![Attach Bot](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-3.png)
- 
-Then install the app in your **Slack** in your workspace (the _"Install App"_ link on the left)
-
-![Install App](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-4.png)
-
-and finally get the chatbot **token** to use in the **RedBot** configuration panel
-
-![Get The Bot Token](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-5.png)
-
-You can now start working with your chatbot. For some features like dialogs and interactive buttons, an additional step is required: a web hook to the **Slack** control panel. 
-We'll use **ngrok** to create a https tunnel for our local **Node-RED** instance. Install it, then open a shell window and run
+You will need to fill all required fiels to create the application manifest, but before doing that, create your inbound link. Microsoft Teams requires a public link to send the incoming messages to, we'll use **ngrok** to create a https tunnel for our local **Node-RED** instance. Install it, then open a shell window and run
 
 ```
 ngrok http 127.0.0.1:1880
@@ -40,11 +14,22 @@ Grab the https address you get, something like https://123123.ngrok.io, this is 
 The callback is
 
 ```
-http://youraddress.ngrok.io/redbot/slack
+http://youraddress.ngrok.io/redbot/msteams
 ```
+Now let's get back to the manifest page and fill in all the required fields in the section "App details", click on the Generate button to create an appId (it will be used in the bot configuration in RedBot).
+Then switch to the tab "Bots" and click on "Set up" (this will add the chatbot functionality to the application): select all checkboxes in the "Messaging bot" section and scope "Personal", then click on "Create Bot".
 
-Now use this address in the _"Request URL"_ field in _"Interactive Components"_ section
+image1
 
-![Get The Bot Token](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-6.png)
+Now grab the autorizationToken just below the name of the chatbot and in the messaging point set the ngrok callback you have create before.
 
-`Slack Receiver` and `Slack Sender` have a double bot configuration for _development_ and _production_. By default is used the _development_ configuration. To use _production_ configuration, edit **Node-RED** settings file (_settings.js_) and set the _environment_ global variable to _"production"_. See [[here|Deploying-RedBot]] for more details.
+image2
+
+Now switch to "Test and distribute" section and click "Download" to get the manifest package. Now go back to the application store and click on "Upload a custom app" and selecte the previously downloaded manifest file.
+
+image 3
+
+Pay attention here: when the callback url will change (for example you've restarted ngrok), you will need to edit the manifest file in the **App studio** then update the "Messaging endpoint" and bumping the app version, then download again the manifest file and upload it again in the "Built for ..." link in the application store.
+
+
+ 
