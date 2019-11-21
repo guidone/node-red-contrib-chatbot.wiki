@@ -17,7 +17,7 @@ The callback is
 http://youraddress.ngrok.io/redbot/msteams
 ```
 Now let's get back to the manifest page and fill in all the required fields in the section _"App details"_, click on the _"Generate"_ button to create an _appId_ (it will be used in the bot configuration in **RedBot**).
-Then switch to the tab _"Bots"_ and click on _"Set up"_ (this will add the chatbot functionality to the application): select all checkboxes in the _"Messaging bot"_ section and scope _"Personal"_, then click on _"Create Bot"_.
+Then switch to the tab _"Bots"_ and click on _"Set up"_ (this will add the chatbot functionality to the application): select "My Bot supports uploading and downloading file" and all scopes (_"Personal"_, _"Team"_, _"Group Chat"_), then click on _"Create Bot"_.
 
 ![Create Bot](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/msteams-1.png)
 
@@ -30,6 +30,8 @@ Now switch to _"Test and distribute"_ section and click _"Download"_ to get the 
 ![Upload Manifest](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/msteams-3.png)
 
 Pay attention here: when the callback url will change (for example you've restarted **ngrok**), you will need to edit the manifest file in the **App studio** then update the _"Messaging endpoint"_ and bumping the app version, then download again the manifest file and upload it again in the _"Built for ..."_ link in the application store.
+
+Now create open the `MSTeam receiver node` and create a configuration and fill in the _appId_ and _authorizationToken_. 
 
 
  
