@@ -1,6 +1,6 @@
-To create Microsoft Teams a chatbot first install the App Studio application in the application store, then open the app and switch to the tab "Manifest editor" then "Create a new app".  
+To create a **Microsoft Teams** chatbot first install the **App Studio** application in the application store, then open the app and switch to the tab _"Manifest editor"_ then _"Create a new app"_.  
 
-You will need to fill all required fiels to create the application manifest, but before doing that, create your inbound link. Microsoft Teams requires a public link to send the incoming messages to, we'll use **ngrok** to create a https tunnel for our local **Node-RED** instance. Install it, then open a shell window and run
+You will need to fill all required fiels to create the application manifest, but before doing that, create your inbound link. **Microsoft Teams** requires a public link to send the incoming messages to, we'll use **[ngrok](https://ngrok.com/)** to create a https tunnel for our local **Node-RED** instance. Install it, then open a shell window and run
 
 ```
 ngrok http 127.0.0.1:1880
@@ -16,20 +16,20 @@ The callback is
 ```
 http://youraddress.ngrok.io/redbot/msteams
 ```
-Now let's get back to the manifest page and fill in all the required fields in the section "App details", click on the Generate button to create an appId (it will be used in the bot configuration in RedBot).
-Then switch to the tab "Bots" and click on "Set up" (this will add the chatbot functionality to the application): select all checkboxes in the "Messaging bot" section and scope "Personal", then click on "Create Bot".
+Now let's get back to the manifest page and fill in all the required fields in the section _"App details"_, click on the _"Generate"_ button to create an _appId_ (it will be used in the bot configuration in **RedBot**).
+Then switch to the tab _"Bots"_ and click on _"Set up"_ (this will add the chatbot functionality to the application): select all checkboxes in the _"Messaging bot"_ section and scope _"Personal"_, then click on _"Create Bot"_.
 
-image1
+![Create Bot](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/msteams-1.png)
 
-Now grab the autorizationToken just below the name of the chatbot and in the messaging point set the ngrok callback you have create before.
+Now grab the _autorizationToken_ just below the name of the chatbot and in the messaging point set the **ngrok** callback you have create before
 
-image2
+![Authorization Token](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/msteams-2.png)
 
-Now switch to "Test and distribute" section and click "Download" to get the manifest package. Now go back to the application store and click on "Upload a custom app" and selecte the previously downloaded manifest file.
+Now switch to _"Test and distribute"_ section and click _"Download"_ to get the manifest package. Now go back to the application store and click on _"Upload a custom app"_ and select the previously downloaded manifest file.
 
-image 3
+![Upload Manifest](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/msteams-3.png)
 
-Pay attention here: when the callback url will change (for example you've restarted ngrok), you will need to edit the manifest file in the **App studio** then update the "Messaging endpoint" and bumping the app version, then download again the manifest file and upload it again in the "Built for ..." link in the application store.
+Pay attention here: when the callback url will change (for example you've restarted **ngrok**), you will need to edit the manifest file in the **App studio** then update the _"Messaging endpoint"_ and bumping the app version, then download again the manifest file and upload it again in the _"Built for ..."_ link in the application store.
 
 
  
