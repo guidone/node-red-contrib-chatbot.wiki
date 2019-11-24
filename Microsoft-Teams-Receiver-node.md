@@ -21,9 +21,12 @@ Then switch to the tab _"Bots"_ and click on _"Set up"_ (this will add the chatb
 
 ![Create Bot](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/msteams-1.png)
 
-Now grab the _autorizationToken_ just below the name of the chatbot and in the messaging point set the **ngrok** callback you have create before
+Now grab the bot _appId_ just below the name of the chatbot (note that is not the same _appId_ of the manifest file).
+In the messaging point set the **ngrok** callback you have create before (be sure to hit _"Enter"_ and that a small green validation mark appears) 
 
-![Authorization Token](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/msteams-2.png)
+![Application Id](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/msteams-2.png)
+
+Click on _"Generate new password"_ to create an _Application password_, store this password somewhere, it will displayed just once.
 
 Now switch to _"Test and distribute"_ section and click _"Download"_ to get the manifest package. Now go back to the application store and click on _"Upload a custom app"_ and select the previously downloaded manifest file.
 
@@ -31,7 +34,7 @@ Now switch to _"Test and distribute"_ section and click _"Download"_ to get the 
 
 Pay attention here: when the callback url will change (for example you've restarted **ngrok**), you will need to edit the manifest file in the **App studio** then update the _"Messaging endpoint"_ and bumping the app version, then download again the manifest file and upload it again in the _"Built for ..."_ link in the application store.
 
-Now create open the `MSTeam receiver node` and create a configuration and fill in the _appId_ and _authorizationToken_. 
+Now create open the `MSTeam receiver node` and create a configuration and fill in the _appId_ and _Application password_ you got before. 
 
 
  
