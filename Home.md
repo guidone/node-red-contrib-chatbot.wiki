@@ -39,6 +39,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Log Node|Log-node]]
     * [[Message Node|Message-node]]
     * [[Messenger Menu Node|Messenger-Menu-node]]
+    * [[Params node|Params-node]]
     * [[Parse Node|Parse-node]]
     * [[QR Code Node|QR-Code-node]]
     * [[Quick Replies Node|Quick-Replies-node]]
