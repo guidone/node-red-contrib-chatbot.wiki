@@ -2,6 +2,8 @@ The `Params node` is used to specify some platform related parameters or flag. F
 
 The text-like values of parameters also accepts chat contexts variables. For example in **Telegram** to modify the previous sent message instead of sending a new one, just add a parameter, select platform **Telegram** then select _"Reply to message"_ and then type `{{messageId}}`
 
+![Modify message flow](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/params-node.png)
+
 The same can obtained with in a upstream `Function node`:
 
 ```javascript
