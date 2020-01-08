@@ -22,6 +22,6 @@ The _param_ object
 
 | Name | Type |Description |
 | --- | --- | --- |
-| platform | string | The specific platform (transport) this parameter is used (_telegram_, _slack_, _facebook_, etc)  |
+| platform | string | The specific platform (transport) this parameter is used for (_telegram_, _slack_, _facebook_, etc)  |
 | name | string | The name of the parameter  |
 | value | any | The value of the parameter  |
