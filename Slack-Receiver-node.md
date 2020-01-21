@@ -41,3 +41,7 @@ Now use this address in the _"Request URL"_ field in _"Interactive Components"_ 
 ![Get The Bot Token](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-6.png)
 
 `Slack Receiver` and `Slack Sender` have a double bot configuration for _development_ and _production_. By default is used the _development_ configuration. To use _production_ configuration, edit **Node-RED** settings file (_settings.js_) and set the _environment_ global variable to _"production"_. See [[here|Deploying-RedBot]] for more details.
+
+**RedBot** also supports **Slack** events. In order to receive them, events must be enable in the _"Event subscription section"_ of in the app dashboard: for the _"Request URL"_ use the same endpoint used for interactive buttons (i.e. `http://youraddress.ngrok.io/redbot/slack`),  **Slack** will verify the callback URL, so **RedBot** (and **ngrok** if it's used in development) must be up and running to setup correctly the URL.
+Finally select the events the chatbot should listen to using the comboboxes.
+In chatbot use the [[Rules node||Rules-node]] to check for incoming events (the payload of the event will be in `msg.payload`) and use the [[Support table node||Support-table]] to see the list of supported events.
