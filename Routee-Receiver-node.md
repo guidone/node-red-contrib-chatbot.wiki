@@ -3,7 +3,7 @@ Once subscribed go to **Applications** and grab the _application id_ and the _ap
 
 ![Application id and secret](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/routee-1.png)
 
-Puth these two in the configuration panel of the Routee Sender and then click on "Get Access Token" to get a valid authorization token. 
+Puth these two in the configuration panel of the Routee Sender, a valid access token will be generated at every session and refreshed in case it expires. 
 To be able to receive SMS messages it's necessary to get a number, go in **Numbers** then **Rent a Number** and pick up one.  
 
 **Routee** sends notification of incoming messages with a callback, use [ngrok](https://ngrok.com/) to expose your development instance of **Node-RED** to a public address, open a **Terminal** window and
