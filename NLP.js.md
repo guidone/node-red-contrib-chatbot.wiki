@@ -1,0 +1,11 @@
+The `NLP.js` uses [NLP.js](https://github.com/axa-group/nlp.js) for Natural Language Processing.
+
+In order to work it requires a properly trained model using NLP.js Train, NLP.js Intent and NLP.js Entity. An _intent_ is a string representation of the abstract meaning of the user sentence, it requires an arbitrary name (that will be likely used in a `Rules node` to control the chatbot flow) and one ore more utterances (a set of all different way of expressing the same actions).
+An _entity_ is the variable part of the utterance, it can be detected and stored in a context variable and used later in the flow. Some entities are predefined (like numbers, dates, etc) while other can be defined, for example a chatbot that is able to understand a sentence like `I want to buy 3 apples` should have an intent with the utterance `I want to by %number% %fruit%`.
+The entity _number_ is built-it, while the entity _fruit_ should be defined with the `NLP.js Entity` and list all kind of fruits with optional aliases (apple, orange, grape, etc).
+
+All this intents and entities nodes must be chained to a `NLP.js Train` node that creates a precompiled model used to detect the sentences, it's generally stored in a JSON file using the `NLP.js Save` and loaded when the flow is started (the train process could be long and can be avoided if the intents and entities are not changed).
+
+The tipical use is
+
+train+save+load at startup
