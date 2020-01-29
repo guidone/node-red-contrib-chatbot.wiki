@@ -1,4 +1,4 @@
-The `NLP.js` uses [NLP.js](https://github.com/axa-group/nlp.js) for Natural Language Processing.
+The `NLP.js nodes` uses [NLP.js](https://github.com/axa-group/nlp.js) for Natural Language Processing.
 
 In order to work it requires a properly trained model using NLP.js Train, NLP.js Intent and NLP.js Entity. An _intent_ is a string representation of the abstract meaning of the user sentence, it requires an arbitrary name (that will be likely used in a `Rules node` to control the chatbot flow) and one ore more utterances (a set of all different way of expressing the same actions).
 
@@ -22,7 +22,7 @@ Where the `%room%` placeholder is an entity defined in the `NLP.js Entity node`,
 
 ![Entity](https://raw.githubusercontent.com/guidone/node-red-contrib-chatbot/master/docs/images/nlp-entity.png)
 
-When the model is trained and loaded into the flow, can be used to process sentences from the user
+When the model is trained and loaded into the flow, `NLP.js Process` can be used to analyze the sentences from the users
 
 ![Train model](https://raw.githubusercontent.com/guidone/node-red-contrib-chatbot/master/docs/images/nlp-process.png)
 
