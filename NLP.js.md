@@ -16,9 +16,11 @@ The first `Inject node` is used to train the NLP.js node and store locally the t
 
 The `NLP.js Intent node` looks like
 
-![Train model](https://raw.githubusercontent.com/guidone/node-red-contrib-chatbot/master/docs/images/nlp-intent.png)
+![Intent](https://raw.githubusercontent.com/guidone/node-red-contrib-chatbot/master/docs/images/nlp-intent.png)
 
 Where the `%room%` placeholder is an entity defined in the `NLP.js Entity node`, if there's a match the `NLP.js Process node` will return the intent (in this case `switch.on`) and the extract variables for each placeholder (like `%room%`). 
+
+![Entity](https://raw.githubusercontent.com/guidone/node-red-contrib-chatbot/master/docs/images/nlp-entity.png)
 
 When the model is trained and loaded into the flow, can be used to process sentences from the user
 
