@@ -20,3 +20,27 @@ The `NLP.js Intent node` looks like
 
 Where the `%room%` placeholder is an entity defined in the `NLP.js Entity node`, if there's a match the `NLP.js Process node` will return the intent (in this case `switch.on`) and the extract variables for each placeholder (like `%room%`). 
 
+When the model is trained and loaded into the flow, can be used to process sentences from the user
+
+![Train model](https://raw.githubusercontent.com/guidone/node-red-contrib-chatbot/master/docs/images/nlp-process.png)
+
+If, for example, the user writes _"Turn on lights in the kitchen"_, the output of the `NLP.js Process node` will be
+
+```
+{
+ payload: {
+   type: 'intent,
+   intent: 'switch.on',
+   isFallback: false,
+   language: 'en',
+   variables: {
+     room: 'kitchen'
+   }
+ }
+}
+```
+
+The output of the `NLP.js Process node` can be chained directly to a `Context node` to store the extracted variables in the chat context.
+
+If not specified, the name of the module will be set to _"default"_, this is useful only if the chatbots needs more than one models in the same flow.
+
