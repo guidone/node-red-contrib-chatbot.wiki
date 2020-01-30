@@ -1,3 +1,5 @@
+**This node is deprecated, use the [[NLP.js nodes|NLPjs-Train]]**
+
 Simple keyword based language interpreter. If the inbound message matches the keywords then it's redirected to the related output 
 
 All the keywords for a row must match the input message in order to have the message go through the related output. Smaller keywords requires an exact match, longer ones match with _Levehnstein_ algorithm (so for example the keyword _"building"_ also matches _"boilding"_).
