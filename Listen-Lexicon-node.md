@@ -1,3 +1,5 @@
+**This node is deprecated, use the [[NLP.js nodes|NLPjs-Train]]**
+
 The `Listen Lexicon node` allows to create custom category of terms for the `Listen node` in order to expand the pattern matching.
 
 In order to use it chain one or more `Listen Lexicon node` before a `Listen node`.
