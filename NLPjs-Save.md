@@ -2,4 +2,4 @@ Training a model is time consuming, to avoid delay during the startup in a produ
 
 ![Train model](https://raw.githubusercontent.com/guidone/node-red-contrib-chatbot/master/docs/images/nlp-train.png)
 
-Use the [[NLPjs Load||NLPjs-Load]] to load the model when the flow starts.
+Use the [[NLPjs Load|NLPjs-Load]] to load the model when the flow starts.
