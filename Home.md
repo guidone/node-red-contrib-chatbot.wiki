@@ -42,6 +42,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[NLPjs Entity|NLPjs-Entity]]
     * [[NLPjs Intent|NLPjs-Intent]]
     * [[NLPjs Load|NLPjs-Load]]
+    * [[NLPjs Process|NLPjs-Process]]
     * [[NLPjs Save|NLPjs-Save]]
     * [[NLPjs Train|NLPjs-Train]]
     * [[Params node|Params-node]]
