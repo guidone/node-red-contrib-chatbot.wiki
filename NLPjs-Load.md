@@ -2,4 +2,4 @@ Training a model is time consuming, to avoid delay during the startup in a produ
 
 ![Train model](https://raw.githubusercontent.com/guidone/node-red-contrib-chatbot/master/docs/images/nlp-train.png)
 
-Use the [[NLPjs Save||NLPjs-Save]] to store a trained model on a local JSON file.
+Use the [[NLPjs Save|NLPjs-Save]] to store a trained model on a local JSON file.
