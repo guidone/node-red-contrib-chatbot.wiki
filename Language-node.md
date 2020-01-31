@@ -1,6 +1,5 @@
-Detect the language of the incoming message, if matches the selected one in the configuration panel, message is sent to the first output, otherwise the second output.
+Detect the language of the incoming message and store it the chat context (`language`) as two-letters ISO codes (_en_, _it_, etc.).
 
-![Telegram](https://img.shields.io/badge/platform-Telegram-blue.svg?colorB=7cbaea)
-![Facebook](https://img.shields.io/badge/platform-Facebook-blue.svg)
-![Slack](https://img.shields.io/badge/platform-Slack-green.svg)
-![Smooch](https://img.shields.io/badge/platform-Smooch-orange.svg)
+Some chat platforms already provide the user's language, this node is used to override that settings and guess the language from what the user is actually typing (for example a user who is writing in Italian but using the English version of the  Telegram client).
+
+Language guessing can be inaccurate for short sentences.
