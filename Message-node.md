@@ -9,6 +9,8 @@ It's possible to specify more content versions for the same message, one will we
 If a _language_ is specified in the drop down menu, then the message will be added only if the specified language matches the one in the chat context. Most of the platform provide the user language, this value is stored in the chat context when the user starts a conversation.
 In order to support multiple languages in a chatbot, just chain different `Message node` with different languages, the ones that don't match the user language will be skipped.
 
+![Multi language support](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/example-language.png)
+
 The text message can be passed through the payload by the upstream node:
 
 ```
