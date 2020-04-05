@@ -89,7 +89,10 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Use Universal Connector with emails|Universal-connector-email]]
     * [[Universal Connector for Dialog chat platform|Universal-Connector-for-Dialog-chat-platform]]
     * [[Multi-turn dialogs with Alexa|Multi-turn-dialogs-with-Alexa]]
-5. Advanced topics
+5. Mission Control
+    * [[Introduction|Mission-Control-Introduction]]
+    * [[MC GraphQL|Mission-Control-GraphQL]]
+6. Advanced topics
     * [[Event message|Events]]
     * [[Intent message]]
     * [[Chat context|Chat-Context]]
@@ -101,17 +104,17 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[White label|White-label]]
     * [[Frequently Asked Questions|Frequently-Asked-Questions]]
     * [[Nodes availability for platform|Nodes-availability-for-platform]]
-6. Extensions nodes
+7. Extensions nodes
     * [node-red-contrib-chatbot-discord](https://github.com/guidone/node-red-contrib-chatbot-discord): support for **Discord** platform
-6. Third party nodes & projects
+8. Third party nodes & projects
     * [Slack nodes](https://github.com/eperry/node-red-contrib-chatbot-slacknodes): List channels and users for **Slack**
     * [Chat Mediator Bot](https://github.com/joelpurra/conversation-augmentation-chat-mediator-bot): Reduce anger and improve two-way human-to-human conversations with the help of a mediating/moderating chatbot. This particular bot blocks angry messages which have a bad sentiment score from being delivered to the other chat participant
-7. [[Changelog|Changelog]]
+9. [[Changelog|Changelog]]
 8. Test projects
     * [Amazon Alexa Sandbox](https://github.com/guidone/redbot-alexa-sandbox)    
     * [Discord Sandbox](https://github.com/guidone/redbot-discord-sandbox)
     * [Facebook Messenger Sandbox](https://github.com/guidone/redbot-facebook-sandbox)
     * [Telegram Sandbox](https://github.com/guidone/redbot-telegram-playground)
-9. Development
+10. Development
     * [[Node boilerplate|Node-boilerplate]]
-10. [Product Development Board and Roadmap](https://trello.com/b/JkrjeswQ)
+11. [Product Development Board and Roadmap](https://trello.com/b/JkrjeswQ)
