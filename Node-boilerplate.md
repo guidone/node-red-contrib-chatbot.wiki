@@ -10,7 +10,8 @@ const {
   getChatId, 
   getMessageId, 
   getTransport, 
-  extractValue 
+  extractValue,
+  appendPayload 
 } = require('../lib/helpers/utils');
 const MessageTemplate = require('../lib/message-template-async');
 
@@ -26,6 +27,7 @@ module.exports = function(RED) {
       // send/done compatibility for node-red < 1.0
       send = send || function() { node.send.apply(node, arguments) };
       done = done || function(error) { node.error.call(node, error, msg) };
+      const sendPayload = appendPayload(send, msg);
       // check if valid message
       if (!isValidMessage(msg, node)) {
         done('Invalid input message');
@@ -48,15 +50,12 @@ module.exports = function(RED) {
 
       template(content)
         .then(content => {
-          send({ 
-            ...msg, 
-            payload: {
-              type: 'my-type',
-              content: content,
-              chatId: chatId,
-              messageId: messageId,
-              inbound: false
-            }
+          sendPayload({
+            type: 'my-type',
+            content: content,
+            chatId: chatId,
+            messageId: messageId,
+            inbound: false
           });
           done();
         });
