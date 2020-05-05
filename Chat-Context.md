@@ -8,7 +8,7 @@ Two chat context providers are available
 
 To get the chat context in a `Function node` (using the **Memory** context provider): 
 
-```
+```javascript
 var chat = msg.chat();
 console.log(chat.get('authorized')); // is the user authorized
 console.log(chat.get('username')); // guidone72
@@ -17,7 +17,7 @@ chat.set('my_stuff', 'remember that');
 
 The same with **Plain file** context provider
 
-```
+```javascript
 var chat = msg.chat();
 chat.get('authorized')
   .then(function(authorized) {
@@ -28,7 +28,7 @@ chat.get('authorized')
 
 since it's asynchronous all methods return a Promise. It's also possibile to combine multiple calls
 
-```
+```javascript
 var chat = msg.chat();
 chat.get('authorized', 'username')
   .then(function(variables) {
@@ -68,15 +68,15 @@ Hi, {{firstName}}!
 
 There are some predefined variables in each chat context
 
-| Method | Type | Description |
-| --- |  --- |  --- | 
-| chatId | string |The chat id (same for a specific user) |
-| messageId | string | The message id of the last sent message |
-| userId | string | The user id |
-| firstName | string | First name, when available (in Telegram must be specified in preferences) |
-| lastName | string | Last name, when available (in Telegram must be specified in preferences) |
-| authorized | boolean | Whether the user is authorized or not |
-| transport | string | the current transport, could be *telegram*, *facebook*, *slack* |
-| message | string | the current message from the user in string format |
-| language | string | The language of the chat client|
-| pending | boolean | Tells if the chatbot has some pending requests and cannot answer (for example `Dialogflow node` set this flag while requesting the external API)|
+| Method     | Type    | Description                                                  |
+|------------|---------|--------------------------------------------------------------|
+| chatId     | string  | The chat id (same for a specific user)                       |
+| userId     | string  | The userId                                                   |
+| messageId  | string  | The message id of the last sent message                      |
+| firstName  |         | First name, when available (in Telegram must be specified in preferences) |
+| lastName   |         | Last name, when available (in Telegram must be specified in preferences) |
+| authorized | boolean | Whether the user is authorized or not                        |
+| transport  | string  | the current transport, could be *telegram*, *facebook*, *slack*, etc  |
+| message    | string  | the current message from the user in string format           |
+| language   | string  | the language of the chat client (i.e. *en*, *it*, etc). Not all chat platforms set the client language |
+| pending    | boolean | Tells if the chatbot has some pending requests and cannot answer (for example `Dialogflow node` set this flag while requesting the external API) |
