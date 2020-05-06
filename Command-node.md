@@ -1,3 +1,5 @@
+This node is deprecated use the [[Rules node|Rules-node]] 
+
 Listen for _Telegram_-like commands, for example <code>/my-command</code>
 
 The node pass through the message to the output only if the message content equals the command.
