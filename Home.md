@@ -104,7 +104,6 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Multi-transport|Multi-transport]]
     * [[White label|White-label]]
     * [[Frequently Asked Questions|Frequently-Asked-Questions]]
-    * [[Nodes availability for platform|Nodes-availability-for-platform]]
 7. Extensions nodes
     * [node-red-contrib-chatbot-discord](https://github.com/guidone/node-red-contrib-chatbot-discord): support for **Discord** platform
 8. Third party nodes & projects
