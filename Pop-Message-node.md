@@ -1,1 +1,11 @@
-tbd
+The `Pop Message node` is useful with all the nodes (like [[NLPjs Process|NLPjs-Process]], [[MC GraphQL|MC-GraphQL]]) that overwrites the `msg.payload` of the Node-RED message, losing any reference with the original message from the chatbot user.
+
+The `Pop Message node`  restores the previous value of `msg.payload` overwritten by these nodes.
+
+For example consider this flow when we want to query a database to check is the user is allowed to use the chatbot:
+
+![Check user credentials](https://raw.githubusercontent.com/guidone/node-red-contrib-chatbot/master/docs/images/example-pop-node.png)
+
+The node `MC GraphQL` is querying the database presenting the result in `msg.payload` overwriting the user's message which is required in the rest of the flow.
+The `Function node` checks the result of the query and controls the flow: if the user is not allowed to use the chatbot the flow is redirected to the second pin and a *"Not allowed"* message is answered.
+If the user is allowed the flow goes through the first pin, the user's message (the previous value of `msg.payload`) is restored to be used in the rest of the flow (for example a parse node).
