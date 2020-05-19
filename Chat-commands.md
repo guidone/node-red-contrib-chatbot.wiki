@@ -1,5 +1,3 @@
-**To Be Completed**
-
 Chat commands are a very quick way to control the flow of the chatbot, useful for testing or to provide some standard features.
 
 Commands are preceded by `/` , for example <code>/my-command</code>. Use a [[Rules node|Rules-node]] to redirect the flow of the chatbot based on the command.
