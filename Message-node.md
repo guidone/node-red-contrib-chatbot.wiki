@@ -36,12 +36,14 @@ tbd: Chain multiple messages
 The text message can be passed through the payload by the upstream node:
 
 ```
-msg.payload = 'I am a message';
+msg.message = 'I am a message';
 return msg;
 ```
+
 or for multiple versions of the message
+
 ```
-msg.payload = [
+msg.message = [
   'First version of the message',
   'Second version of the message'
 ];

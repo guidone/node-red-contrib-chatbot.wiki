@@ -7,7 +7,7 @@ The text-like values of parameters also accepts chat contexts variables. For exa
 The same can obtained with in a upstream `Function node`:
 
 ```javascript
-msg.payload.params = [
+msg.params = [
   { platform: 'telegram', name: 'modifyMessageId', value: '{{messageId}}'
 ];
 return msg;
