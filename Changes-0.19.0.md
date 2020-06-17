@@ -10,13 +10,13 @@ Back compatibility is granted, so templates using `{{chatId}}` or `{{platform}}`
 It should not be a big problem, trying to mess around with the internal values of **RedBot** is an anti-pattern.
 
 **Improved NLP nodes**
-*NLP.js* is the favourite way to parse user's sentences and all *NLP.js ** nodes were improved with a debug flag (to better understand what is going on while the node process the user sentences) and a threshold parameter (this is useful to tune the sensibility of a model)
+*NLP.js* is the favourite way to parse user's sentences and all *NLP.js* nodes were improved with a debug flag (to better understand what is going on while the node process the user sentences) and a threshold parameter (this is useful to tune the sensibility of a model)
 
 **Chaining messages**
 Previously in order to chain one or more messages was necessary a *Sender* node with the *pass-thru* option enabled. This pattern was leading to an unnecessary proliferation of multiple sender nodes.
 Now it's easier, just chain the nodes and the messages will be queued and sent in the right order, for example to send a text followed by an image
 
-![Chaining messages](https://github.com/guidone/node-red-contrib-chatbot/raw/master/docs/images/example-clear-payload.png)
+![Chaining messages](https://github.com/guidone/node-red-contrib-chatbot/raw/master/docs/images/example-chain-messages.png)
 
 (Previously the image node would overwrite the text message).
 Some particular flows may be affected by this behaviour, in particular those that have a fork in the flow before a *Sender node*, in this case the **Node-RED** message has all the chained messages in the payload, in some other messages are present in the branch ::B:: of the flow, may cause some messages to be sent twice. To fix this side effect just clear the payload in a Function node
