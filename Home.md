@@ -101,6 +101,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[MC Output|Mission-Control-Output]]
     * [[MC Simulator|Mission-Control-Simulator]]
     * [[MC User Payload|Mission-Control-User-Payload]]
+    * [[Extending Mission Control|Extending-Mission-Control]]
 6. Advanced topics
     * [[Event message|Events]]
     * [[Intent message]]
