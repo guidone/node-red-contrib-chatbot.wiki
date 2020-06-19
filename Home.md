@@ -93,6 +93,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Multi-turn dialogs with Alexa|Multi-turn-dialogs-with-Alexa]]
 5. Mission Control
     * [[Introduction|Mission-Control-Introduction]]
+    * [[Installation|Mission-Control-Installation]]
     * [[MC Configuration|Mission-Control-Configuration]]
     * [[MC Content|Mission-Control-Content]]
     * [[MC Event|Mission-Control-Event]]
