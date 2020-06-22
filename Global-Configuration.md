@@ -22,16 +22,15 @@ It's possible to store multiple configurations in the key `telegram: {}` and for
 
 The **Telegram** configuration:
 
-| Name | Type |Description |
-| --- | --- | --- |
-| token | string | The access token from Telegram, is something like 'xxxxx:yyyyyyyyyyyyyyyyyyyyyy'. Required. |
-| polling | number | Polling interval in milliseconds. Default 1000. |
-| authorizedUsernames | string | Comma separated list of chatIds or username that are considered authorized in the chatbot |
-| logfile | string | Absolute path of the log file for the chatbot |
-| parseMode | string | How messages are parsed, must be one of: _none_, _html_, _markdown_ |
-| contextProvider | string | Which context provide to use, must be one of: _memory_, _plain-file_ |
-| contextParams | object | Params for the context provider |
-| debug | boolean | Show message debug in console |
+| Name                | Type    | Description                                                  |
+|---------------------|---------|--------------------------------------------------------------|
+| token               | string  | The access token from Telegram, is something like 'xxxxx:yyyyyyyyyyyyyyyyyyyyyy'. Required. |
+| polling             | number  | Polling interval in milliseconds. Default 1000.              |
+| authorizedUsernames | string  | Comma separated list of chatIds or username that are considered authorized in the chatbot |
+| logfile             | string  | Absolute path of the log file for the chatbot                |
+| contextProvider     | string  | Which context provide to use, must be one of: _memory_, _plain-file_ |
+| contextParams       | object  | Params for the context provider                              |
+| debug               | boolean | Show message debug in console                                |
 
 Example:
 
