@@ -22,15 +22,15 @@ It's possible to store multiple configurations in the key `telegram: {}` and for
 
 The **Telegram** configuration:
 
-| Name                | Type    | Description                                                  |
-|---------------------|---------|--------------------------------------------------------------|
-| token               | string  | The access token from Telegram, is something like 'xxxxx:yyyyyyyyyyyyyyyyyyyyyy'. Required. |
-| polling             | number  | Polling interval in milliseconds. Default 1000.              |
-| authorizedUsernames | string  | Comma separated list of chatIds or username that are considered authorized in the chatbot |
-| logfile             | string  | Absolute path of the log file for the chatbot                |
-| contextProvider     | string  | Which context provide to use, must be one of: _memory_, _plain-file_ |
-| contextParams       | object  | Params for the context provider                              |
-| debug               | boolean | Show message debug in console                                |
+| Name            | Type    | Description                                                  |
+|-----------------|---------|--------------------------------------------------------------|
+| token           | string  | The access token from Telegram, is something like 'xxxxx:yyyyyyyyyyyyyyyyyyyyyy'. Required. |
+| polling         | number  | Polling interval in milliseconds. Default 1000.              |
+| usernames       | string  | Comma separated list of chatIds or username that are considered authorized in the chatbot |
+| logfile         | string  | Absolute path of the log file for the chatbot                |
+| contextProvider | string  | Which context provide to use, must be one of: _memory_, _plain-file_, _sqlite_ |
+| contextParams   | object  | Params for the context provider                              |
+| debug           | boolean | Show message debug in console                                |
 
 Example:
 
@@ -53,16 +53,16 @@ functionGlobalContext: {
 ```
 The **Facebook** configuration:
 
-| Name | Type |Description |
-| --- | --- | --- |
-| token | string | The access token, from the Facebok app page. Required. |
-| appSecret | string | The app secret, from the Facebok app page. Required. |
-| verifyToken | string | The verify token to verify the web hook. |
-| authorizedUsernames | string | Comma separated list of chatIds or username that are considered authorized in the chatbot |
-| logfile | string | Absolute path of the log file for the chatbot |
-| contextProvider | string | Which context provide to use, must be one of: _memory_, _plain-file_ |
-| contextParams | object | Params for the context provider |
-| debug | boolean | Show message debug in console |
+| Name            | Type    | Description                                                  |
+|-----------------|---------|--------------------------------------------------------------|
+| token           | string  | The access token, from the Facebok app page. Required.       |
+| appSecret       | string  | The app secret, from the Facebok app page. Required.         |
+| verifyToken     | string  | The verify token to verify the web hook.                     |
+| usernames       | string  | Comma separated list of chatIds or username that are considered authorized in the chatbot |
+| logfile         | string  | Absolute path of the log file for the chatbot                |
+| contextProvider | string  | Which context provide to use, must be one of: _memory_, _plain-file_, _sqlite_ |
+| contextParams   | object  | Params for the context provider                              |
+| debug           | boolean | Show message debug in console                                |
 
 Example:
 
@@ -83,17 +83,19 @@ functionGlobalContext: {
   }
 }
 ```
+
 The **Slack** configuration:
 
-| Name | Type |Description |
-| --- | --- | --- |
-| token | string | The access token. Required. |
-| botname | string | The botname, see [[Slack node|Slack-Receiver-node]] for more info. Required. |
-| authorizedUsernames | string | Comma separated list of chatIds or username that are considered authorized in the chatbot |
-| logfile | string | Absolute path of the log file for the chatbot |
-| contextProvider | string | Which context provide to use, must be one of: _memory_, _plain-file_ |
-| contextParams | object | Params for the context provider |
-| debug | boolean | Show message debug in console |
+| Name            | Type    | Description                                                  |
+|-----------------|---------|--------------------------------------------------------------|
+| token           | string  | The access token. Required.                                  |
+| botname         | string  | The botname, see [[Slack node|Slack-Receiver-node]] for more info. Required. |
+| usernames       | string  | Comma separated list of chatIds or username that are considered authorized in the chatbot |
+| logfile         | string  | Absolute path of the log file for the chatbot                |
+| contextProvider | string  | Which context provide to use, must be one of: _memory_, _plain-file_, _sqlite_ |
+| contextParams   | object  | Params for the context provider                              |
+| debug           | boolean | Show message debug in console                                |
+
 
 Example:
 
