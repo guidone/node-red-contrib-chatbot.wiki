@@ -44,3 +44,5 @@ After installation:
 ```
 
 By default **Mission Control** uses the package directory to store the database and downloaded plugins, this is good for testing but in production is very dangerous: every time a new version or **RedBot** / **Mission Control** is installed the database is overwritten and the downloaded plugins deleted.
+
+Pay attention to remove the keys `httpNodeAuth` and `httpStaticAuth`from the _settings.js_ of **Node-RED**, otherwise this static authentication will interfere with the **Mission Control**'s one.
