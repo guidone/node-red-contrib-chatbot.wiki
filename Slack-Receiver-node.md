@@ -58,4 +58,4 @@ Select the command (e.g. `mycommand` and use the **ngrok** url for _Request URL_
 
 `Slack Receiver` and `Slack Sender` have a double bot configuration for _development_ and _production_. By default is used the _development_ configuration. To use _production_ configuration, edit **Node-RED** settings file (_settings.js_) and set the _environment_ global variable to _"production"_. See [[here|Deploying-RedBot]] for more details.
 
-**RedBot** also supports **Slack** events, in the chatbot use the [[Rules node||Rules-node]] to control the flow based on incoming events (the payload of the event will be in `msg.payload`) and use the [[Support table node||Support-table]] to see the list of supported events.
+**RedBot** also supports **Slack** events, in the chatbot use the [[Rules node|Rules-node]] to control the flow based on incoming events (the payload of the event will be in `msg.payload`) and use the [[Support table node|Support-table]] to see the list of supported events.
