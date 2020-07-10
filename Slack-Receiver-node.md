@@ -17,7 +17,7 @@ You should get something like
 
 Grab the https address you get, something like _https://123123.ngrok.io_, this is the base url that points back to your **Node-RED** instance.
 
-PS. _Slack API_ libraries are not compatible with the stack of middlewares used by **Node-RED**, for this reason the **Slack** webhooks in **RedBot** run in a separate _Express_ server on a different port (the default one in 3001).
+**Warning** _Slack API_ libraries are not compatible with the stack of middlewares used by **Node-RED**, for this reason the **Slack** webhooks in **RedBot** run in a separate _Express_ server on a different port (the default one in 3001).
 Keep in mind that in production it's needed to open the firewall in order to expose this port.
 
 Next attach a chat bot to the app
@@ -49,6 +49,12 @@ Register an interaction callback in order to receive the anwers to interaction e
 ![Interaction Callback](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-interaction-subscription.png)
 
 Be sure to replace _https://123123.ngrok.io_ with the base url you got when ngrok was launched.
+
+Commands (message like `/mycommand ...`) are different in **Slack** and requires a callback, to create a command click on _Slash commands_ on the sidebar and create a new command
+
+![Slack Command](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-command.png)
+
+Select the command (e.g. `mycommand` and use the **ngrok** url for _Request URL_ `_https://123123.ngrok.io/commands` (all commands will have the same _Request URL_). Be sure to replace _https://123123.ngrok.io_ with the base url you got when ngrok was launched.
 
 `Slack Receiver` and `Slack Sender` have a double bot configuration for _development_ and _production_. By default is used the _development_ configuration. To use _production_ configuration, edit **Node-RED** settings file (_settings.js_) and set the _environment_ global variable to _"production"_. See [[here|Deploying-RedBot]] for more details.
 
