@@ -1,5 +1,5 @@
-Setting up a **Facebook Messenger** bot is quite tricky since Facebook API talks to **Red-Node** via a https callback (a self signed certificate is not enough). It also requires a verify token that makes the whole process non linear and confusing.
-We'll use **ngrok** to create a https tunnel for our local **Node-RED** instance. Install it, then open a shell window and run
+**Facebook** API talks to **Red-Bot** via a https callback (a self signed certificate is not enough). 
+We'll use [ngrok](https://ngrok.com/) to create a https tunnel for our local **Node-RED** instance. Install it, then open a shell window and run
 
 ```
 ngrok http 127.0.0.1:1880
