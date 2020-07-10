@@ -4,10 +4,59 @@ In order to use all **RedBot** functionalities with **Slack**, it's necessary to
 
 ![Create App](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-1.png)
 
+**Slack** API talks to **Red-Bot** via a https callback (a self signed certificate is not enough). 
+We'll use [ngrok](https://ngrok.com/) to create a https tunnel for our local **Node-RED** instance. Install it, then open a shell window and run
+
+```
+ngrok http 3001
+```
+
+You should get something like
+
+![ngrok](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/facebook-1.png)
+
+Grab the https address you get, something like _https://123123.ngrok.io_, this is the base url that points back to your **Node-RED** instance.
+
+PS. _Slack API_ libraries are not compatible with the stack of middlewares used by **Node-RED**, for this reason the **Slack** webhooks in **RedBot** run in a separate _Express_ server on a different port (the default one in 3001).
+Keep in mind that in production it's needed to open the firewall in order to expose this port.
+
 Next attach a chat bot to the app
 
 ![Attach Bot](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-2.png)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+------ 
 Select the name of the chatbot
 
 ![Attach Bot](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-3.png)
@@ -23,21 +72,7 @@ and finally get the chatbot **token** to use in the **RedBot** configuration pan
 You can now start working with your chatbot. 
 Slack requires a secure URL as webhook  
 
-**Slack** API talks to **Red-Bot** via a https callback (a self signed certificate is not enough). 
-We'll use [ngrok](https://ngrok.com/) to create a https tunnel for our local **Node-RED** instance. Install it, then open a shell window and run
 
-```
-ngrok http 3001
-```
-
-You should get something like
-
-![ngrok](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/facebook-1.png)
-
-Grab the https address you get, something like https://123123.ngrok.io, this is the base url that points back to your **Node-RED** instance.
-
-Slack API libraries are not compatible with the stack of middlewares used by Node-RED, for this reason the Slack webhooks in RedBot run in a separate Express server on a different port (the default one in 3001).
-Keep in mind that in production it's needed to open the firewall in order to expose this port.
 
 
 
