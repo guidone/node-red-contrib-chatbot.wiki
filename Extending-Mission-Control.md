@@ -1,5 +1,92 @@
 The plugin index file is the right place to register additional functionalities in pre-determined regions of the application
 
+## System
+
+### Add item to the top menu
+To add an item to the top menu bar
+
+```javascript
+plug(
+  'menu',
+  null,
+  {
+    id: 'plugin-manager',
+    label: 'Plugins',
+    url: '/plugins',
+    permission: 'admins'
+  }
+);
+````
+
+This will add the item **Plugins** to the top bar that will redirect the browser to the page `/plugins` (you will have to register the page with `plug('pages', ...)`.
+
+The available options for a menu item
+
+| Option     | Type            | Required | Description                                                  |
+|------------|-----------------|----------|--------------------------------------------------------------|
+| id         | string          | yes      | The unique id of the menu item                               |
+| label      | string          | yes      | The label item                                               |
+| url        | string          | yes      | The URL to redirect the browser to, if it's an internal link, a page must be registered with `plug('pages', ...)` |
+| permission | string/[string] | no       | A permission or a list of permission this link is visibile to (a user can have one or more permission). If empty it will be visible to anyone. Use `plug('permissions', ...)` to register a new permission |
+
+### Add item and sub-items to the sidebar
+To add items and subitems to the sidebar of Mission Control
+
+```javascript
+plug(
+  'sidebar',
+  null,
+  {
+    id: 'myuniqueid',
+    label: 'My Items',
+    url: '/mycustompage',
+    icon: 'file-text',
+    options: [
+      { label: 'Item 1', url: '/my-custom-1', id: 'item-1' },
+      { label: 'Item 2', url: '/my-custom-2', id: 'item-2' }
+    ]
+  }
+);
+```
+
+TBC
+
+
+### Permissions
+To register a new permission that will be available in the permissions drop down of the admin modal (and can be used in any `permission` option while registering views)
+
+```javascript
+plug(
+  'permissions',
+  null,
+  {
+    permission: 'plugins',
+    name: 'Manage plugings',
+    description: `Add, remove and manage plugins in Mission Control`,
+    group: 'General'
+  }
+);
+```
+
+TBC
+
+### Add a custom page
+To register a custom page in Mission Control
+
+```javascript
+plug(
+  'pages', 
+  MyCustomPage, { 
+    url: '/mypage', 
+    title: 'A custom page', 
+    id: 'custom-page', 
+    permission: 'plugins' 
+  }
+);
+```
+
+TBC
+
 ## Users
 
 ### Add footer button to the user modal
@@ -109,8 +196,7 @@ import { plug } from 'code-plug';
 
 plug('content-tabs', MyTab, {
   id: 'content-configuration',
-  label: 'Configuration',
-  defaultVisible: true
+  label: 'Configuration'
 });
 ```
 
