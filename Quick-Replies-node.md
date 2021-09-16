@@ -27,9 +27,9 @@ Available parameters for the `msg.payload`
 | Name | Type |Description |
 | --- | --- | --- |
 | message | string | The text above the quick replies |
-| button | [buttons] | The quick-reply button |
+| buttons | [buttons] | The quick-reply button |
 
-Available parameters for the `msg.payload`
+The `button` object
 
 | Name | Type |Description |
 | --- | --- | --- |
