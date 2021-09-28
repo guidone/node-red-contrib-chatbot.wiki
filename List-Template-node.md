@@ -1,3 +1,5 @@
+**This node is deprecated, use [[Messenger Template Node|Messenger-Template-node]] instead**
+
 The `List Template node` is a template that allows you to present a set of items vertically.
 
 It can be rendered in two different ways.
