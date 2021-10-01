@@ -68,12 +68,13 @@ Available parameters for the `msg.payload`
 
 | Name | Type |Description |
 | --- | --- | --- |
-| title | string | Title of the list element |
-| subtitle | string| Sub title of the list element |
-| imageUrl | string | Url of the image element |
-| buttons | array of [button]| Array of buttons, see `Buttons node` for more details |
-| sharable | boolean| The list can be shared |
-| aspectRatio | string | Aspect ratio of the image. Valid values: _horizontal_, _square_ |
+| templateType | string | Could be: _generic_, _button_, _customer_feedback_, _media_ or _product_ |
+| title | string | Title of the list element (for _generic_ templates) |
+| subtitle | string| Sub title of the list element (for _generic_ templates) |
+| imageUrl | string | Url of the image element (for _generic_ templates) |
+| buttons | array of [button]| Array of buttons, see `Buttons node` for more details (for _generic_ or _button_ templates) |
+| mediaUrl | string | Url of the media element (for _media_ templates) |
+| mediaType | string | Type of media element, can be _video_ or _image_ (for _media_ templates)|
 | elements | array of [element] | An array of elements for the carousel (here are the elements created by the previous chained `Generic Template node` |
 
 The `[element]` object
