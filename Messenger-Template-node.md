@@ -77,7 +77,6 @@ Available parameters for the `msg.payload`
 | mediaType | string | Type of media element, can be _video_ or _image_ (for _media_ templates)|
 | attachmentId | string | Facebook attachment id (for _media_ templates)|
 | productId | stgring | Facebook product id (for _product_ templates)|
-| elements | array of [element] | An array of elements for the carousel (here are the elements created by the previous chained `Generic Template node` |
 
 The `[element]` object|
 
