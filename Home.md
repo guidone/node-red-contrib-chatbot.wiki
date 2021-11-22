@@ -90,7 +90,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Use Universal Connector with emails|Universal-connector-email]]
     * [[Universal Connector for Dialog chat platform|Universal-Connector-for-Dialog-chat-platform]]
     * [[Multi-turn dialogs with Alexa|Multi-turn-dialogs-with-Alexa]]
-5. Mission Control
+5. [[Mission Control|Mission-Control]]
     * [[Introduction|Mission-Control-Introduction]]
     * [[Installation|Mission-Control-Installation]]
     * [[MC Configuration|Mission-Control-Configuration]]
