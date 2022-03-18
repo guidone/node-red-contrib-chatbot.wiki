@@ -102,21 +102,8 @@ Replace the _123456.ngrok.io_ domain with the one got in _step 1_
 4. Get the **Signing Secret** in section _Basic Information_ under _App Credentials_
 5. Get the **Bot Token** in section _Oauth & Permissions_ under _OAuth Tokens for Your Workspace_: click in _Install To Workspace_ and get the  generated _Bot User OAuth Token_
 6. Un-check _Use WebSocket_
+7. In order to support _Slack Commands_, use as _Request URL_ the same callback (i.e. https://123456.ngrok.io/slack/events, be sure to replace the url got in _step 1_)
 
-
-
-
-
-
-
-
-
-
-Commands (message like `/mycommand ...`) are different in **Slack** and requires a callback, to create a command click on _Slash commands_ on the sidebar and create a new command
-
-![Slack Command](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-command.png)
-
-Select the command (e.g. `mycommand` and use the **ngrok** url for _Request URL_ `_https://123123.ngrok.io/commands` (all commands will have the same _Request URL_). Be sure to replace _https://123123.ngrok.io_ with the base url you got when ngrok was launched.
 
 `Slack Receiver` and `Slack Sender` have a double bot configuration for _development_ and _production_. By default is used the _development_ configuration. To use _production_ configuration, edit **Node-RED** settings file (_settings.js_) and set the _environment_ global variable to _"production"_. See [[here|Deploying-RedBot]] for more details.
 
