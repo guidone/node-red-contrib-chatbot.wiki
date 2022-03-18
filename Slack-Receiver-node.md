@@ -1,3 +1,47 @@
+There are two way of connecting to Slack
+
+## Using WebSocket
+
+1. Go to your [Slack apps dashboard](https://api.slack.com/) and click on _Create New App_
+2. Select _From app manifest_ and paste this code
+```yaml
+display_information:
+  name: MySlackApp
+features:
+  app_home:
+    home_tab_enabled: false
+    messages_tab_enabled: true
+    messages_tab_read_only_enabled: false
+  bot_user:
+    display_name: MySlackApp
+    always_online: true
+oauth_config:
+  scopes:
+    bot:
+      - channels:history
+      - channels:join
+      - chat:write
+      - chat:write.customize
+      - commands
+      - im:history
+      - users:write
+      - files:read
+      - files:write
+settings:
+  event_subscriptions:
+    bot_events:
+      - message.channels
+      - message.im
+  interactivity:
+    is_enabled: true
+  org_deploy_enabled: false
+  socket_mode_enabled: true
+  token_rotation_enabled: false
+```
+
+
+
+
 **Warning: this doc is outdated due to some breaking changes in Slack API. Refactoring is under development**
 
 In order to use all **RedBot** functionalities with **Slack**, it's necessary to create a _Slack App_. Go [here](https://api.slack.com/apps) and create a new one
