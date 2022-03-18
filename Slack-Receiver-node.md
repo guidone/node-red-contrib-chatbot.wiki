@@ -1,6 +1,6 @@
-There are two way of connecting to Slack
+There are two way of connecting to Slack: with WebSockets or with web hooks. The first one is reccomended since it doesn't require any use of reverse proxies like **ngrok** 
 
-## Using WebSocket
+## With WebSocket
 
 1. Go to your [Slack apps dashboard](https://api.slack.com/) and click on _Create New App_
 2. Select _From app manifest_ and paste this code
@@ -39,20 +39,11 @@ settings:
   token_rotation_enabled: false
 ```
 then select the Workspace to install the app to, go through all steps and finally click on _Create_
-3. Get the **Signing Secret** in section _Basic Information_ under _App Credentials_
-4. Get the **App-Level Token** in section _Basic Information_ under _App-Level Tokens_: click on _Generate Token and Scopes_ and at least the scope _connections:write_
-5. Get the **Bot Token** in section _Oauth & Permissions_ under _OAuth Tokens for Your Workspace_: click in _Install To Workspace_ and get the  generated _Bot User OAuth Token_
-6. Select _Use WebSocket_
 
 
+## With web hooks
 
-**Warning: this doc is outdated due to some breaking changes in Slack API. Refactoring is under development**
-
-In order to use all **RedBot** functionalities with **Slack**, it's necessary to create a _Slack App_. Go [here](https://api.slack.com/apps) and create a new one
-
-![Create App](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-1.png)
-
-**Slack** API talks to **Red-Bot** via a https callback (a self signed certificate is not enough). 
+1. **Slack** API talks to **Red-Bot** via a https callback (a self signed certificate is not enough). 
 We'll use [ngrok](https://ngrok.com/) to create a https tunnel for our local **Node-RED** instance. Install it, then open a shell window and run
 
 ```
@@ -67,6 +58,58 @@ Grab the https address you get, something like _https://123123.ngrok.io_, this i
 
 **Warning** _Slack API_ libraries are not compatible with the stack of middlewares used by **Node-RED**, for this reason the **Slack** webhooks in **RedBot** run in a separate _Express_ server on a different port (the default one in 3001).
 Keep in mind that in production it's needed to open the firewall in order to expose this port.
+
+2. Go to your [Slack apps dashboard](https://api.slack.com/) and click on _Create New App_
+3. Select _From app manifest_ and paste this code
+```yaml
+display_information:
+  name: MySlack WebHook
+features:
+  app_home:
+    home_tab_enabled: false
+    messages_tab_enabled: true
+    messages_tab_read_only_enabled: false
+  bot_user:
+    display_name: MySlack WebHook
+    always_online: true
+oauth_config:
+  scopes:
+    bot:
+      - channels:history
+      - channels:join
+      - chat:write
+      - commands
+      - files:read
+      - files:write
+      - im:history
+      - users:write
+      - chat:write.customize
+settings:
+  event_subscriptions:
+    request_url: https://123456.ngrok.io/slack/events
+    bot_events:
+      - message.channels
+      - message.im
+  interactivity:
+    is_enabled: true
+    request_url: https://123456.ngrok.io/slack/events
+  org_deploy_enabled: false
+  socket_mode_enabled: false
+  token_rotation_enabled: false
+```
+Replace the _123456.ngrok.io_ domain with the one got in _step 1_
+4. Get the **Signing Secret** in section _Basic Information_ under _App Credentials_
+5. Get the **Bot Token** in section _Oauth & Permissions_ under _OAuth Tokens for Your Workspace_: click in _Install To Workspace_ and get the  generated _Bot User OAuth Token_
+6. Un-check _Use WebSocket_
+
+
+
+
+
+
+![Create App](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-1.png)
+
+
 
 Next attach a chat bot to the app
 
