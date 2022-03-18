@@ -38,7 +38,11 @@ settings:
   socket_mode_enabled: true
   token_rotation_enabled: false
 ```
-
+then select the Workspace to install the app to, go through all steps and finally click on _Create_
+3. Get the **Signing Secret** in section _Basic Information_ under _App Credentials_
+4. Get the **App-Level Token** in section _Basic Information_ under _App-Level Tokens_: click on _Generate Token and Scopes_ and at least the scope _connections:write_
+5. Get the **Bot Token** in section _Oauth & Permissions_ under _OAuth Tokens for Your Workspace_: click in _Install To Workspace_ and get the  generated _Bot User OAuth Token_
+6. Select _Use WebSocket_
 
 
 
