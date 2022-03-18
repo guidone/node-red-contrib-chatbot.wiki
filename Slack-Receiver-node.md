@@ -41,7 +41,7 @@ settings:
 then select the Workspace to install the app to, go through all steps and finally click on _Create_
 
 
-## With web hooks
+## With Web Hooks
 
 1. **Slack** API talks to **Red-Bot** via a https callback (a self signed certificate is not enough). 
 We'll use [ngrok](https://ngrok.com/) to create a https tunnel for our local **Node-RED** instance. Install it, then open a shell window and run
@@ -98,6 +98,7 @@ settings:
   token_rotation_enabled: false
 ```
 Replace the _123456.ngrok.io_ domain with the one got in _step 1_
+
 4. Get the **Signing Secret** in section _Basic Information_ under _App Credentials_
 5. Get the **Bot Token** in section _Oauth & Permissions_ under _OAuth Tokens for Your Workspace_: click in _Install To Workspace_ and get the  generated _Bot User OAuth Token_
 6. Un-check _Use WebSocket_
@@ -107,39 +108,9 @@ Replace the _123456.ngrok.io_ domain with the one got in _step 1_
 
 
 
-![Create App](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-1.png)
 
 
 
-Next attach a chat bot to the app
-
-![Attach Bot](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-tutorial-2.png)
-
-You will need to add some scopes in order to get the **Bot User OAuth Access Token**, click on _Review Scopes to Add_ and then _Add OAuth scope_: select at list _chat_write_ and the on the green button _Install App to Workspace_.
-
-Click _Allow_ in the following screen and you finally get the **Bot User OAuth Access Token**
-
-![Bot Token](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-bot-token.png)
-
-Go back to the _Basic Information_ tab and grab the **Signing Secret** 
-
-![Attach Bot](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-signing-secret.png)
-
-Now it's time to create a connection in the `Slack Receiver node` using the **Bot User OAuth Access Token** and **Signing Secret** and deploy the **Node-RED** flow. This will run a local server able to receive callbacks from **Slack**.
-
-Switch back to app configuration in **Slack** and setup some callbacks:
-
-Register and event callback in order to receive messages and other events from the chatbot. Click on _Event subscriptions_ on the sidebar, enable events and use the **ngrok** url for _Request URL_ `_https://123123.ngrok.io/events_`
-
-![Event Subscription](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-event-subscription.png)
-
-Be sure to replace _https://123123.ngrok.io_ with the base url you got when ngrok was launched, also pay attention to use the same port of the server: the default is 3001 and in this demo environment **ngrok** redirects 80 to 3001 so it's ok not to specificy anything in _Request URL_ (that might be different in production environment).
-
-Register an interaction callback in order to receive the anwers to interaction elements in the chatbot (dialogs, postback buttons, etc). Click on _Interactivity & Shortcuts_ on the sidebar, enable interactivity and use the **ngrok** url for _Request URL_ `_https://123123.ngrok.io/interactions`
-
-![Interaction Callback](https://github.com/guidone/node-red-contrib-chatbot/blob/master/docs/images/slack-interaction-subscription.png)
-
-Be sure to replace _https://123123.ngrok.io_ with the base url you got when ngrok was launched.
 
 Commands (message like `/mycommand ...`) are different in **Slack** and requires a callback, to create a command click on _Slash commands_ on the sidebar and create a new command
 
