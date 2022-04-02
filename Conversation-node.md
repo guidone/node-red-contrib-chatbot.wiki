@@ -12,7 +12,7 @@ msg.payload = {
 return msg;
 ```
 
-A conversation can be initiated also with the `userId`, which is a unique identifier for user in **RedBot** across different platforms. There's a one-to-many relation between the `userId` and the `chatId` (the same user can have different _chatIds_ for for example for _Telegram_ and _Slack_).
+A conversation can be initiated also with the `userId`, which is a unique identifier for user in **RedBot** across different platforms. There's a one-to-many relation between the `userId` and the `chatId` (the same user can have different _chatIds_ for for example for _Telegram_ and _Slack_). It's possible to inspect these relations in **Mission Control**.
 
 ```javascript
 msg.payload = {
