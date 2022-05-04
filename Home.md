@@ -109,6 +109,7 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Anatomy of a message|Anatomy-of-a-Message]]
     * [[Best practice|Best-practice]]
     * [[Deploying|Deploying-RedBot]]
+    * [[Docker image|Docker-image]]
     * [[Global Configuration|Global-Configuration]]
     * [[Multi-transport|Multi-transport]]
     * [[White label|White-label]]
@@ -126,4 +127,3 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [Telegram Sandbox](https://github.com/guidone/redbot-telegram-playground)
 10. Development
     * [[Node boilerplate|Node-boilerplate]]
-11. [Product Development Board and Roadmap](https://trello.com/b/JkrjeswQ)
