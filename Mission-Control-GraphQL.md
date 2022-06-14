@@ -32,4 +32,16 @@ query {
 }
 ```
 
+## Creating a token
+
+tbd
+
+## Content entity
+
+**Contents** is a blog-post-like table with some fields like title, body, language, category and some custom multi-purpose fields (like custom fields and JSON payload) that can be used in multiple situations.
+
+
+ 
+
+
  
