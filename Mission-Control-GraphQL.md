@@ -34,7 +34,11 @@ query {
 
 ## Creating a token
 
-tbd
+In order to access and explore the GraphQL server with clients like [Altair](https://altair.sirmuel.design/) is necessary to create an access token and use it with basic authentication
+
+* Go to Mission Control ➡️ Configuration ➡️ Access token and create and access token
+* Copy the access token
+* Open the "Headers" section in Altair client (left toolbar) and create and header named "Authorization" with value "Bearer <the-token-just-created>"
 
 ## Content entity
 
