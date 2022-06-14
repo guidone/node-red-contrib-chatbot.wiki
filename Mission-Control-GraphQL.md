@@ -6,12 +6,12 @@ There are several entities
 
 | Entity | Description | 
 |---|---|
-| contents | 1 |
-| users | 2 |
-| admins | 3 |
-| messages | 4 |
+| contents | A generic blog-post like table (i.e. title, body, date, category) with unlimited types custom fields and a generic JSON payload |
+| users | Chatbot users with all all contact details filled automatically and with a generic JSON payload and chat context |
+| admins | Mission Control administrators with role based permissions |
+| messages | Message store |
 
-For example, to fetch
+For example, to fetch the latest context from namespace "content" (including custom fields)
 
 ```graphql
 query {
