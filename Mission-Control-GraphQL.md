@@ -74,6 +74,8 @@ Possible use cases:
 
 Here are stored the chatbot users. When Mission Control is enabled for a specific chatbot and the Store Messages is enabled, the user is automatically created when a message is received, it includes some basic information (if available in the specific platform).
 
+![Users section in MissionControl](https://raw.githubusercontent.com/guidone/node-red-contrib-chatbot/master/docs/images/user.gif)
+
 | Field | Type | Description | 
 |---|---|---|
 | id | number | Unique id for the content |
