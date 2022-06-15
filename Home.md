@@ -91,8 +91,6 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Universal Connector for Dialog chat platform|Universal-Connector-for-Dialog-chat-platform]]
     * [[Multi-turn dialogs with Alexa|Multi-turn-dialogs-with-Alexa]]
 5. [[Mission Control|Mission-Control]]
-    * [[Introduction|Mission-Control-Introduction]]
-    * [[Installation|Mission-Control-Installation]]
     * [[MC Configuration|Mission-Control-Configuration]]
     * [[MC Content|Mission-Control-Content]]
     * [[MC GraphQL|Mission-Control-GraphQL]]
