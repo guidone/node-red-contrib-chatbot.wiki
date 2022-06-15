@@ -10,16 +10,16 @@
 * Plugins repository for additional features
 * Pluggable and open architecture 
 
-It's not enabled by default, in order to enable it, launch node-red with
+It's an experimental feature and **it's not enabled by default, in order to enable it**, launch `node-red` with the environment variable
 
 ```bash
 REDBOT_ENABLE_MISSION_CONTROL=true node-red -u /my-node-red-project
 ```
 
-or with Docker
+or with **Docker**
 
 ```bash
  docker run -d -p 1880:1880 -e REDBOT_ENABLE_MISSION_CONTROL=true guidone/redbot
 ```
 
-The Mission Control panel is running at `http://localhost:1880/mc` (default username and password: _admin_ / _admin_)
+The **Mission Control** panel is running at `http://localhost:1880/mc` (default username and password: _admin_ / _admin_)
