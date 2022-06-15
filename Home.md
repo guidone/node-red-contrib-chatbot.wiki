@@ -95,7 +95,6 @@ With **RedBot** you can visually build a full featured chat bot for **Telegram**
     * [[Installation|Mission-Control-Installation]]
     * [[MC Configuration|Mission-Control-Configuration]]
     * [[MC Content|Mission-Control-Content]]
-    * [[MC Event|Mission-Control-Event]]
     * [[MC GraphQL|Mission-Control-GraphQL]]
     * [[MC Input|Mission-Control-Input]]
     * [[MC Output|Mission-Control-Output]]
