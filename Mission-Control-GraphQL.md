@@ -10,6 +10,7 @@ There are several entities
 | users | Chatbot users with all all contact details filled automatically and with a generic JSON payload and chat context |
 | admins | Mission Control administrators with role based permissions |
 | messages | Message store |
+| records | General records related to user (i.e. an invoice, an order) |
 
 For example, to fetch the latest context from namespace "content" (including custom fields)
 
@@ -50,7 +51,7 @@ In order to access and explore the GraphQL server with clients like [Altair](htt
 |---|---|---|
 | id | number | Unique id for the content |
 | title | string | The title of the content |
-| language | string | Two ISO letters defining the language of the content |
+| language | string | Language of the content (ISO) |
 | namespace | string | A string defining the namespace this content belongs to. Default is "content" and can be anything, only contents with namespace "content" will be listed in the content post section. In order to show different namespaces a dedicated plugin is required. |
 | body | string | The body of the content |
 | id | number | Unique id for the content |
@@ -71,9 +72,30 @@ Possible use cases:
 
 ## Users
 
-tbd
+Here are stored the chatbot users. When Mission Control is enabled for a specific chatbot and the Store Messages is enabled, the user is automatically created when a message is received, it includes some basic information (if available in the specific platform).
+
+| Field | Type | Description | 
+|---|---|---|
+| id | number | Unique id for the content |
+| userId | string | The unique identifier of the user within the chatbot. A user can interact with the bot with multiple platforms (_chatId_), the _chatId_ is the unique identifier for a user in a specific platform. A user can interact with the same chatbot with multiple platforms, there's a one-to-many relation between the _userId_ and _chatId_. Generally it defaults to the _chatId_ of the first platform the user interacts with |
+| context | json | The chat context of the user |
+| email | string |  |
+| first_name | string |  |
+| last_name | string |  |
+| username | string |  |
+| language | string | Language of the user (ISO) |
+| payload | string / json | A generic JSON payload, can contain anything |
+| chatbotId | string | The unique identifier of the chatbot this user belongs to |
+| chatIds | [ChatId] | List of chatIds / platforms pairs. The _chatId_ is the unique identifier for a user in a specific platform. A user can interact with the same chatbot with multiple platforms, there's a one-to-many relation between the _userId_ and _chatId_ |
+| messages | [Message] | Messages sent and received by the user |
+| records | [Records] | Generic records related to the user |
+| createdAt| date | Creation date |
+| updatedAt | date | Modify date |
 
 ## Messages
 
 tbd
- 
+
+## Records
+
+tbd 
